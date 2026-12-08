@@ -1,0 +1,11 @@
+
+.env
+.env.*
+*.pem
+*.key
+*.zip
+*.parquet
+*.dbc
+__pycache__/
+.ipynb_checkpoints/
+application/data/

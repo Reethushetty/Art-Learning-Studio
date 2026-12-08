@@ -1,0 +1,1400 @@
+{
+  "routes": [
+    {
+      "scope": "collection",
+      "category_id": 1,
+      "category_name": "Painting",
+      "totals": {
+        "learning": 1115,
+        "knowledge": 11,
+        "guided": 5,
+        "artwork": 37
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 1,
+      "category_name": "Painting",
+      "totals": {
+        "learning": 1083,
+        "knowledge": 7,
+        "guided": 5,
+        "artwork": 32
+      }
+    },
+    {
+      "scope": "collection",
+      "category_id": 2,
+      "category_name": "Drawing & Sketching",
+      "totals": {
+        "learning": 54,
+        "knowledge": 3,
+        "guided": 0,
+        "artwork": 21
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 8,
+      "category_name": "Drawing & Sketching",
+      "totals": {
+        "learning": 46,
+        "knowledge": 3,
+        "guided": 0,
+        "artwork": 20
+      }
+    },
+    {
+      "scope": "collection",
+      "category_id": 3,
+      "category_name": "Abstract Art",
+      "totals": {
+        "learning": 2,
+        "knowledge": 5,
+        "guided": 2,
+        "artwork": 3
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 2,
+      "category_name": "Abstract Art",
+      "totals": {
+        "learning": 2,
+        "knowledge": 4,
+        "guided": 1,
+        "artwork": 3
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 35,
+      "category_name": "Abstract Art",
+      "totals": {
+        "learning": 0,
+        "knowledge": 4,
+        "guided": 1,
+        "artwork": 3
+      }
+    },
+    {
+      "scope": "collection",
+      "category_id": 4,
+      "category_name": "Fluid & Pour Art",
+      "totals": {
+        "learning": 3,
+        "knowledge": 1,
+        "guided": 2,
+        "artwork": 2
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 3,
+      "category_name": "Fluid & Pour Art",
+      "totals": {
+        "learning": 3,
+        "knowledge": 1,
+        "guided": 1,
+        "artwork": 2
+      }
+    },
+    {
+      "scope": "collection",
+      "category_id": 5,
+      "category_name": "Texture & Relief Art",
+      "totals": {
+        "learning": 1,
+        "knowledge": 2,
+        "guided": 2,
+        "artwork": 3
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 4,
+      "category_name": "Texture & Relief Art",
+      "totals": {
+        "learning": 1,
+        "knowledge": 2,
+        "guided": 1,
+        "artwork": 2
+      }
+    },
+    {
+      "scope": "collection",
+      "category_id": 6,
+      "category_name": "Palette-Knife Art",
+      "totals": {
+        "learning": 96,
+        "knowledge": 5,
+        "guided": 3,
+        "artwork": 12
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 5,
+      "category_name": "Palette-Knife Art",
+      "totals": {
+        "learning": 5,
+        "knowledge": 1,
+        "guided": 1,
+        "artwork": 2
+      }
+    },
+    {
+      "scope": "collection",
+      "category_id": 7,
+      "category_name": "Mixed-Media Art",
+      "totals": {
+        "learning": 4,
+        "knowledge": 2,
+        "guided": 0,
+        "artwork": 3
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 6,
+      "category_name": "Mixed-Media Art",
+      "totals": {
+        "learning": 4,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 3
+      }
+    },
+    {
+      "scope": "collection",
+      "category_id": 8,
+      "category_name": "Ink Art",
+      "totals": {
+        "learning": 10,
+        "knowledge": 4,
+        "guided": 0,
+        "artwork": 10
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 9,
+      "category_name": "Ink Art",
+      "totals": {
+        "learning": 8,
+        "knowledge": 3,
+        "guided": 0,
+        "artwork": 8
+      }
+    },
+    {
+      "scope": "collection",
+      "category_id": 9,
+      "category_name": "Pastel & Chalk Art",
+      "totals": {
+        "learning": 13,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 4
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 11,
+      "category_name": "Pastel & Chalk Art",
+      "totals": {
+        "learning": 13,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 4
+      }
+    },
+    {
+      "scope": "collection",
+      "category_id": 10,
+      "category_name": "Pattern Art",
+      "totals": {
+        "learning": 1,
+        "knowledge": 4,
+        "guided": 1,
+        "artwork": 12
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 22,
+      "category_name": "Pattern Art",
+      "totals": {
+        "learning": 0,
+        "knowledge": 3,
+        "guided": 1,
+        "artwork": 7
+      }
+    },
+    {
+      "scope": "collection",
+      "category_id": 11,
+      "category_name": "Calligraphy & Lettering Art",
+      "totals": {
+        "learning": 4,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 23,
+      "category_name": "Calligraphy & Lettering Art",
+      "totals": {
+        "learning": 2,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 75,
+      "category_name": "Calligraphy & Lettering Art",
+      "totals": {
+        "learning": 2,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "collection",
+      "category_id": 12,
+      "category_name": "Digital Painting & Illustration",
+      "totals": {
+        "learning": 21,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 3
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 29,
+      "category_name": "Digital Painting & Illustration",
+      "totals": {
+        "learning": 21,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 3
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 7,
+      "category_name": "Collage Art",
+      "totals": {
+        "learning": 1,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 10,
+      "category_name": "Marker Art",
+      "totals": {
+        "learning": 3,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 12,
+      "category_name": "Print & Stamp Art",
+      "totals": {
+        "learning": 1,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 2
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 13,
+      "category_name": "Paper Art",
+      "totals": {
+        "learning": 1,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 14,
+      "category_name": "Iris Folding Art",
+      "totals": {
+        "learning": 1,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 15,
+      "category_name": "Marbling Art",
+      "totals": {
+        "learning": 1,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 16,
+      "category_name": "Fabric Visual Art",
+      "totals": {
+        "learning": 1,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 17,
+      "category_name": "String & Thread Art",
+      "totals": {
+        "learning": 16,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 5
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 18,
+      "category_name": "Kinetic Art",
+      "totals": {
+        "learning": 1,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 19,
+      "category_name": "Optical / Illusion Art",
+      "totals": {
+        "learning": 0,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 47,
+      "category_name": "Optical Illusion Art",
+      "totals": {
+        "learning": 0,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 20,
+      "category_name": "Shadow & Light Art",
+      "totals": {
+        "learning": 1,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 21,
+      "category_name": "Geometric Art",
+      "totals": {
+        "learning": 0,
+        "knowledge": 3,
+        "guided": 1,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 46,
+      "category_name": "Geometric Art",
+      "totals": {
+        "learning": 0,
+        "knowledge": 3,
+        "guided": 1,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 24,
+      "category_name": "Spray & Airbrush Art",
+      "totals": {
+        "learning": 2,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 25,
+      "category_name": "Drip / Gravity / Splatter Art",
+      "totals": {
+        "learning": 0,
+        "knowledge": 1,
+        "guided": 1,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 26,
+      "category_name": "Mosaic Art",
+      "totals": {
+        "learning": 1,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 27,
+      "category_name": "Pixel Art",
+      "totals": {
+        "learning": 1,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 28,
+      "category_name": "Glitch Art",
+      "totals": {
+        "learning": 1,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "original",
+      "category_id": 30,
+      "category_name": "3D & Experimental Art",
+      "totals": {
+        "learning": 1,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 2
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 1,
+      "category_name": "Acrylic Painting",
+      "totals": {
+        "learning": 1036,
+        "knowledge": 4,
+        "guided": 5,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 2,
+      "category_name": "Oil Painting",
+      "totals": {
+        "learning": 11,
+        "knowledge": 3,
+        "guided": 0,
+        "artwork": 17
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 3,
+      "category_name": "Watercolor Painting",
+      "totals": {
+        "learning": 34,
+        "knowledge": 3,
+        "guided": 0,
+        "artwork": 3
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 4,
+      "category_name": "Gouache Painting",
+      "totals": {
+        "learning": 3,
+        "knowledge": 2,
+        "guided": 0,
+        "artwork": 3
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 5,
+      "category_name": "Tempera Painting",
+      "totals": {
+        "learning": 1,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 6,
+      "category_name": "Soft Pastel Art",
+      "totals": {
+        "learning": 9,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 2
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 7,
+      "category_name": "Oil Pastel Art",
+      "totals": {
+        "learning": 4,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 2
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 8,
+      "category_name": "Mixed-Media Painting",
+      "totals": {
+        "learning": 4,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 9,
+      "category_name": "Fluid & Pour Painting",
+      "totals": {
+        "learning": 3,
+        "knowledge": 1,
+        "guided": 1,
+        "artwork": 2
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 10,
+      "category_name": "Palette-Knife Painting",
+      "totals": {
+        "learning": 5,
+        "knowledge": 1,
+        "guided": 1,
+        "artwork": 2
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 11,
+      "category_name": "Impasto Painting",
+      "totals": {
+        "learning": 1,
+        "knowledge": 2,
+        "guided": 1,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 12,
+      "category_name": "Texture Paste Painting",
+      "totals": {
+        "learning": 1,
+        "knowledge": 1,
+        "guided": 1,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 13,
+      "category_name": "Drip & Splatter Painting",
+      "totals": {
+        "learning": 0,
+        "knowledge": 1,
+        "guided": 1,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 14,
+      "category_name": "Spray & Airbrush Painting",
+      "totals": {
+        "learning": 2,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 15,
+      "category_name": "Sponge Painting",
+      "totals": {
+        "learning": 0,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 16,
+      "category_name": "Finger Painting",
+      "totals": {
+        "learning": 1,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 17,
+      "category_name": "Stencil Painting",
+      "totals": {
+        "learning": 0,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 18,
+      "category_name": "Canvas Collage Art",
+      "totals": {
+        "learning": 1,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 19,
+      "category_name": "Gold Leaf & Metallic Painting",
+      "totals": {
+        "learning": 0,
+        "knowledge": 0,
+        "guided": 1,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 20,
+      "category_name": "Dot Painting",
+      "totals": {
+        "learning": 0,
+        "knowledge": 1,
+        "guided": 1,
+        "artwork": 3
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 21,
+      "category_name": "Pointillism",
+      "totals": {
+        "learning": 1,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 2
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 22,
+      "category_name": "One-Stroke Painting",
+      "totals": {
+        "learning": 0,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 23,
+      "category_name": "Alcohol Ink Art",
+      "totals": {
+        "learning": 1,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 24,
+      "category_name": "Wash & Blending Techniques",
+      "totals": {
+        "learning": 3,
+        "knowledge": 5,
+        "guided": 3,
+        "artwork": 3
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 25,
+      "category_name": "Graphite Pencil Drawing",
+      "totals": {
+        "learning": 14,
+        "knowledge": 3,
+        "guided": 0,
+        "artwork": 6
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 26,
+      "category_name": "Charcoal Drawing",
+      "totals": {
+        "learning": 14,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 2
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 27,
+      "category_name": "Colored Pencil Art",
+      "totals": {
+        "learning": 14,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 3
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 28,
+      "category_name": "Pen & Ink Drawing",
+      "totals": {
+        "learning": 8,
+        "knowledge": 2,
+        "guided": 0,
+        "artwork": 4
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 29,
+      "category_name": "Marker Illustration",
+      "totals": {
+        "learning": 3,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 30,
+      "category_name": "Line Art",
+      "totals": {
+        "learning": 3,
+        "knowledge": 2,
+        "guided": 0,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 31,
+      "category_name": "Doodle & Zentangle Art",
+      "totals": {
+        "learning": 2,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 32,
+      "category_name": "Stippling & Cross-Hatching",
+      "totals": {
+        "learning": 0,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 33,
+      "category_name": "Perspective Drawing",
+      "totals": {
+        "learning": 5,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 3
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 34,
+      "category_name": "Figure & Gesture Drawing",
+      "totals": {
+        "learning": 2,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 3
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 36,
+      "category_name": "Realism",
+      "totals": {
+        "learning": 1,
+        "knowledge": 4,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 37,
+      "category_name": "Hyperrealism",
+      "totals": {
+        "learning": 0,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 38,
+      "category_name": "Impressionism",
+      "totals": {
+        "learning": 1,
+        "knowledge": 3,
+        "guided": 0,
+        "artwork": 4
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 39,
+      "category_name": "Post-Impressionism",
+      "totals": {
+        "learning": 1,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 2
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 40,
+      "category_name": "Expressionism",
+      "totals": {
+        "learning": 2,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 41,
+      "category_name": "Abstract Expressionism",
+      "totals": {
+        "learning": 2,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 42,
+      "category_name": "Surrealism",
+      "totals": {
+        "learning": 0,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 43,
+      "category_name": "Cubism",
+      "totals": {
+        "learning": 0,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 44,
+      "category_name": "Pop Art",
+      "totals": {
+        "learning": 0,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 45,
+      "category_name": "Minimalist Art",
+      "totals": {
+        "learning": 0,
+        "knowledge": 2,
+        "guided": 0,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 48,
+      "category_name": "Fantasy Art",
+      "totals": {
+        "learning": 0,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 49,
+      "category_name": "Landscape Painting",
+      "totals": {
+        "learning": 42,
+        "knowledge": 3,
+        "guided": 2,
+        "artwork": 7
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 50,
+      "category_name": "Mountain Painting",
+      "totals": {
+        "learning": 15,
+        "knowledge": 1,
+        "guided": 1,
+        "artwork": 2
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 51,
+      "category_name": "Forest & Tree Painting",
+      "totals": {
+        "learning": 70,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 2
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 52,
+      "category_name": "Ocean & Seascape Painting",
+      "totals": {
+        "learning": 13,
+        "knowledge": 0,
+        "guided": 1,
+        "artwork": 3
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 53,
+      "category_name": "Beach Painting",
+      "totals": {
+        "learning": 27,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 54,
+      "category_name": "Sunset & Sunrise Painting",
+      "totals": {
+        "learning": 45,
+        "knowledge": 3,
+        "guided": 1,
+        "artwork": 3
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 55,
+      "category_name": "Galaxy & Space Painting",
+      "totals": {
+        "learning": 10,
+        "knowledge": 2,
+        "guided": 1,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 56,
+      "category_name": "Moon & Night Sky Painting",
+      "totals": {
+        "learning": 18,
+        "knowledge": 0,
+        "guided": 2,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 57,
+      "category_name": "Northern Lights Painting",
+      "totals": {
+        "learning": 7,
+        "knowledge": 2,
+        "guided": 1,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 58,
+      "category_name": "Floral Painting",
+      "totals": {
+        "learning": 50,
+        "knowledge": 3,
+        "guided": 1,
+        "artwork": 4
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 59,
+      "category_name": "Botanical Art",
+      "totals": {
+        "learning": 1,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 4
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 60,
+      "category_name": "Animal Painting",
+      "totals": {
+        "learning": 38,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 2
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 61,
+      "category_name": "Bird Painting",
+      "totals": {
+        "learning": 42,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 62,
+      "category_name": "Butterfly Art",
+      "totals": {
+        "learning": 10,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 63,
+      "category_name": "Portrait Painting",
+      "totals": {
+        "learning": 4,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 3
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 64,
+      "category_name": "Still Life Painting",
+      "totals": {
+        "learning": 0,
+        "knowledge": 3,
+        "guided": 0,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 65,
+      "category_name": "Cityscape & Architectural Painting",
+      "totals": {
+        "learning": 3,
+        "knowledge": 2,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 66,
+      "category_name": "Seasonal Painting",
+      "totals": {
+        "learning": 164,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 67,
+      "category_name": "Silhouette Painting",
+      "totals": {
+        "learning": 8,
+        "knowledge": 0,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 68,
+      "category_name": "Mandala Art",
+      "totals": {
+        "learning": 0,
+        "knowledge": 1,
+        "guided": 1,
+        "artwork": 3
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 69,
+      "category_name": "Madhubani Painting",
+      "totals": {
+        "learning": 0,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 70,
+      "category_name": "Warli Painting",
+      "totals": {
+        "learning": 0,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 1
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 71,
+      "category_name": "Gond Painting",
+      "totals": {
+        "learning": 0,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 72,
+      "category_name": "Pichwai Painting",
+      "totals": {
+        "learning": 0,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 73,
+      "category_name": "Kerala Mural-Style Painting",
+      "totals": {
+        "learning": 0,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 74,
+      "category_name": "Decorative Pattern Painting",
+      "totals": {
+        "learning": 0,
+        "knowledge": 3,
+        "guided": 1,
+        "artwork": 2
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 76,
+      "category_name": "Ink Wash & Sumi-e Painting",
+      "totals": {
+        "learning": 0,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 3
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 77,
+      "category_name": "Digital Painting",
+      "totals": {
+        "learning": 3,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 0
+      }
+    },
+    {
+      "scope": "refined",
+      "category_id": 78,
+      "category_name": "Digital Illustration",
+      "totals": {
+        "learning": 19,
+        "knowledge": 1,
+        "guided": 0,
+        "artwork": 2
+      }
+    }
+  ],
+  "guides": [
+    {
+      "category": "String & Thread Art",
+      "resource_uid": "studio-guide-v43-string-thread-art",
+      "local_url": "/static/learning_guides_v43/string-thread-art.html",
+      "result": "PASS"
+    },
+    {
+      "category": "Beach Painting",
+      "resource_uid": "studio-guide-v43-beach-painting",
+      "local_url": "/static/learning_guides_v43/beach-painting.html",
+      "result": "PASS"
+    },
+    {
+      "category": "Animal Painting",
+      "resource_uid": "studio-guide-v43-animal-painting",
+      "local_url": "/static/learning_guides_v43/animal-painting.html",
+      "result": "PASS"
+    },
+    {
+      "category": "Bird Painting",
+      "resource_uid": "studio-guide-v43-bird-painting",
+      "local_url": "/static/learning_guides_v43/bird-painting.html",
+      "result": "PASS"
+    },
+    {
+      "category": "Butterfly Art",
+      "resource_uid": "studio-guide-v43-butterfly-art",
+      "local_url": "/static/learning_guides_v43/butterfly-art.html",
+      "result": "PASS"
+    },
+    {
+      "category": "Seasonal Painting",
+      "resource_uid": "studio-guide-v43-seasonal-painting",
+      "local_url": "/static/learning_guides_v43/seasonal-painting.html",
+      "result": "PASS"
+    },
+    {
+      "category": "Silhouette Painting",
+      "resource_uid": "studio-guide-v43-silhouette-painting",
+      "local_url": "/static/learning_guides_v43/silhouette-painting.html",
+      "result": "PASS"
+    }
+  ],
+  "errors": [],
+  "external_links_tested": false,
+  "browser_tested": false,
+  "javascript_syntax": "NOT VERIFIED: [Errno 8] Exec format error: '/usr/local/bin/node'",
+  "http_transport": "PASS (in-process HTTP)",
+  "summary": {
+    "category_routes_checked": 120,
+    "canonical_categories": 104,
+    "new_guides": 7,
+    "old_guides_passed": 25,
+    "api_errors": 0,
+    "gold_cover_parity": "PASS",
+    "cover_assignments": {
+      "real artwork": 65,
+      "illustration": 10,
+      "real artwork gap": 45
+    },
+    "cover_files_and_hashes": "PASS",
+    "blocked_paths_in_checked_api_pages": 0,
+    "existing_artwork_and_category_files": "UNCHANGED",
+    "python_syntax": "PASS",
+    "javascript_syntax": "NOT VERIFIED: [Errno 8] Exec format error: '/usr/local/bin/node'",
+    "http_transport": "PASS (in-process HTTP)",
+    "browser_verified": false,
+    "external_links_verified": false
+  },
+  "notes": [
+    "Seven original supplementary guides stored in website application data; not collected source data or new Gold research rows.",
+    "First-page checks are not a complete public safety guarantee. External sites, all possible images and browser interactions are not verified.",
+    "No changes to artwork coverage, original research tables, recommendations or frontend logic.",
+    "The previous Step 40 evidence audit did not verify browser rendering; Step 44 must test the guide cards and links."
+  ]
+}

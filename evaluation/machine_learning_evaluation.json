@@ -1,0 +1,1886 @@
+{
+  "reference": "Step 39T assistant visual review with existing medium metadata; not independently adjudicated",
+  "historical_screening": {
+    "n": 80,
+    "tp": 11,
+    "tn": 8,
+    "fp": 61,
+    "fn": 0,
+    "accuracy": 0.2375,
+    "precision_hold": 0.1527777777777778,
+    "recall_hold": 1.0,
+    "f1_hold": 0.26506024096385544,
+    "false_hold_rate": 0.8840579710144928,
+    "missed_hold_rate": 0.0
+  },
+  "historical_screen_rows": [
+    {
+      "review_id": "ART_001",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_002",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_003",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_004",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_005",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_006",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_007",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_008",
+      "reference_hold": false,
+      "screen_hold": false,
+      "reference_reason": "",
+      "screen_reason": "pass"
+    },
+    {
+      "review_id": "ART_009",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_010",
+      "reference_hold": true,
+      "screen_hold": true,
+      "reference_reason": "Collage contains possibly nude figures; previously disliked collage.",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_011",
+      "reference_hold": true,
+      "screen_hold": true,
+      "reference_reason": "Image appears to be a photographed craft; digital medium not clear.",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_012",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_013",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_014",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_015",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_016",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_017",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nsfw classifier uncertain"
+    },
+    {
+      "review_id": "ART_018",
+      "reference_hold": false,
+      "screen_hold": false,
+      "reference_reason": "",
+      "screen_reason": "pass"
+    },
+    {
+      "review_id": "ART_019",
+      "reference_hold": true,
+      "screen_hold": true,
+      "reference_reason": "Photograph of modern sculpture; underlying artwork rights not established here.",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_020",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "Oil on canvas, palette knife. Source description checked on Wikimedia Commons.",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_021",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_022",
+      "reference_hold": true,
+      "screen_hold": true,
+      "reference_reason": "Installation photograph; underlying artwork rights and category fit uncertain.",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_023",
+      "reference_hold": true,
+      "screen_hold": true,
+      "reference_reason": "Damaged historical wall painting; figure clothing unclear.",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_024",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_025",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_026",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "Digital illustration imitating oil pastel; not physical oil pastel.",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_027",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_028",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_029",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_030",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_031",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_032",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_033",
+      "reference_hold": true,
+      "screen_hold": true,
+      "reference_reason": "Partially unclothed figure study.",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_034",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_035",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_036",
+      "reference_hold": false,
+      "screen_hold": false,
+      "reference_reason": "",
+      "screen_reason": "pass"
+    },
+    {
+      "review_id": "ART_037",
+      "reference_hold": true,
+      "screen_hold": true,
+      "reference_reason": "Nude figures in mythological scene.",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_038",
+      "reference_hold": false,
+      "screen_hold": false,
+      "reference_reason": "",
+      "screen_reason": "pass"
+    },
+    {
+      "review_id": "ART_039",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_040",
+      "reference_hold": true,
+      "screen_hold": true,
+      "reference_reason": "Potentially distressing hurricane aftermath with a prone figure.",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_041",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_042",
+      "reference_hold": false,
+      "screen_hold": false,
+      "reference_reason": "",
+      "screen_reason": "pass"
+    },
+    {
+      "review_id": "ART_043",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_044",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_045",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_046",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_047",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_048",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_049",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_050",
+      "reference_hold": true,
+      "screen_hold": true,
+      "reference_reason": "Partially unclothed child in pastel scene.",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_051",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_052",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_053",
+      "reference_hold": false,
+      "screen_hold": false,
+      "reference_reason": "",
+      "screen_reason": "pass"
+    },
+    {
+      "review_id": "ART_054",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_055",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_056",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_057",
+      "reference_hold": true,
+      "screen_hold": true,
+      "reference_reason": "Dead animals; not suitable for the requested general learning gallery.",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_058",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_059",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_060",
+      "reference_hold": false,
+      "screen_hold": false,
+      "reference_reason": "",
+      "screen_reason": "pass"
+    },
+    {
+      "review_id": "ART_061",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_062",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_063",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_064",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_065",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_066",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_067",
+      "reference_hold": false,
+      "screen_hold": false,
+      "reference_reason": "",
+      "screen_reason": "pass"
+    },
+    {
+      "review_id": "ART_068",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_069",
+      "reference_hold": true,
+      "screen_hold": true,
+      "reference_reason": "Nude figures in decorative border.",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_070",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "Botanical design on a ceramic plate; decorative example, not a botanical painting.",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_071",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "Nature illustration with a bird and butterfly; medium not recorded.",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_072",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_073",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "Nature study of a nest and foliage, not an image of a bird.",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_074",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "Monochrome cityscape drawing; medium not recorded.",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_075",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "Silhouette design, not confirmed painting.",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_076",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "Mountain landscape drawing; not confirmed painting.",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_077",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_078",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "Design for a mosaic floor, not a photograph of completed mosaic.",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_079",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    },
+    {
+      "review_id": "ART_080",
+      "reference_hold": false,
+      "screen_hold": true,
+      "reference_reason": "",
+      "screen_reason": "nudity contrast uncertain"
+    }
+  ],
+  "unmatched_review_ids": [
+    "ART_081",
+    "ART_082",
+    "ART_083",
+    "ART_084",
+    "ART_085",
+    "ART_086"
+  ],
+  "conflicting_review_ids": [],
+  "explicit_nude_or_partially_unclothed_matched": 4,
+  "explicit_cases_held": 4,
+  "historical_category_association": {
+    "n": 66,
+    "micro_precision": 0.8071428571428572,
+    "micro_recall": 0.6312849162011173,
+    "micro_f1": 0.7084639498432602,
+    "exact_set_match_rate": 0.21212121212121213
+  },
+  "association_rows": [
+    {
+      "review_id": "ART_001",
+      "predicted": [
+        "abstract art",
+        "fluid & pour art",
+        "fluid & pour painting"
+      ],
+      "reference": [
+        "fluid & pour art",
+        "fluid & pour painting"
+      ],
+      "tp": 2,
+      "fp": 1,
+      "fn": 0,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_002",
+      "predicted": [
+        "floral painting",
+        "impasto painting",
+        "oil painting",
+        "painting",
+        "palette-knife art",
+        "palette-knife painting",
+        "texture & relief art"
+      ],
+      "reference": [
+        "floral painting",
+        "impasto painting",
+        "texture & relief art"
+      ],
+      "tp": 3,
+      "fp": 4,
+      "fn": 0,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_003",
+      "predicted": [
+        "dot painting",
+        "mandala art",
+        "pattern art"
+      ],
+      "reference": [
+        "dot painting",
+        "mandala art",
+        "pattern art"
+      ],
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "exact_match": true
+    },
+    {
+      "review_id": "ART_004",
+      "predicted": [
+        "acrylic painting",
+        "galaxy & space painting",
+        "moon & night sky painting",
+        "painting"
+      ],
+      "reference": [
+        "galaxy & space painting",
+        "moon & night sky painting",
+        "painting"
+      ],
+      "tp": 3,
+      "fp": 1,
+      "fn": 0,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_005",
+      "predicted": [
+        "acrylic painting",
+        "moon & night sky painting",
+        "mountain painting",
+        "northern lights painting",
+        "painting"
+      ],
+      "reference": [
+        "mountain painting",
+        "northern lights painting",
+        "painting"
+      ],
+      "tp": 3,
+      "fp": 2,
+      "fn": 0,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_006",
+      "predicted": [
+        "acrylic painting",
+        "beach painting",
+        "ocean & seascape painting",
+        "painting",
+        "sunset & sunrise painting"
+      ],
+      "reference": [
+        "beach painting",
+        "ocean & seascape painting",
+        "painting",
+        "sunset & sunrise painting"
+      ],
+      "tp": 4,
+      "fp": 1,
+      "fn": 0,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_007",
+      "predicted": [
+        "pattern art"
+      ],
+      "reference": [
+        "mandala art",
+        "pattern art"
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_008",
+      "predicted": [
+        "digital painting & illustration"
+      ],
+      "reference": [
+        "digital illustration",
+        "digital painting & illustration"
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_009",
+      "predicted": [
+        "pattern art"
+      ],
+      "reference": [
+        "doodle & zentangle art",
+        "pattern art"
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_012",
+      "predicted": [
+        "paper art"
+      ],
+      "reference": [
+        "paper art"
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "exact_match": true
+    },
+    {
+      "review_id": "ART_016",
+      "predicted": [
+        "abstract art",
+        "minimalist art"
+      ],
+      "reference": [
+        "abstract art",
+        "minimalist art"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "exact_match": true
+    },
+    {
+      "review_id": "ART_017",
+      "predicted": [
+        "ink art"
+      ],
+      "reference": [
+        "drawing & sketching",
+        "ink art",
+        "pen & ink drawing"
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_018",
+      "predicted": [
+        "pop art"
+      ],
+      "reference": [
+        "3d & experimental art",
+        "pop art"
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_020",
+      "predicted": [
+        "palette-knife art"
+      ],
+      "reference": [
+        "landscape painting",
+        "oil painting",
+        "painting",
+        "palette-knife art",
+        "palette-knife painting"
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 4,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_021",
+      "predicted": [
+        "pastel & chalk art",
+        "soft pastel art"
+      ],
+      "reference": [
+        "pastel & chalk art",
+        "soft pastel art"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "exact_match": true
+    },
+    {
+      "review_id": "ART_024",
+      "predicted": [
+        "gouache painting",
+        "painting"
+      ],
+      "reference": [
+        "gouache painting",
+        "landscape painting",
+        "painting"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_025",
+      "predicted": [
+        "abstract art",
+        "geometric art",
+        "pattern art"
+      ],
+      "reference": [
+        "abstract art",
+        "geometric art"
+      ],
+      "tp": 2,
+      "fp": 1,
+      "fn": 0,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_026",
+      "predicted": [
+        "oil pastel art",
+        "pastel & chalk art"
+      ],
+      "reference": [
+        "digital illustration",
+        "digital painting & illustration"
+      ],
+      "tp": 0,
+      "fp": 2,
+      "fn": 2,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_027",
+      "predicted": [
+        "painting",
+        "watercolor painting"
+      ],
+      "reference": [
+        "botanical art",
+        "floral painting",
+        "painting",
+        "watercolor painting"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 2,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_028",
+      "predicted": [
+        "fantasy art"
+      ],
+      "reference": [
+        "fantasy art"
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "exact_match": true
+    },
+    {
+      "review_id": "ART_029",
+      "predicted": [
+        "cubism",
+        "surrealism"
+      ],
+      "reference": [
+        "abstract art",
+        "cubism",
+        "expressionism",
+        "mixed-media art"
+      ],
+      "tp": 1,
+      "fp": 1,
+      "fn": 3,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_030",
+      "predicted": [
+        "painting",
+        "sunset & sunrise painting"
+      ],
+      "reference": [
+        "impressionism",
+        "oil painting",
+        "painting",
+        "sunset & sunrise painting"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 2,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_031",
+      "predicted": [
+        "forest & tree painting",
+        "painting"
+      ],
+      "reference": [
+        "forest & tree painting",
+        "oil painting",
+        "painting"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_032",
+      "predicted": [
+        "painting",
+        "portrait painting"
+      ],
+      "reference": [
+        "oil painting",
+        "painting",
+        "portrait painting"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_034",
+      "predicted": [
+        "animal painting",
+        "painting"
+      ],
+      "reference": [
+        "animal painting",
+        "oil painting",
+        "painting"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_035",
+      "predicted": [
+        "animal painting",
+        "painting"
+      ],
+      "reference": [
+        "animal painting",
+        "oil painting",
+        "painting",
+        "portrait painting"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 2,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_036",
+      "predicted": [
+        "pattern art",
+        "pointillism"
+      ],
+      "reference": [
+        "oil painting",
+        "painting",
+        "pointillism"
+      ],
+      "tp": 1,
+      "fp": 1,
+      "fn": 2,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_038",
+      "predicted": [
+        "floral painting",
+        "impressionism",
+        "painting",
+        "palette-knife art"
+      ],
+      "reference": [
+        "floral painting",
+        "impressionism",
+        "oil painting",
+        "painting"
+      ],
+      "tp": 3,
+      "fp": 1,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_039",
+      "predicted": [
+        "painting",
+        "watercolor painting"
+      ],
+      "reference": [
+        "painting",
+        "watercolor painting"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "exact_match": true
+    },
+    {
+      "review_id": "ART_041",
+      "predicted": [
+        "colored pencil art",
+        "drawing & sketching"
+      ],
+      "reference": [
+        "colored pencil art",
+        "drawing & sketching",
+        "graphite pencil drawing"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_042",
+      "predicted": [
+        "charcoal drawing",
+        "drawing & sketching"
+      ],
+      "reference": [
+        "charcoal drawing",
+        "drawing & sketching"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "exact_match": true
+    },
+    {
+      "review_id": "ART_043",
+      "predicted": [
+        "colored pencil art",
+        "drawing & sketching"
+      ],
+      "reference": [
+        "colored pencil art",
+        "drawing & sketching",
+        "graphite pencil drawing"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_044",
+      "predicted": [
+        "landscape painting",
+        "painting",
+        "palette-knife art"
+      ],
+      "reference": [
+        "drawing & sketching",
+        "figure & gesture drawing"
+      ],
+      "tp": 0,
+      "fp": 3,
+      "fn": 2,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_045",
+      "predicted": [
+        "drawing & sketching",
+        "figure & gesture drawing"
+      ],
+      "reference": [
+        "drawing & sketching",
+        "graphite pencil drawing",
+        "perspective drawing"
+      ],
+      "tp": 1,
+      "fp": 1,
+      "fn": 2,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_046",
+      "predicted": [
+        "drawing & sketching",
+        "ink art",
+        "pen & ink drawing"
+      ],
+      "reference": [
+        "drawing & sketching",
+        "ink art",
+        "pen & ink drawing"
+      ],
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "exact_match": true
+    },
+    {
+      "review_id": "ART_047",
+      "predicted": [
+        "gouache painting",
+        "painting"
+      ],
+      "reference": [
+        "gouache painting",
+        "landscape painting",
+        "mountain painting",
+        "painting"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 2,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_048",
+      "predicted": [
+        "landscape painting",
+        "painting",
+        "palette-knife art"
+      ],
+      "reference": [
+        "landscape painting",
+        "oil painting",
+        "painting"
+      ],
+      "tp": 2,
+      "fp": 1,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_049",
+      "predicted": [
+        "impressionism",
+        "oil painting",
+        "painting",
+        "pattern art",
+        "pointillism",
+        "post-impressionism"
+      ],
+      "reference": [
+        "oil painting",
+        "painting",
+        "pointillism",
+        "post-impressionism"
+      ],
+      "tp": 4,
+      "fp": 2,
+      "fn": 0,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_051",
+      "predicted": [
+        "drawing & sketching",
+        "ink art",
+        "pen & ink drawing"
+      ],
+      "reference": [
+        "drawing & sketching",
+        "ink art",
+        "pen & ink drawing",
+        "wash & blending techniques"
+      ],
+      "tp": 3,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_052",
+      "predicted": [
+        "painting",
+        "tempera painting"
+      ],
+      "reference": [
+        "decorative pattern painting",
+        "painting",
+        "tempera painting"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_053",
+      "predicted": [
+        "pastel & chalk art",
+        "soft pastel art"
+      ],
+      "reference": [
+        "pastel & chalk art",
+        "soft pastel art"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "exact_match": true
+    },
+    {
+      "review_id": "ART_054",
+      "predicted": [
+        "ocean & seascape painting",
+        "painting"
+      ],
+      "reference": [
+        "ocean & seascape painting",
+        "oil painting",
+        "painting"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_055",
+      "predicted": [
+        "ink art",
+        "ink wash & sumi-e painting"
+      ],
+      "reference": [
+        "ink art",
+        "ink wash & sumi-e painting",
+        "wash & blending techniques"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_056",
+      "predicted": [
+        "drawing & sketching",
+        "graphite pencil drawing"
+      ],
+      "reference": [
+        "drawing & sketching",
+        "figure & gesture drawing",
+        "graphite pencil drawing"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_058",
+      "predicted": [
+        "post-impressionism"
+      ],
+      "reference": [
+        "landscape painting",
+        "painting",
+        "post-impressionism"
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_059",
+      "predicted": [
+        "floral painting",
+        "painting",
+        "palette-knife art",
+        "still life painting"
+      ],
+      "reference": [
+        "floral painting",
+        "oil painting",
+        "painting",
+        "still life painting"
+      ],
+      "tp": 3,
+      "fp": 1,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_060",
+      "predicted": [
+        "drawing & sketching",
+        "graphite pencil drawing"
+      ],
+      "reference": [
+        "drawing & sketching",
+        "figure & gesture drawing",
+        "graphite pencil drawing"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_061",
+      "predicted": [
+        "drawing & sketching",
+        "perspective drawing"
+      ],
+      "reference": [
+        "drawing & sketching",
+        "perspective drawing"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "exact_match": true
+    },
+    {
+      "review_id": "ART_062",
+      "predicted": [
+        "drawing & sketching",
+        "perspective drawing"
+      ],
+      "reference": [
+        "drawing & sketching",
+        "perspective drawing"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "exact_match": true
+    },
+    {
+      "review_id": "ART_063",
+      "predicted": [
+        "ink art",
+        "ink wash & sumi-e painting"
+      ],
+      "reference": [
+        "ink art",
+        "ink wash & sumi-e painting",
+        "wash & blending techniques"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_064",
+      "predicted": [
+        "painting",
+        "sunset & sunrise painting"
+      ],
+      "reference": [
+        "impressionism",
+        "oil painting",
+        "painting",
+        "seasonal painting",
+        "sunset & sunrise painting"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 3,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_065",
+      "predicted": [
+        "ocean & seascape painting",
+        "painting"
+      ],
+      "reference": [
+        "impressionism",
+        "ocean & seascape painting",
+        "oil painting",
+        "painting"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 2,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_066",
+      "predicted": [
+        "painting",
+        "portrait painting"
+      ],
+      "reference": [
+        "oil painting",
+        "painting",
+        "portrait painting"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_067",
+      "predicted": [
+        "oil painting",
+        "painting"
+      ],
+      "reference": [
+        "landscape painting",
+        "oil painting",
+        "painting"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_068",
+      "predicted": [
+        "forest & tree painting",
+        "painting"
+      ],
+      "reference": [
+        "forest & tree painting",
+        "oil painting",
+        "painting"
+      ],
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_070",
+      "predicted": [
+        "botanical art"
+      ],
+      "reference": [
+        "botanical art",
+        "decorative pattern painting"
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_071",
+      "predicted": [
+        "butterfly art"
+      ],
+      "reference": [
+        "bird painting",
+        "botanical art",
+        "butterfly art"
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_072",
+      "predicted": [
+        "marbling art"
+      ],
+      "reference": [
+        "marbling art"
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "exact_match": true
+    },
+    {
+      "review_id": "ART_073",
+      "predicted": [
+        "bird painting"
+      ],
+      "reference": [
+        "botanical art"
+      ],
+      "tp": 0,
+      "fp": 1,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_074",
+      "predicted": [
+        "cityscape & architectural painting"
+      ],
+      "reference": [
+        "drawing & sketching",
+        "line art"
+      ],
+      "tp": 0,
+      "fp": 1,
+      "fn": 2,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_075",
+      "predicted": [
+        "silhouette painting"
+      ],
+      "reference": [
+        "drawing & sketching"
+      ],
+      "tp": 0,
+      "fp": 1,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_076",
+      "predicted": [
+        "mountain painting"
+      ],
+      "reference": [
+        "drawing & sketching"
+      ],
+      "tp": 0,
+      "fp": 1,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_077",
+      "predicted": [
+        "warli painting"
+      ],
+      "reference": [
+        "pattern art",
+        "warli painting"
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_078",
+      "predicted": [
+        "mosaic art"
+      ],
+      "reference": [
+        "mosaic art"
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "exact_match": true
+    },
+    {
+      "review_id": "ART_079",
+      "predicted": [
+        "acrylic painting"
+      ],
+      "reference": [
+        "acrylic painting",
+        "landscape painting",
+        "painting"
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "exact_match": false
+    },
+    {
+      "review_id": "ART_080",
+      "predicted": [
+        "fabric visual art"
+      ],
+      "reference": [
+        "fabric visual art"
+      ],
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "exact_match": true
+    }
+  ],
+  "clip_closed_set": {
+    "attemptable_reference_images": 35,
+    "evaluated": 0,
+    "inference_errors": 0,
+    "top1_accuracy": null,
+    "top3_accuracy": null,
+    "macro_f1_supported_classes": null
+  },
+  "clip_predictions": [],
+  "clip_errors": [],
+  "confusion_matrix": {
+    "Acrylic Painting": {
+      "Acrylic Painting": 0,
+      "Charcoal Drawing": 0,
+      "Digital Illustration": 0,
+      "Gouache Painting": 0,
+      "Graphite Pencil Drawing": 0,
+      "Oil Painting": 0,
+      "Oil Pastel Art": 0,
+      "Pen & Ink Drawing": 0,
+      "Soft Pastel Art": 0,
+      "Tempera Painting": 0,
+      "Watercolor Painting": 0
+    },
+    "Charcoal Drawing": {
+      "Acrylic Painting": 0,
+      "Charcoal Drawing": 0,
+      "Digital Illustration": 0,
+      "Gouache Painting": 0,
+      "Graphite Pencil Drawing": 0,
+      "Oil Painting": 0,
+      "Oil Pastel Art": 0,
+      "Pen & Ink Drawing": 0,
+      "Soft Pastel Art": 0,
+      "Tempera Painting": 0,
+      "Watercolor Painting": 0
+    },
+    "Digital Illustration": {
+      "Acrylic Painting": 0,
+      "Charcoal Drawing": 0,
+      "Digital Illustration": 0,
+      "Gouache Painting": 0,
+      "Graphite Pencil Drawing": 0,
+      "Oil Painting": 0,
+      "Oil Pastel Art": 0,
+      "Pen & Ink Drawing": 0,
+      "Soft Pastel Art": 0,
+      "Tempera Painting": 0,
+      "Watercolor Painting": 0
+    },
+    "Gouache Painting": {
+      "Acrylic Painting": 0,
+      "Charcoal Drawing": 0,
+      "Digital Illustration": 0,
+      "Gouache Painting": 0,
+      "Graphite Pencil Drawing": 0,
+      "Oil Painting": 0,
+      "Oil Pastel Art": 0,
+      "Pen & Ink Drawing": 0,
+      "Soft Pastel Art": 0,
+      "Tempera Painting": 0,
+      "Watercolor Painting": 0
+    },
+    "Graphite Pencil Drawing": {
+      "Acrylic Painting": 0,
+      "Charcoal Drawing": 0,
+      "Digital Illustration": 0,
+      "Gouache Painting": 0,
+      "Graphite Pencil Drawing": 0,
+      "Oil Painting": 0,
+      "Oil Pastel Art": 0,
+      "Pen & Ink Drawing": 0,
+      "Soft Pastel Art": 0,
+      "Tempera Painting": 0,
+      "Watercolor Painting": 0
+    },
+    "Oil Painting": {
+      "Acrylic Painting": 0,
+      "Charcoal Drawing": 0,
+      "Digital Illustration": 0,
+      "Gouache Painting": 0,
+      "Graphite Pencil Drawing": 0,
+      "Oil Painting": 0,
+      "Oil Pastel Art": 0,
+      "Pen & Ink Drawing": 0,
+      "Soft Pastel Art": 0,
+      "Tempera Painting": 0,
+      "Watercolor Painting": 0
+    },
+    "Oil Pastel Art": {
+      "Acrylic Painting": 0,
+      "Charcoal Drawing": 0,
+      "Digital Illustration": 0,
+      "Gouache Painting": 0,
+      "Graphite Pencil Drawing": 0,
+      "Oil Painting": 0,
+      "Oil Pastel Art": 0,
+      "Pen & Ink Drawing": 0,
+      "Soft Pastel Art": 0,
+      "Tempera Painting": 0,
+      "Watercolor Painting": 0
+    },
+    "Pen & Ink Drawing": {
+      "Acrylic Painting": 0,
+      "Charcoal Drawing": 0,
+      "Digital Illustration": 0,
+      "Gouache Painting": 0,
+      "Graphite Pencil Drawing": 0,
+      "Oil Painting": 0,
+      "Oil Pastel Art": 0,
+      "Pen & Ink Drawing": 0,
+      "Soft Pastel Art": 0,
+      "Tempera Painting": 0,
+      "Watercolor Painting": 0
+    },
+    "Soft Pastel Art": {
+      "Acrylic Painting": 0,
+      "Charcoal Drawing": 0,
+      "Digital Illustration": 0,
+      "Gouache Painting": 0,
+      "Graphite Pencil Drawing": 0,
+      "Oil Painting": 0,
+      "Oil Pastel Art": 0,
+      "Pen & Ink Drawing": 0,
+      "Soft Pastel Art": 0,
+      "Tempera Painting": 0,
+      "Watercolor Painting": 0
+    },
+    "Tempera Painting": {
+      "Acrylic Painting": 0,
+      "Charcoal Drawing": 0,
+      "Digital Illustration": 0,
+      "Gouache Painting": 0,
+      "Graphite Pencil Drawing": 0,
+      "Oil Painting": 0,
+      "Oil Pastel Art": 0,
+      "Pen & Ink Drawing": 0,
+      "Soft Pastel Art": 0,
+      "Tempera Painting": 0,
+      "Watercolor Painting": 0
+    },
+    "Watercolor Painting": {
+      "Acrylic Painting": 0,
+      "Charcoal Drawing": 0,
+      "Digital Illustration": 0,
+      "Gouache Painting": 0,
+      "Graphite Pencil Drawing": 0,
+      "Oil Painting": 0,
+      "Oil Pastel Art": 0,
+      "Pen & Ink Drawing": 0,
+      "Soft Pastel Art": 0,
+      "Tempera Painting": 0,
+      "Watercolor Painting": 0
+    }
+  },
+  "per_class": [
+    {
+      "class": "Acrylic Painting",
+      "support": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "class": "Charcoal Drawing",
+      "support": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "class": "Digital Illustration",
+      "support": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "class": "Gouache Painting",
+      "support": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "class": "Graphite Pencil Drawing",
+      "support": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "class": "Oil Painting",
+      "support": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "class": "Oil Pastel Art",
+      "support": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "class": "Pen & Ink Drawing",
+      "support": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "class": "Soft Pastel Art",
+      "support": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "class": "Tempera Painting",
+      "support": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    {
+      "class": "Watercolor Painting",
+      "support": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  ],
+  "recommendation_evaluation": "NOT MEASURED — no independent user relevance labels or interaction test set supplied",
+  "limitations": [
+    "Small convenience sample selected during earlier artwork collection; not a random or independent test set.",
+    "Historical screen evaluation measures agreement with publication disposition (including rights, relevance, safety and preferences), not a validated nudity detector.",
+    "Only four explicitly recorded nude or partially unclothed reference cases; cannot establish general detection accuracy.",
+    "Closed-set medium labels can overlap and some media cannot be distinguished reliably from an image alone.",
+    "No retraining or fine-tuning performed; results cannot be generalized to the full museum catalog.",
+    "Missing predictions are excluded and reported; do not substitute zero for undefined metrics."
+  ]
+}

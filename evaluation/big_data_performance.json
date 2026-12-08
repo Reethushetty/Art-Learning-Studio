@@ -1,0 +1,1263 @@
+{
+  "inventory": {
+    "bronze": {
+      "persistent_objects": 32,
+      "names": [
+        "art_category_families",
+        "art_educational_references",
+        "art_learning_website_resources",
+        "callibench_image_manifest",
+        "callibench_metadata",
+        "direct_art_learning_projects_v1",
+        "final_cover_candidates",
+        "finevideo_art_tutorials",
+        "howto100m_art_tutorials",
+        "ingestion_audit",
+        "learning_oriented_artwork_candidates_v3",
+        "museum_artwork_metadata",
+        "museum_category_candidates",
+        "openbrush_image_manifest",
+        "openbrush_metadata",
+        "openverse_artwork_candidates",
+        "openverse_artwork_shortlist",
+        "openverse_downloaded_images",
+        "openverse_visual_classification",
+        "original_art_taxonomy",
+        "original_image_asset_inventory",
+        "painting_learning_resources",
+        "pixel_art_image_manifest",
+        "pixel_art_metadata",
+        "refined_art_taxonomy",
+        "supplementary_generated_artwork",
+        "targeted_artwork_candidates",
+        "targeted_artwork_visual_review",
+        "targeted_downloaded_artwork",
+        "tutorial_artwork_image_recovery",
+        "tutorial_artwork_image_references",
+        "wikimedia_artwork_images"
+      ]
+    },
+    "silver": {
+      "persistent_objects": 47,
+      "names": [
+        "art_knowledge_topics",
+        "artwork_category_associations",
+        "artwork_classified",
+        "artwork_clip_predictions",
+        "artwork_curated",
+        "artwork_curated_gallery",
+        "artwork_evaluation_results",
+        "artwork_evaluation_sample",
+        "artwork_gallery_candidates",
+        "artwork_master",
+        "artwork_model_evaluation_metrics",
+        "artwork_quarantine",
+        "artwork_source_associations",
+        "artwork_staging",
+        "artwork_visual_review",
+        "category_directory",
+        "category_families",
+        "category_mapping",
+        "category_resource_associations",
+        "category_resource_associations_v2",
+        "category_resource_coverage",
+        "category_resource_coverage_v2",
+        "educational_reference_library",
+        "educational_resource_associations",
+        "educational_resource_master",
+        "guided_art_lessons",
+        "guided_lesson_category_associations",
+        "guided_lesson_knowledge_associations",
+        "guided_lesson_steps",
+        "guided_lesson_video_associations",
+        "knowledge_category_associations",
+        "knowledge_reference_associations",
+        "learning_modules",
+        "museum_artworks_cleaned",
+        "museum_discovery_candidates",
+        "original_categories",
+        "painting_lesson_candidates",
+        "painting_lesson_video_associations",
+        "painting_lessons_cleaned",
+        "refined_categories",
+        "silver_final_summary",
+        "silver_quality_validation",
+        "tutorial_video_associations",
+        "tutorial_video_candidates",
+        "tutorial_video_category_associations",
+        "tutorial_video_master",
+        "tutorial_videos_screened"
+      ]
+    },
+    "gold": {
+      "persistent_objects": 55,
+      "names": [
+        "artwork_catalog",
+        "category_directory",
+        "category_family_summary",
+        "educational_reference_directory",
+        "external_lesson_directory",
+        "external_lesson_video_links",
+        "featured_art_collections",
+        "featured_collection_artworks",
+        "featured_collection_learning",
+        "featured_collection_learning_index",
+        "featured_collection_museum_summary",
+        "featured_collection_subcategories",
+        "gallery_approved",
+        "gallery_catalog",
+        "gallery_category_associations",
+        "gallery_priority_verification",
+        "gallery_review_queue",
+        "gold_quality_validation",
+        "guided_lesson_category_links",
+        "guided_lesson_directory",
+        "guided_lesson_knowledge_links",
+        "guided_lesson_step_directory",
+        "guided_lesson_video_links",
+        "knowledge_category_links",
+        "knowledge_reference_links",
+        "knowledge_topic_directory",
+        "learning_category_index",
+        "learning_discovery_summary",
+        "learning_module_directory",
+        "learning_resource_directory",
+        "museum_catalog",
+        "museum_discovery_directory",
+        "museum_featured_collection_associations",
+        "museum_original_category_associations",
+        "museum_refined_category_candidates",
+        "museum_source_summary",
+        "open_access_cover_candidates",
+        "original_category_directory",
+        "original_category_navigation",
+        "platform_analytics",
+        "taxonomy_mapping",
+        "tutorial_category_associations",
+        "tutorial_directory",
+        "video_catalog",
+        "website_category_covers_v26",
+        "website_educational_category_links",
+        "website_educational_projects",
+        "website_final_category_covers",
+        "website_original_assets",
+        "website_public_category_covers_v36",
+        "website_reviewed_artwork_v26",
+        "website_starter_guides",
+        "website_tutorial_artwork_directory",
+        "website_tutorial_image_references",
+        "website_visual_review_queue"
+      ]
+    }
+  },
+  "table_metrics": [
+    {
+      "layer": "bronze",
+      "table": "museum_artwork_metadata",
+      "columns": 21,
+      "rows": 184297,
+      "count_timing": {
+        "runs": 3,
+        "seconds": [
+          0.540358,
+          0.344164,
+          0.356432
+        ],
+        "first_seconds": 0.540358,
+        "median_seconds": 0.356432,
+        "min_seconds": 0.344164,
+        "max_seconds": 0.540358
+      },
+      "format": "delta",
+      "delta_files": 1,
+      "size_bytes": 24977040,
+      "size_mib": 23.82
+    },
+    {
+      "layer": "bronze",
+      "table": "learning_oriented_artwork_candidates_v3",
+      "columns": 24,
+      "rows": 54,
+      "count_timing": {
+        "runs": 3,
+        "seconds": [
+          0.40566,
+          0.333543,
+          0.321452
+        ],
+        "first_seconds": 0.40566,
+        "median_seconds": 0.333543,
+        "min_seconds": 0.321452,
+        "max_seconds": 0.40566
+      },
+      "format": "delta",
+      "delta_files": 1,
+      "size_bytes": 21062,
+      "size_mib": 0.02
+    },
+    {
+      "layer": "bronze",
+      "table": "callibench_image_manifest",
+      "columns": 21,
+      "rows": 3330,
+      "count_timing": {
+        "runs": 3,
+        "seconds": [
+          0.329588,
+          0.294035,
+          0.312924
+        ],
+        "first_seconds": 0.329588,
+        "median_seconds": 0.312924,
+        "min_seconds": 0.294035,
+        "max_seconds": 0.329588
+      },
+      "format": "delta",
+      "delta_files": 1,
+      "size_bytes": 288707,
+      "size_mib": 0.275
+    },
+    {
+      "layer": "silver",
+      "table": "museum_artworks_cleaned",
+      "columns": 47,
+      "rows": 184297,
+      "count_timing": {
+        "runs": 3,
+        "seconds": [
+          0.315143,
+          0.313028,
+          0.331478
+        ],
+        "first_seconds": 0.315143,
+        "median_seconds": 0.315143,
+        "min_seconds": 0.313028,
+        "max_seconds": 0.331478
+      },
+      "format": "delta",
+      "delta_files": 2,
+      "size_bytes": 42754608,
+      "size_mib": 40.774
+    },
+    {
+      "layer": "silver",
+      "table": "artwork_category_associations",
+      "columns": 11,
+      "rows": 19758,
+      "count_timing": {
+        "runs": 3,
+        "seconds": [
+          0.310497,
+          0.284015,
+          0.289263
+        ],
+        "first_seconds": 0.310497,
+        "median_seconds": 0.289263,
+        "min_seconds": 0.284015,
+        "max_seconds": 0.310497
+      },
+      "format": "delta",
+      "delta_files": 1,
+      "size_bytes": 707610,
+      "size_mib": 0.675
+    },
+    {
+      "layer": "silver",
+      "table": "tutorial_video_associations",
+      "columns": 28,
+      "rows": 1362,
+      "count_timing": {
+        "runs": 3,
+        "seconds": [
+          0.324273,
+          0.274204,
+          0.267901
+        ],
+        "first_seconds": 0.324273,
+        "median_seconds": 0.274204,
+        "min_seconds": 0.267901,
+        "max_seconds": 0.324273
+      },
+      "format": "delta",
+      "delta_files": 3,
+      "size_bytes": 429134,
+      "size_mib": 0.409
+    },
+    {
+      "layer": "gold",
+      "table": "museum_catalog",
+      "columns": 30,
+      "rows": 184297,
+      "count_timing": {
+        "runs": 3,
+        "seconds": [
+          0.284646,
+          0.313992,
+          0.286152
+        ],
+        "first_seconds": 0.284646,
+        "median_seconds": 0.286152,
+        "min_seconds": 0.284646,
+        "max_seconds": 0.313992
+      },
+      "format": "delta",
+      "delta_files": 1,
+      "size_bytes": 24884673,
+      "size_mib": 23.732
+    },
+    {
+      "layer": "gold",
+      "table": "artwork_catalog",
+      "columns": 38,
+      "rows": 19570,
+      "count_timing": {
+        "runs": 3,
+        "seconds": [
+          0.277184,
+          0.301145,
+          0.293575
+        ],
+        "first_seconds": 0.277184,
+        "median_seconds": 0.293575,
+        "min_seconds": 0.277184,
+        "max_seconds": 0.301145
+      },
+      "format": "delta",
+      "delta_files": 1,
+      "size_bytes": 1812791,
+      "size_mib": 1.729
+    },
+    {
+      "layer": "gold",
+      "table": "gallery_category_associations",
+      "columns": 9,
+      "rows": 142,
+      "count_timing": {
+        "runs": 3,
+        "seconds": [
+          0.321225,
+          0.29402,
+          0.303164
+        ],
+        "first_seconds": 0.321225,
+        "median_seconds": 0.303164,
+        "min_seconds": 0.29402,
+        "max_seconds": 0.321225
+      },
+      "format": "delta",
+      "delta_files": 1,
+      "size_bytes": 9643,
+      "size_mib": 0.009
+    },
+    {
+      "layer": "gold",
+      "table": "website_public_category_covers_v36",
+      "columns": 10,
+      "rows": 120,
+      "count_timing": {
+        "runs": 3,
+        "seconds": [
+          0.277054,
+          0.278677,
+          0.290048
+        ],
+        "first_seconds": 0.277054,
+        "median_seconds": 0.278677,
+        "min_seconds": 0.277054,
+        "max_seconds": 0.290048
+      },
+      "format": "delta",
+      "delta_files": 1,
+      "size_bytes": 8735,
+      "size_mib": 0.008
+    },
+    {
+      "layer": "gold",
+      "table": "website_tutorial_artwork_directory",
+      "columns": 25,
+      "rows": 455,
+      "count_timing": {
+        "runs": 3,
+        "seconds": [
+          0.334072,
+          0.72766,
+          0.315258
+        ],
+        "first_seconds": 0.334072,
+        "median_seconds": 0.334072,
+        "min_seconds": 0.315258,
+        "max_seconds": 0.72766
+      },
+      "format": "delta",
+      "delta_files": 1,
+      "size_bytes": 45540,
+      "size_mib": 0.043
+    },
+    {
+      "layer": "gold",
+      "table": "gallery_catalog",
+      "columns": 45,
+      "rows": 161,
+      "count_timing": {
+        "runs": 3,
+        "seconds": [
+          0.652033,
+          0.274799,
+          0.284108
+        ],
+        "first_seconds": 0.652033,
+        "median_seconds": 0.284108,
+        "min_seconds": 0.274799,
+        "max_seconds": 0.652033
+      },
+      "format": "delta",
+      "delta_files": 1,
+      "size_bytes": 56000,
+      "size_mib": 0.053
+    }
+  ],
+  "delta_history": [
+    {
+      "layer": "bronze",
+      "table": "museum_artwork_metadata",
+      "version": 0,
+      "timestamp": "2026-12-03 07:11:24.678000",
+      "operation": "CREATE OR REPLACE TABLE AS SELECT",
+      "operation_metrics": {
+        "numFiles": "1",
+        "numRemovedFiles": "0",
+        "numRemovedBytes": "0",
+        "numDeletionVectorsRemoved": "0",
+        "numOutputRows": "184297",
+        "numOutputBytes": "24977040"
+      }
+    },
+    {
+      "layer": "bronze",
+      "table": "learning_oriented_artwork_candidates_v3",
+      "version": 0,
+      "timestamp": "2026-12-05 23:34:09.315000",
+      "operation": "CREATE OR REPLACE TABLE AS SELECT",
+      "operation_metrics": {
+        "numFiles": "1",
+        "numRemovedFiles": "0",
+        "numRemovedBytes": "0",
+        "numDeletionVectorsRemoved": "0",
+        "numOutputRows": "54",
+        "numOutputBytes": "21062"
+      }
+    },
+    {
+      "layer": "bronze",
+      "table": "callibench_image_manifest",
+      "version": 0,
+      "timestamp": "2026-12-03 07:11:06.963000",
+      "operation": "CREATE OR REPLACE TABLE AS SELECT",
+      "operation_metrics": {
+        "numFiles": "1",
+        "numRemovedFiles": "0",
+        "numRemovedBytes": "0",
+        "numDeletionVectorsRemoved": "0",
+        "numOutputRows": "3330",
+        "numOutputBytes": "288707"
+      }
+    },
+    {
+      "layer": "silver",
+      "table": "museum_artworks_cleaned",
+      "version": 2,
+      "timestamp": "2026-12-04 12:17:59.828000",
+      "operation": "COMPUTE STATS",
+      "operation_metrics": {}
+    },
+    {
+      "layer": "silver",
+      "table": "museum_artworks_cleaned",
+      "version": 1,
+      "timestamp": "2026-12-04 12:17:54.838000",
+      "operation": "SET TBLPROPERTIES",
+      "operation_metrics": {}
+    },
+    {
+      "layer": "silver",
+      "table": "museum_artworks_cleaned",
+      "version": 0,
+      "timestamp": "2026-12-03 07:46:00.353000",
+      "operation": "CREATE OR REPLACE TABLE AS SELECT",
+      "operation_metrics": {
+        "numFiles": "2",
+        "numRemovedFiles": "0",
+        "numRemovedBytes": "0",
+        "numDeletionVectorsRemoved": "0",
+        "numOutputRows": "184297",
+        "numOutputBytes": "42754608"
+      }
+    },
+    {
+      "layer": "silver",
+      "table": "artwork_category_associations",
+      "version": 0,
+      "timestamp": "2026-12-03 07:25:23.501000",
+      "operation": "CREATE OR REPLACE TABLE AS SELECT",
+      "operation_metrics": {
+        "numFiles": "1",
+        "numRemovedFiles": "0",
+        "numRemovedBytes": "0",
+        "numDeletionVectorsRemoved": "0",
+        "numOutputRows": "19758",
+        "numOutputBytes": "707610"
+      }
+    },
+    {
+      "layer": "silver",
+      "table": "tutorial_video_associations",
+      "version": 0,
+      "timestamp": "2026-12-03 07:49:10.713000",
+      "operation": "CREATE OR REPLACE TABLE AS SELECT",
+      "operation_metrics": {
+        "numFiles": "3",
+        "numRemovedFiles": "0",
+        "numRemovedBytes": "0",
+        "numDeletionVectorsRemoved": "0",
+        "numOutputRows": "1362",
+        "numOutputBytes": "429134"
+      }
+    },
+    {
+      "layer": "gold",
+      "table": "museum_catalog",
+      "version": 2,
+      "timestamp": "2026-12-05 13:20:31.035000",
+      "operation": "COMPUTE STATS",
+      "operation_metrics": {}
+    },
+    {
+      "layer": "gold",
+      "table": "museum_catalog",
+      "version": 1,
+      "timestamp": "2026-12-05 13:20:19.337000",
+      "operation": "SET TBLPROPERTIES",
+      "operation_metrics": {}
+    },
+    {
+      "layer": "gold",
+      "table": "museum_catalog",
+      "version": 0,
+      "timestamp": "2026-12-03 22:26:07.223000",
+      "operation": "CREATE OR REPLACE TABLE AS SELECT",
+      "operation_metrics": {
+        "numFiles": "1",
+        "numRemovedFiles": "0",
+        "numRemovedBytes": "0",
+        "numDeletionVectorsRemoved": "0",
+        "numOutputRows": "184297",
+        "numOutputBytes": "24884673"
+      }
+    },
+    {
+      "layer": "gold",
+      "table": "artwork_catalog",
+      "version": 2,
+      "timestamp": "2026-12-05 01:33:48.962000",
+      "operation": "COMPUTE STATS",
+      "operation_metrics": {}
+    },
+    {
+      "layer": "gold",
+      "table": "artwork_catalog",
+      "version": 1,
+      "timestamp": "2026-12-05 01:33:45.469000",
+      "operation": "SET TBLPROPERTIES",
+      "operation_metrics": {}
+    },
+    {
+      "layer": "gold",
+      "table": "artwork_catalog",
+      "version": 0,
+      "timestamp": "2026-12-03 18:39:36.667000",
+      "operation": "CREATE OR REPLACE TABLE AS SELECT",
+      "operation_metrics": {
+        "numFiles": "1",
+        "numRemovedFiles": "0",
+        "numRemovedBytes": "0",
+        "numDeletionVectorsRemoved": "0",
+        "numOutputRows": "19570",
+        "numOutputBytes": "1812791"
+      }
+    },
+    {
+      "layer": "gold",
+      "table": "gallery_category_associations",
+      "version": 0,
+      "timestamp": "2026-12-03 18:39:55.913000",
+      "operation": "CREATE OR REPLACE TABLE AS SELECT",
+      "operation_metrics": {
+        "numFiles": "1",
+        "numRemovedFiles": "0",
+        "numRemovedBytes": "0",
+        "numDeletionVectorsRemoved": "0",
+        "numOutputRows": "142",
+        "numOutputBytes": "9643"
+      }
+    },
+    {
+      "layer": "gold",
+      "table": "website_public_category_covers_v36",
+      "version": 3,
+      "timestamp": "2026-12-07 17:33:43.803000",
+      "operation": "CREATE OR REPLACE TABLE AS SELECT",
+      "operation_metrics": {
+        "numFiles": "1",
+        "numRemovedFiles": "1",
+        "numRemovedBytes": "7431",
+        "numDeletionVectorsRemoved": "0",
+        "numOutputRows": "120",
+        "numOutputBytes": "8735"
+      }
+    },
+    {
+      "layer": "gold",
+      "table": "website_public_category_covers_v36",
+      "version": 2,
+      "timestamp": "2026-12-07 06:06:07.314000",
+      "operation": "CREATE OR REPLACE TABLE AS SELECT",
+      "operation_metrics": {
+        "numFiles": "1",
+        "numRemovedFiles": "1",
+        "numRemovedBytes": "7808",
+        "numDeletionVectorsRemoved": "0",
+        "numOutputRows": "120",
+        "numOutputBytes": "7431"
+      }
+    },
+    {
+      "layer": "gold",
+      "table": "website_public_category_covers_v36",
+      "version": 1,
+      "timestamp": "2026-12-07 03:37:46.040000",
+      "operation": "CREATE OR REPLACE TABLE AS SELECT",
+      "operation_metrics": {
+        "numFiles": "1",
+        "numRemovedFiles": "1",
+        "numRemovedBytes": "7353",
+        "numDeletionVectorsRemoved": "0",
+        "numOutputRows": "120",
+        "numOutputBytes": "7808"
+      }
+    },
+    {
+      "layer": "gold",
+      "table": "website_public_category_covers_v36",
+      "version": 0,
+      "timestamp": "2026-12-06 21:45:38.592000",
+      "operation": "CREATE OR REPLACE TABLE AS SELECT",
+      "operation_metrics": {
+        "numFiles": "1",
+        "numRemovedFiles": "0",
+        "numRemovedBytes": "0",
+        "numDeletionVectorsRemoved": "0",
+        "numOutputRows": "120",
+        "numOutputBytes": "7353"
+      }
+    },
+    {
+      "layer": "gold",
+      "table": "website_tutorial_artwork_directory",
+      "version": 0,
+      "timestamp": "2026-12-05 23:55:02.567000",
+      "operation": "CREATE OR REPLACE TABLE AS SELECT",
+      "operation_metrics": {
+        "numFiles": "1",
+        "numRemovedFiles": "0",
+        "numRemovedBytes": "0",
+        "numDeletionVectorsRemoved": "0",
+        "numOutputRows": "455",
+        "numOutputBytes": "45540"
+      }
+    },
+    {
+      "layer": "gold",
+      "table": "gallery_catalog",
+      "version": 2,
+      "timestamp": "2026-12-05 01:33:28.448000",
+      "operation": "COMPUTE STATS",
+      "operation_metrics": {}
+    },
+    {
+      "layer": "gold",
+      "table": "gallery_catalog",
+      "version": 1,
+      "timestamp": "2026-12-05 01:33:25.055000",
+      "operation": "SET TBLPROPERTIES",
+      "operation_metrics": {}
+    },
+    {
+      "layer": "gold",
+      "table": "gallery_catalog",
+      "version": 0,
+      "timestamp": "2026-12-03 18:39:41.526000",
+      "operation": "CREATE OR REPLACE TABLE AS SELECT",
+      "operation_metrics": {
+        "numFiles": "1",
+        "numRemovedFiles": "0",
+        "numRemovedBytes": "0",
+        "numDeletionVectorsRemoved": "0",
+        "numOutputRows": "161",
+        "numOutputBytes": "56000"
+      }
+    }
+  ],
+  "data_quality": [
+    {
+      "table": "museum_catalog",
+      "rows": 184297,
+      "missing": {
+        "museum_uid": 0,
+        "source_record_id": 0,
+        "display_title": 0,
+        "source_name": 0,
+        "image_locator": 0
+      },
+      "keys": {
+        "museum_uid": {
+          "distinct_nonblank": 184297,
+          "repeated_nonblank_occurrences": 0
+        },
+        "source_record_id": {
+          "distinct_nonblank": 176414,
+          "repeated_nonblank_occurrences": 7883
+        }
+      }
+    },
+    {
+      "table": "artwork_catalog",
+      "rows": 19570,
+      "missing": {
+        "artwork_uid": 0,
+        "source_record_id": 100,
+        "display_title": 0,
+        "source_name": 0,
+        "license": 15868
+      },
+      "keys": {
+        "artwork_uid": {
+          "distinct_nonblank": 19570,
+          "repeated_nonblank_occurrences": 0
+        },
+        "source_record_id": {
+          "distinct_nonblank": 19469,
+          "repeated_nonblank_occurrences": 1
+        }
+      }
+    },
+    {
+      "table": "gallery_category_associations",
+      "rows": 142,
+      "missing": {
+        "artwork_uid": 0,
+        "refined_category_id": 0
+      },
+      "keys": {
+        "artwork_uid": {
+          "distinct_nonblank": 124,
+          "repeated_nonblank_occurrences": 18
+        },
+        "refined_category_id": {
+          "distinct_nonblank": 28,
+          "repeated_nonblank_occurrences": 114
+        }
+      }
+    },
+    {
+      "table": "website_public_category_covers_v36",
+      "rows": 120,
+      "missing": {
+        "category_id": 0
+      },
+      "keys": {
+        "category_id": {
+          "distinct_nonblank": 78,
+          "repeated_nonblank_occurrences": 42
+        }
+      }
+    },
+    {
+      "table": "website_tutorial_artwork_directory",
+      "rows": 455,
+      "missing": {
+        "lesson_uid": 0,
+        "source_name": 0,
+        "image_url": 0
+      },
+      "keys": {
+        "lesson_uid": {
+          "distinct_nonblank": 162,
+          "repeated_nonblank_occurrences": 293
+        }
+      }
+    },
+    {
+      "table": "gallery_catalog",
+      "rows": 161,
+      "missing": {
+        "artwork_uid": 0,
+        "source_record_id": 25,
+        "display_title": 0,
+        "source_name": 0,
+        "license": 6
+      },
+      "keys": {
+        "artwork_uid": {
+          "distinct_nonblank": 161,
+          "repeated_nonblank_occurrences": 0
+        },
+        "source_record_id": {
+          "distinct_nonblank": 136,
+          "repeated_nonblank_occurrences": 0
+        }
+      }
+    }
+  ],
+  "query_benchmarks": [
+    {
+      "table": "museum_catalog",
+      "operation": "group count, sort, top 15",
+      "group_column": "source_name",
+      "result": [
+        {
+          "source_name": "Chicago",
+          "count": 59060
+        },
+        {
+          "source_name": "Smithsonian_CHNDM",
+          "count": 54626
+        },
+        {
+          "source_name": "Cleveland",
+          "count": 41806
+        },
+        {
+          "source_name": "Smithsonian_NPG",
+          "count": 14698
+        },
+        {
+          "source_name": "Smithsonian_SAAM",
+          "count": 13010
+        },
+        {
+          "source_name": "MET",
+          "count": 1097
+        }
+      ],
+      "runs": 3,
+      "seconds": [
+        0.621272,
+        0.467162,
+        0.677982
+      ],
+      "first_seconds": 0.621272,
+      "median_seconds": 0.621272,
+      "min_seconds": 0.467162,
+      "max_seconds": 0.677982
+    },
+    {
+      "table": "artwork_catalog",
+      "operation": "group count, sort, top 15",
+      "group_column": "source_name",
+      "result": [
+        {
+          "source_name": "PixelArt",
+          "count": 15062
+        },
+        {
+          "source_name": "CalliBench",
+          "count": 3330
+        },
+        {
+          "source_name": "OpenBrush",
+          "count": 800
+        },
+        {
+          "source_name": "Wikimedia Commons",
+          "count": 311
+        },
+        {
+          "source_name": "flickr",
+          "count": 53
+        },
+        {
+          "source_name": "ChatGPT image generation",
+          "count": 6
+        },
+        {
+          "source_name": "wikimedia",
+          "count": 6
+        },
+        {
+          "source_name": "smithsonian",
+          "count": 1
+        },
+        {
+          "source_name": "wordpress",
+          "count": 1
+        }
+      ],
+      "runs": 3,
+      "seconds": [
+        0.396603,
+        0.439293,
+        0.595316
+      ],
+      "first_seconds": 0.396603,
+      "median_seconds": 0.439293,
+      "min_seconds": 0.396603,
+      "max_seconds": 0.595316
+    },
+    {
+      "table": "website_public_category_covers_v36",
+      "operation": "group count, sort, top 15",
+      "group_column": "cover_status",
+      "result": [
+        {
+          "cover_status": "real artwork",
+          "count": 65
+        },
+        {
+          "cover_status": "real artwork gap",
+          "count": 45
+        },
+        {
+          "cover_status": "illustration",
+          "count": 10
+        }
+      ],
+      "runs": 3,
+      "seconds": [
+        0.395865,
+        0.468031,
+        0.681583
+      ],
+      "first_seconds": 0.395865,
+      "median_seconds": 0.468031,
+      "min_seconds": 0.395865,
+      "max_seconds": 0.681583
+    }
+  ],
+  "bounded_volume_experiment": [
+    {
+      "requested_row_limit": 1000,
+      "actual_rows_processed": 1000,
+      "groups": 6,
+      "group_column": "source_name",
+      "runs": 3,
+      "seconds": [
+        0.813421,
+        0.815464,
+        1.472988
+      ],
+      "first_seconds": 0.813421,
+      "median_seconds": 0.815464,
+      "min_seconds": 0.813421,
+      "max_seconds": 1.472988
+    },
+    {
+      "requested_row_limit": 10000,
+      "actual_rows_processed": 10000,
+      "groups": 6,
+      "group_column": "source_name",
+      "runs": 3,
+      "seconds": [
+        0.496749,
+        0.517167,
+        0.50264
+      ],
+      "first_seconds": 0.496749,
+      "median_seconds": 0.50264,
+      "min_seconds": 0.496749,
+      "max_seconds": 0.517167
+    },
+    {
+      "requested_row_limit": 50000,
+      "actual_rows_processed": 50000,
+      "groups": 6,
+      "group_column": "source_name",
+      "runs": 3,
+      "seconds": [
+        0.490225,
+        0.527284,
+        0.456853
+      ],
+      "first_seconds": 0.490225,
+      "median_seconds": 0.490225,
+      "min_seconds": 0.456853,
+      "max_seconds": 0.527284
+    }
+  ],
+  "api_benchmarks": [
+    {
+      "scope": "all",
+      "category_id": 0,
+      "section": "artwork",
+      "offset": 0,
+      "limit": 24,
+      "total": 94,
+      "returned": 24,
+      "json_bytes": 41819,
+      "runs": 3,
+      "seconds": [
+        0.826595,
+        0.002921,
+        0.00285
+      ],
+      "first_seconds": 0.826595,
+      "median_seconds": 0.002921,
+      "min_seconds": 0.00285,
+      "max_seconds": 0.826595
+    },
+    {
+      "scope": "all",
+      "category_id": 0,
+      "section": "catalog",
+      "offset": 0,
+      "limit": 24,
+      "total": 19566,
+      "returned": 24,
+      "json_bytes": 40027,
+      "runs": 3,
+      "seconds": [
+        0.055084,
+        0.258614,
+        0.05465
+      ],
+      "first_seconds": 0.055084,
+      "median_seconds": 0.055084,
+      "min_seconds": 0.05465,
+      "max_seconds": 0.258614
+    },
+    {
+      "scope": "all",
+      "category_id": 0,
+      "section": "museum",
+      "offset": 0,
+      "limit": 24,
+      "total": 90435,
+      "returned": 24,
+      "json_bytes": 41224,
+      "runs": 3,
+      "seconds": [
+        4.428251,
+        0.126587,
+        0.125633
+      ],
+      "first_seconds": 4.428251,
+      "median_seconds": 0.126587,
+      "min_seconds": 0.125633,
+      "max_seconds": 4.428251
+    },
+    {
+      "scope": "collection",
+      "category_id": 1,
+      "section": "learning",
+      "offset": 0,
+      "limit": 24,
+      "total": 1115,
+      "returned": 24,
+      "json_bytes": 27420,
+      "runs": 3,
+      "seconds": [
+        2.135065,
+        1.990072,
+        2.022316
+      ],
+      "first_seconds": 2.135065,
+      "median_seconds": 2.022316,
+      "min_seconds": 1.990072,
+      "max_seconds": 2.135065
+    },
+    {
+      "scope": "collection",
+      "category_id": 1,
+      "section": "artwork",
+      "offset": 0,
+      "limit": 24,
+      "total": 37,
+      "returned": 24,
+      "json_bytes": 35777,
+      "runs": 3,
+      "seconds": [
+        0.122148,
+        0.092805,
+        0.095301
+      ],
+      "first_seconds": 0.122148,
+      "median_seconds": 0.095301,
+      "min_seconds": 0.092805,
+      "max_seconds": 0.122148
+    },
+    {
+      "scope": "collection",
+      "category_id": 2,
+      "section": "learning",
+      "offset": 0,
+      "limit": 24,
+      "total": 54,
+      "returned": 24,
+      "json_bytes": 27011,
+      "runs": 3,
+      "seconds": [
+        0.021933,
+        0.011647,
+        0.011388
+      ],
+      "first_seconds": 0.021933,
+      "median_seconds": 0.011647,
+      "min_seconds": 0.011388,
+      "max_seconds": 0.021933
+    },
+    {
+      "scope": "collection",
+      "category_id": 2,
+      "section": "artwork",
+      "offset": 0,
+      "limit": 24,
+      "total": 21,
+      "returned": 21,
+      "json_bytes": 27428,
+      "runs": 3,
+      "seconds": [
+        0.091169,
+        0.091747,
+        0.094298
+      ],
+      "first_seconds": 0.091169,
+      "median_seconds": 0.091747,
+      "min_seconds": 0.091169,
+      "max_seconds": 0.094298
+    },
+    {
+      "scope": "collection",
+      "category_id": 11,
+      "section": "learning",
+      "offset": 0,
+      "limit": 24,
+      "total": 4,
+      "returned": 4,
+      "json_bytes": 5302,
+      "runs": 3,
+      "seconds": [
+        0.026433,
+        0.011104,
+        0.010564
+      ],
+      "first_seconds": 0.026433,
+      "median_seconds": 0.011104,
+      "min_seconds": 0.010564,
+      "max_seconds": 0.026433
+    },
+    {
+      "scope": "collection",
+      "category_id": 11,
+      "section": "artwork",
+      "offset": 0,
+      "limit": 24,
+      "total": 0,
+      "returned": 0,
+      "json_bytes": 53,
+      "runs": 3,
+      "seconds": [
+        0.137599,
+        0.142615,
+        0.139778
+      ],
+      "first_seconds": 0.137599,
+      "median_seconds": 0.139778,
+      "min_seconds": 0.137599,
+      "max_seconds": 0.142615
+    },
+    {
+      "scope": "original",
+      "category_id": 17,
+      "section": "learning",
+      "offset": 0,
+      "limit": 24,
+      "total": 15,
+      "returned": 15,
+      "json_bytes": 18116,
+      "runs": 3,
+      "seconds": [
+        0.008751,
+        0.00353,
+        0.003373
+      ],
+      "first_seconds": 0.008751,
+      "median_seconds": 0.00353,
+      "min_seconds": 0.003373,
+      "max_seconds": 0.008751
+    },
+    {
+      "scope": "original",
+      "category_id": 17,
+      "section": "artwork",
+      "offset": 0,
+      "limit": 24,
+      "total": 5,
+      "returned": 5,
+      "json_bytes": 4080,
+      "runs": 3,
+      "seconds": [
+        0.044646,
+        0.044688,
+        0.044566
+      ],
+      "first_seconds": 0.044646,
+      "median_seconds": 0.044646,
+      "min_seconds": 0.044566,
+      "max_seconds": 0.044688
+    },
+    {
+      "scope": "all",
+      "category_id": 0,
+      "section": "museum",
+      "offset": 24,
+      "limit": 24,
+      "total": 90435,
+      "returned": 24,
+      "json_bytes": 42594,
+      "runs": 3,
+      "seconds": [
+        0.119394,
+        0.116104,
+        0.116452
+      ],
+      "first_seconds": 0.119394,
+      "median_seconds": 0.116452,
+      "min_seconds": 0.116104,
+      "max_seconds": 0.119394
+    }
+  ],
+  "errors": [],
+  "backend_initialization_seconds": 0.175861,
+  "notes": [
+    "Only representative tables are counted; table counts can overlap across layers and must not be added as unique records.",
+    "SHOW TABLES lists persistent objects including views where visible; table selection is recorded.",
+    "Timings are wall-clock seconds in this Serverless session; repeated runs may benefit from caching or metadata optimizations.",
+    "Delta operation metrics are historical values when available, not reconstructed ingestion durations.",
+    "The row-limit experiment is not a controlled scalability or Spark-versus-single-machine comparison.",
+    "API timings include in-process endpoint execution and JSON encoding, not HTTP transport or browser rendering.",
+    "Missing fields and repeated keys require interpretation by table grain; they are not automatically data errors.",
+    "No cache clearing, table updates, new downloads, or artwork changes were performed."
+  ],
+  "summary": {
+    "inventory_objects": {
+      "bronze": 32,
+      "silver": 47,
+      "gold": 55
+    },
+    "representative_objects_measured": 12,
+    "quality_profiles": 6,
+    "aggregation_benchmarks": 3,
+    "bounded_volume_tests": 3,
+    "api_benchmarks": 12,
+    "errors_or_unavailable_checks": 0
+  }
+}

@@ -1,0 +1,6066 @@
+{
+  "summary": {
+    "category_routes_checked": 120,
+    "canonical_categories_checked": 104,
+    "api_section_errors": 0,
+    "canonical_categories_with_learning_records": 79,
+    "canonical_categories_with_knowledge_records": 71,
+    "canonical_categories_with_guided_projects": 27,
+    "canonical_categories_with_any_educational_content": 104,
+    "canonical_categories_with_no_educational_content": 0,
+    "canonical_categories_with_material_field_evidence": 103,
+    "canonical_categories_with_technique_field_evidence": 97,
+    "canonical_categories_with_palette_field_evidence": 27,
+    "canonical_categories_with_video_link_evidence": 56,
+    "canonical_categories_with_selected_image_records": 72,
+    "missing_local_link_occurrences": 0,
+    "starter_guides_passed": 25,
+    "starter_guides_expected": 25,
+    "sections_with_truncated_evidence_scan": 0
+  },
+  "categories": [
+    {
+      "scope": "collection",
+      "category_id": 1,
+      "category_name": "Painting",
+      "canonical_scope": "collection",
+      "canonical_id": 1,
+      "cover_status": "real artwork",
+      "learning_total": 1115,
+      "knowledge_total": 11,
+      "guided_total": 5,
+      "artwork_total": 37,
+      "materials_evidence_records": 362,
+      "techniques_evidence_records": 16,
+      "description_evidence_records": 16,
+      "palette_evidence_records": 5,
+      "external_links": 1115,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 432,
+      "artwork_image_records": 35
+    },
+    {
+      "scope": "original",
+      "category_id": 1,
+      "category_name": "Painting",
+      "canonical_scope": "collection",
+      "canonical_id": 1,
+      "cover_status": "real artwork",
+      "learning_total": 1083,
+      "knowledge_total": 7,
+      "guided_total": 5,
+      "artwork_total": 32,
+      "materials_evidence_records": 358,
+      "techniques_evidence_records": 12,
+      "description_evidence_records": 12,
+      "palette_evidence_records": 5,
+      "external_links": 1083,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 401,
+      "artwork_image_records": 30
+    },
+    {
+      "scope": "collection",
+      "category_id": 2,
+      "category_name": "Drawing & Sketching",
+      "canonical_scope": "collection",
+      "canonical_id": 2,
+      "cover_status": "real artwork",
+      "learning_total": 54,
+      "knowledge_total": 3,
+      "guided_total": 0,
+      "artwork_total": 21,
+      "materials_evidence_records": 3,
+      "techniques_evidence_records": 3,
+      "description_evidence_records": 3,
+      "palette_evidence_records": 0,
+      "external_links": 54,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 27,
+      "artwork_image_records": 17
+    },
+    {
+      "scope": "original",
+      "category_id": 8,
+      "category_name": "Drawing & Sketching",
+      "canonical_scope": "collection",
+      "canonical_id": 2,
+      "cover_status": "real artwork",
+      "learning_total": 46,
+      "knowledge_total": 3,
+      "guided_total": 0,
+      "artwork_total": 20,
+      "materials_evidence_records": 3,
+      "techniques_evidence_records": 3,
+      "description_evidence_records": 3,
+      "palette_evidence_records": 0,
+      "external_links": 46,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 23,
+      "artwork_image_records": 17
+    },
+    {
+      "scope": "collection",
+      "category_id": 3,
+      "category_name": "Abstract Art",
+      "canonical_scope": "collection",
+      "canonical_id": 3,
+      "cover_status": "real artwork",
+      "learning_total": 2,
+      "knowledge_total": 5,
+      "guided_total": 2,
+      "artwork_total": 3,
+      "materials_evidence_records": 7,
+      "techniques_evidence_records": 7,
+      "description_evidence_records": 7,
+      "palette_evidence_records": 2,
+      "external_links": 2,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 2,
+      "artwork_image_records": 3
+    },
+    {
+      "scope": "original",
+      "category_id": 2,
+      "category_name": "Abstract Art",
+      "canonical_scope": "collection",
+      "canonical_id": 3,
+      "cover_status": "real artwork",
+      "learning_total": 2,
+      "knowledge_total": 4,
+      "guided_total": 1,
+      "artwork_total": 3,
+      "materials_evidence_records": 5,
+      "techniques_evidence_records": 5,
+      "description_evidence_records": 5,
+      "palette_evidence_records": 1,
+      "external_links": 2,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 2,
+      "artwork_image_records": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 35,
+      "category_name": "Abstract Art",
+      "canonical_scope": "collection",
+      "canonical_id": 3,
+      "cover_status": "real artwork",
+      "learning_total": 0,
+      "knowledge_total": 4,
+      "guided_total": 1,
+      "artwork_total": 3,
+      "materials_evidence_records": 5,
+      "techniques_evidence_records": 5,
+      "description_evidence_records": 5,
+      "palette_evidence_records": 1,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 3
+    },
+    {
+      "scope": "collection",
+      "category_id": 4,
+      "category_name": "Fluid & Pour Art",
+      "canonical_scope": "collection",
+      "canonical_id": 4,
+      "cover_status": "illustration",
+      "learning_total": 3,
+      "knowledge_total": 1,
+      "guided_total": 2,
+      "artwork_total": 2,
+      "materials_evidence_records": 3,
+      "techniques_evidence_records": 3,
+      "description_evidence_records": 3,
+      "palette_evidence_records": 2,
+      "external_links": 3,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 2,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 3,
+      "category_name": "Fluid & Pour Art",
+      "canonical_scope": "collection",
+      "canonical_id": 4,
+      "cover_status": "illustration",
+      "learning_total": 3,
+      "knowledge_total": 1,
+      "guided_total": 1,
+      "artwork_total": 2,
+      "materials_evidence_records": 2,
+      "techniques_evidence_records": 2,
+      "description_evidence_records": 2,
+      "palette_evidence_records": 1,
+      "external_links": 3,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 2,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "collection",
+      "category_id": 5,
+      "category_name": "Texture & Relief Art",
+      "canonical_scope": "collection",
+      "canonical_id": 5,
+      "cover_status": "illustration",
+      "learning_total": 1,
+      "knowledge_total": 2,
+      "guided_total": 2,
+      "artwork_total": 3,
+      "materials_evidence_records": 4,
+      "techniques_evidence_records": 4,
+      "description_evidence_records": 4,
+      "palette_evidence_records": 2,
+      "external_links": 1,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 4,
+      "category_name": "Texture & Relief Art",
+      "canonical_scope": "collection",
+      "canonical_id": 5,
+      "cover_status": "illustration",
+      "learning_total": 1,
+      "knowledge_total": 2,
+      "guided_total": 1,
+      "artwork_total": 2,
+      "materials_evidence_records": 3,
+      "techniques_evidence_records": 3,
+      "description_evidence_records": 3,
+      "palette_evidence_records": 1,
+      "external_links": 1,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "collection",
+      "category_id": 6,
+      "category_name": "Palette-Knife Art",
+      "canonical_scope": "collection",
+      "canonical_id": 6,
+      "cover_status": "real artwork",
+      "learning_total": 96,
+      "knowledge_total": 5,
+      "guided_total": 3,
+      "artwork_total": 12,
+      "materials_evidence_records": 32,
+      "techniques_evidence_records": 8,
+      "description_evidence_records": 8,
+      "palette_evidence_records": 3,
+      "external_links": 96,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 48,
+      "artwork_image_records": 11
+    },
+    {
+      "scope": "original",
+      "category_id": 5,
+      "category_name": "Palette-Knife Art",
+      "canonical_scope": "collection",
+      "canonical_id": 6,
+      "cover_status": "real artwork",
+      "learning_total": 5,
+      "knowledge_total": 1,
+      "guided_total": 1,
+      "artwork_total": 2,
+      "materials_evidence_records": 2,
+      "techniques_evidence_records": 2,
+      "description_evidence_records": 2,
+      "palette_evidence_records": 1,
+      "external_links": 5,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 5,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "collection",
+      "category_id": 7,
+      "category_name": "Mixed-Media Art",
+      "canonical_scope": "collection",
+      "canonical_id": 7,
+      "cover_status": "real artwork",
+      "learning_total": 4,
+      "knowledge_total": 2,
+      "guided_total": 0,
+      "artwork_total": 3,
+      "materials_evidence_records": 2,
+      "techniques_evidence_records": 2,
+      "description_evidence_records": 2,
+      "palette_evidence_records": 0,
+      "external_links": 4,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 2,
+      "artwork_image_records": 2
+    },
+    {
+      "scope": "original",
+      "category_id": 6,
+      "category_name": "Mixed-Media Art",
+      "canonical_scope": "collection",
+      "canonical_id": 7,
+      "cover_status": "real artwork",
+      "learning_total": 4,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 3,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 4,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 2,
+      "artwork_image_records": 2
+    },
+    {
+      "scope": "collection",
+      "category_id": 8,
+      "category_name": "Ink Art",
+      "canonical_scope": "collection",
+      "canonical_id": 8,
+      "cover_status": "real artwork",
+      "learning_total": 10,
+      "knowledge_total": 4,
+      "guided_total": 0,
+      "artwork_total": 10,
+      "materials_evidence_records": 4,
+      "techniques_evidence_records": 4,
+      "description_evidence_records": 4,
+      "palette_evidence_records": 0,
+      "external_links": 10,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 4,
+      "artwork_image_records": 7
+    },
+    {
+      "scope": "original",
+      "category_id": 9,
+      "category_name": "Ink Art",
+      "canonical_scope": "collection",
+      "canonical_id": 8,
+      "cover_status": "real artwork",
+      "learning_total": 8,
+      "knowledge_total": 3,
+      "guided_total": 0,
+      "artwork_total": 8,
+      "materials_evidence_records": 3,
+      "techniques_evidence_records": 3,
+      "description_evidence_records": 3,
+      "palette_evidence_records": 0,
+      "external_links": 8,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 2,
+      "artwork_image_records": 5
+    },
+    {
+      "scope": "collection",
+      "category_id": 9,
+      "category_name": "Pastel & Chalk Art",
+      "canonical_scope": "collection",
+      "canonical_id": 9,
+      "cover_status": "real artwork",
+      "learning_total": 13,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 4,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 13,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 7,
+      "artwork_image_records": 3
+    },
+    {
+      "scope": "original",
+      "category_id": 11,
+      "category_name": "Pastel & Chalk Art",
+      "canonical_scope": "collection",
+      "canonical_id": 9,
+      "cover_status": "real artwork",
+      "learning_total": 13,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 4,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 13,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 7,
+      "artwork_image_records": 3
+    },
+    {
+      "scope": "collection",
+      "category_id": 10,
+      "category_name": "Pattern Art",
+      "canonical_scope": "collection",
+      "canonical_id": 10,
+      "cover_status": "real artwork",
+      "learning_total": 1,
+      "knowledge_total": 4,
+      "guided_total": 1,
+      "artwork_total": 12,
+      "materials_evidence_records": 5,
+      "techniques_evidence_records": 5,
+      "description_evidence_records": 5,
+      "palette_evidence_records": 1,
+      "external_links": 1,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 1,
+      "artwork_image_records": 9
+    },
+    {
+      "scope": "original",
+      "category_id": 22,
+      "category_name": "Pattern Art",
+      "canonical_scope": "collection",
+      "canonical_id": 10,
+      "cover_status": "real artwork",
+      "learning_total": 0,
+      "knowledge_total": 3,
+      "guided_total": 1,
+      "artwork_total": 7,
+      "materials_evidence_records": 4,
+      "techniques_evidence_records": 4,
+      "description_evidence_records": 4,
+      "palette_evidence_records": 1,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 6
+    },
+    {
+      "scope": "collection",
+      "category_id": 11,
+      "category_name": "Calligraphy & Lettering Art",
+      "canonical_scope": "collection",
+      "canonical_id": 11,
+      "cover_status": "real artwork gap",
+      "learning_total": 4,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 3,
+      "techniques_evidence_records": 3,
+      "description_evidence_records": 3,
+      "palette_evidence_records": 0,
+      "external_links": 1,
+      "local_guide_links": 3,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 23,
+      "category_name": "Calligraphy & Lettering Art",
+      "canonical_scope": "collection",
+      "canonical_id": 11,
+      "cover_status": "real artwork gap",
+      "learning_total": 2,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 1,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 75,
+      "category_name": "Calligraphy & Lettering Art",
+      "canonical_scope": "collection",
+      "canonical_id": 11,
+      "cover_status": "real artwork gap",
+      "learning_total": 2,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 1,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "collection",
+      "category_id": 12,
+      "category_name": "Digital Painting & Illustration",
+      "canonical_scope": "collection",
+      "canonical_id": 12,
+      "cover_status": "real artwork",
+      "learning_total": 21,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 3,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 21,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 20,
+      "artwork_image_records": 2
+    },
+    {
+      "scope": "original",
+      "category_id": 29,
+      "category_name": "Digital Painting & Illustration",
+      "canonical_scope": "collection",
+      "canonical_id": 12,
+      "cover_status": "real artwork",
+      "learning_total": 21,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 3,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 21,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 20,
+      "artwork_image_records": 2
+    },
+    {
+      "scope": "original",
+      "category_id": 7,
+      "category_name": "Collage Art",
+      "canonical_scope": "original",
+      "canonical_id": 7,
+      "cover_status": "real artwork gap",
+      "learning_total": 1,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 10,
+      "category_name": "Marker Art",
+      "canonical_scope": "original",
+      "canonical_id": 10,
+      "cover_status": "illustration",
+      "learning_total": 3,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 2,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 2,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 12,
+      "category_name": "Print & Stamp Art",
+      "canonical_scope": "original",
+      "canonical_id": 12,
+      "cover_status": "real artwork",
+      "learning_total": 1,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 2,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 2
+    },
+    {
+      "scope": "original",
+      "category_id": 13,
+      "category_name": "Paper Art",
+      "canonical_scope": "original",
+      "canonical_id": 13,
+      "cover_status": "real artwork",
+      "learning_total": 1,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 1,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 14,
+      "category_name": "Iris Folding Art",
+      "canonical_scope": "original",
+      "canonical_id": 14,
+      "cover_status": "illustration",
+      "learning_total": 1,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 15,
+      "category_name": "Marbling Art",
+      "canonical_scope": "original",
+      "canonical_id": 15,
+      "cover_status": "real artwork",
+      "learning_total": 1,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 1,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 16,
+      "category_name": "Fabric Visual Art",
+      "canonical_scope": "original",
+      "canonical_id": 16,
+      "cover_status": "real artwork",
+      "learning_total": 1,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 1,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 17,
+      "category_name": "String & Thread Art",
+      "canonical_scope": "original",
+      "canonical_id": 17,
+      "cover_status": "real artwork",
+      "learning_total": 15,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 5,
+      "materials_evidence_records": 0,
+      "techniques_evidence_records": 0,
+      "description_evidence_records": 0,
+      "palette_evidence_records": 0,
+      "external_links": 15,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 5,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 18,
+      "category_name": "Kinetic Art",
+      "canonical_scope": "original",
+      "canonical_id": 18,
+      "cover_status": "real artwork",
+      "learning_total": 1,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 1,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 19,
+      "category_name": "Optical / Illusion Art",
+      "canonical_scope": "original",
+      "canonical_id": 19,
+      "cover_status": "real artwork gap",
+      "learning_total": 0,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 47,
+      "category_name": "Optical Illusion Art",
+      "canonical_scope": "original",
+      "canonical_id": 19,
+      "cover_status": "real artwork gap",
+      "learning_total": 0,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 20,
+      "category_name": "Shadow & Light Art",
+      "canonical_scope": "original",
+      "canonical_id": 20,
+      "cover_status": "real artwork gap",
+      "learning_total": 1,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 21,
+      "category_name": "Geometric Art",
+      "canonical_scope": "original",
+      "canonical_id": 21,
+      "cover_status": "real artwork",
+      "learning_total": 0,
+      "knowledge_total": 3,
+      "guided_total": 1,
+      "artwork_total": 1,
+      "materials_evidence_records": 4,
+      "techniques_evidence_records": 4,
+      "description_evidence_records": 4,
+      "palette_evidence_records": 1,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 46,
+      "category_name": "Geometric Art",
+      "canonical_scope": "original",
+      "canonical_id": 21,
+      "cover_status": "real artwork",
+      "learning_total": 0,
+      "knowledge_total": 3,
+      "guided_total": 1,
+      "artwork_total": 1,
+      "materials_evidence_records": 4,
+      "techniques_evidence_records": 4,
+      "description_evidence_records": 4,
+      "palette_evidence_records": 1,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 24,
+      "category_name": "Spray & Airbrush Art",
+      "canonical_scope": "original",
+      "canonical_id": 24,
+      "cover_status": "real artwork gap",
+      "learning_total": 2,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 1,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 1,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 25,
+      "category_name": "Drip / Gravity / Splatter Art",
+      "canonical_scope": "original",
+      "canonical_id": 25,
+      "cover_status": "real artwork gap",
+      "learning_total": 0,
+      "knowledge_total": 1,
+      "guided_total": 1,
+      "artwork_total": 0,
+      "materials_evidence_records": 2,
+      "techniques_evidence_records": 2,
+      "description_evidence_records": 2,
+      "palette_evidence_records": 1,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 26,
+      "category_name": "Mosaic Art",
+      "canonical_scope": "original",
+      "canonical_id": 26,
+      "cover_status": "real artwork",
+      "learning_total": 1,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 1,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 27,
+      "category_name": "Pixel Art",
+      "canonical_scope": "original",
+      "canonical_id": 27,
+      "cover_status": "real artwork gap",
+      "learning_total": 1,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 28,
+      "category_name": "Glitch Art",
+      "canonical_scope": "original",
+      "canonical_id": 28,
+      "cover_status": "real artwork gap",
+      "learning_total": 1,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 30,
+      "category_name": "3D & Experimental Art",
+      "canonical_scope": "original",
+      "canonical_id": 30,
+      "cover_status": "real artwork gap",
+      "learning_total": 1,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 2,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 1,
+      "category_name": "Acrylic Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 1,
+      "cover_status": "real artwork",
+      "learning_total": 1036,
+      "knowledge_total": 4,
+      "guided_total": 5,
+      "artwork_total": 1,
+      "materials_evidence_records": 355,
+      "techniques_evidence_records": 9,
+      "description_evidence_records": 9,
+      "palette_evidence_records": 5,
+      "external_links": 1036,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 367,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 2,
+      "category_name": "Oil Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 2,
+      "cover_status": "real artwork",
+      "learning_total": 11,
+      "knowledge_total": 3,
+      "guided_total": 0,
+      "artwork_total": 17,
+      "materials_evidence_records": 3,
+      "techniques_evidence_records": 3,
+      "description_evidence_records": 3,
+      "palette_evidence_records": 0,
+      "external_links": 11,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 7,
+      "artwork_image_records": 17
+    },
+    {
+      "scope": "refined",
+      "category_id": 3,
+      "category_name": "Watercolor Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 3,
+      "cover_status": "real artwork",
+      "learning_total": 34,
+      "knowledge_total": 3,
+      "guided_total": 0,
+      "artwork_total": 3,
+      "materials_evidence_records": 3,
+      "techniques_evidence_records": 3,
+      "description_evidence_records": 3,
+      "palette_evidence_records": 0,
+      "external_links": 34,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 26,
+      "artwork_image_records": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 4,
+      "category_name": "Gouache Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 4,
+      "cover_status": "real artwork",
+      "learning_total": 3,
+      "knowledge_total": 2,
+      "guided_total": 0,
+      "artwork_total": 3,
+      "materials_evidence_records": 2,
+      "techniques_evidence_records": 2,
+      "description_evidence_records": 2,
+      "palette_evidence_records": 0,
+      "external_links": 3,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 1,
+      "artwork_image_records": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 5,
+      "category_name": "Tempera Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 5,
+      "cover_status": "real artwork",
+      "learning_total": 1,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 1,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 6,
+      "category_name": "Soft Pastel Art",
+      "canonical_scope": "refined",
+      "canonical_id": 6,
+      "cover_status": "real artwork",
+      "learning_total": 9,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 2,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 9,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 3,
+      "artwork_image_records": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 7,
+      "category_name": "Oil Pastel Art",
+      "canonical_scope": "refined",
+      "canonical_id": 7,
+      "cover_status": "real artwork",
+      "learning_total": 4,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 2,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 4,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 4,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 8,
+      "category_name": "Mixed-Media Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 8,
+      "cover_status": "real artwork gap",
+      "learning_total": 4,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 1,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 4,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 2,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 9,
+      "category_name": "Fluid & Pour Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 9,
+      "cover_status": "real artwork gap",
+      "learning_total": 3,
+      "knowledge_total": 1,
+      "guided_total": 1,
+      "artwork_total": 2,
+      "materials_evidence_records": 2,
+      "techniques_evidence_records": 2,
+      "description_evidence_records": 2,
+      "palette_evidence_records": 1,
+      "external_links": 3,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 2,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 10,
+      "category_name": "Palette-Knife Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 10,
+      "cover_status": "real artwork gap",
+      "learning_total": 5,
+      "knowledge_total": 1,
+      "guided_total": 1,
+      "artwork_total": 2,
+      "materials_evidence_records": 2,
+      "techniques_evidence_records": 2,
+      "description_evidence_records": 2,
+      "palette_evidence_records": 1,
+      "external_links": 5,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 5,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 11,
+      "category_name": "Impasto Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 11,
+      "cover_status": "real artwork gap",
+      "learning_total": 1,
+      "knowledge_total": 2,
+      "guided_total": 1,
+      "artwork_total": 1,
+      "materials_evidence_records": 3,
+      "techniques_evidence_records": 3,
+      "description_evidence_records": 3,
+      "palette_evidence_records": 1,
+      "external_links": 1,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 12,
+      "category_name": "Texture Paste Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 12,
+      "cover_status": "real artwork gap",
+      "learning_total": 1,
+      "knowledge_total": 1,
+      "guided_total": 1,
+      "artwork_total": 0,
+      "materials_evidence_records": 2,
+      "techniques_evidence_records": 2,
+      "description_evidence_records": 2,
+      "palette_evidence_records": 1,
+      "external_links": 1,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 13,
+      "category_name": "Drip & Splatter Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 13,
+      "cover_status": "real artwork gap",
+      "learning_total": 0,
+      "knowledge_total": 1,
+      "guided_total": 1,
+      "artwork_total": 0,
+      "materials_evidence_records": 2,
+      "techniques_evidence_records": 2,
+      "description_evidence_records": 2,
+      "palette_evidence_records": 1,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 14,
+      "category_name": "Spray & Airbrush Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 14,
+      "cover_status": "real artwork gap",
+      "learning_total": 2,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 1,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 1,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 15,
+      "category_name": "Sponge Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 15,
+      "cover_status": "real artwork gap",
+      "learning_total": 0,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 16,
+      "category_name": "Finger Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 16,
+      "cover_status": "real artwork gap",
+      "learning_total": 1,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 17,
+      "category_name": "Stencil Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 17,
+      "cover_status": "real artwork gap",
+      "learning_total": 0,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 18,
+      "category_name": "Canvas Collage Art",
+      "canonical_scope": "refined",
+      "canonical_id": 18,
+      "cover_status": "real artwork gap",
+      "learning_total": 1,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 19,
+      "category_name": "Gold Leaf & Metallic Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 19,
+      "cover_status": "real artwork gap",
+      "learning_total": 0,
+      "knowledge_total": 0,
+      "guided_total": 1,
+      "artwork_total": 1,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 1,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 20,
+      "category_name": "Dot Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 20,
+      "cover_status": "illustration",
+      "learning_total": 0,
+      "knowledge_total": 1,
+      "guided_total": 1,
+      "artwork_total": 3,
+      "materials_evidence_records": 2,
+      "techniques_evidence_records": 2,
+      "description_evidence_records": 2,
+      "palette_evidence_records": 1,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 21,
+      "category_name": "Pointillism",
+      "canonical_scope": "refined",
+      "canonical_id": 21,
+      "cover_status": "real artwork",
+      "learning_total": 1,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 2,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 1,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 1,
+      "artwork_image_records": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 22,
+      "category_name": "One-Stroke Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 22,
+      "cover_status": "real artwork gap",
+      "learning_total": 0,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 23,
+      "category_name": "Alcohol Ink Art",
+      "canonical_scope": "refined",
+      "canonical_id": 23,
+      "cover_status": "real artwork gap",
+      "learning_total": 1,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 24,
+      "category_name": "Wash & Blending Techniques",
+      "canonical_scope": "refined",
+      "canonical_id": 24,
+      "cover_status": "real artwork",
+      "learning_total": 3,
+      "knowledge_total": 5,
+      "guided_total": 3,
+      "artwork_total": 3,
+      "materials_evidence_records": 8,
+      "techniques_evidence_records": 8,
+      "description_evidence_records": 8,
+      "palette_evidence_records": 3,
+      "external_links": 3,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 1,
+      "artwork_image_records": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 25,
+      "category_name": "Graphite Pencil Drawing",
+      "canonical_scope": "refined",
+      "canonical_id": 25,
+      "cover_status": "real artwork",
+      "learning_total": 14,
+      "knowledge_total": 3,
+      "guided_total": 0,
+      "artwork_total": 6,
+      "materials_evidence_records": 3,
+      "techniques_evidence_records": 3,
+      "description_evidence_records": 3,
+      "palette_evidence_records": 0,
+      "external_links": 14,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 5,
+      "artwork_image_records": 5
+    },
+    {
+      "scope": "refined",
+      "category_id": 26,
+      "category_name": "Charcoal Drawing",
+      "canonical_scope": "refined",
+      "canonical_id": 26,
+      "cover_status": "real artwork",
+      "learning_total": 14,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 2,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 14,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 7,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 27,
+      "category_name": "Colored Pencil Art",
+      "canonical_scope": "refined",
+      "canonical_id": 27,
+      "cover_status": "real artwork",
+      "learning_total": 14,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 3,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 14,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 8,
+      "artwork_image_records": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 28,
+      "category_name": "Pen & Ink Drawing",
+      "canonical_scope": "refined",
+      "canonical_id": 28,
+      "cover_status": "real artwork",
+      "learning_total": 8,
+      "knowledge_total": 2,
+      "guided_total": 0,
+      "artwork_total": 4,
+      "materials_evidence_records": 2,
+      "techniques_evidence_records": 2,
+      "description_evidence_records": 2,
+      "palette_evidence_records": 0,
+      "external_links": 8,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 2,
+      "artwork_image_records": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 29,
+      "category_name": "Marker Illustration",
+      "canonical_scope": "refined",
+      "canonical_id": 29,
+      "cover_status": "real artwork gap",
+      "learning_total": 3,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 2,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 2,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 30,
+      "category_name": "Line Art",
+      "canonical_scope": "refined",
+      "canonical_id": 30,
+      "cover_status": "real artwork",
+      "learning_total": 3,
+      "knowledge_total": 2,
+      "guided_total": 0,
+      "artwork_total": 1,
+      "materials_evidence_records": 2,
+      "techniques_evidence_records": 2,
+      "description_evidence_records": 2,
+      "palette_evidence_records": 0,
+      "external_links": 3,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 2,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 31,
+      "category_name": "Doodle & Zentangle Art",
+      "canonical_scope": "refined",
+      "canonical_id": 31,
+      "cover_status": "real artwork",
+      "learning_total": 2,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 1,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 1,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 1,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 32,
+      "category_name": "Stippling & Cross-Hatching",
+      "canonical_scope": "refined",
+      "canonical_id": 32,
+      "cover_status": "real artwork",
+      "learning_total": 0,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 1,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 33,
+      "category_name": "Perspective Drawing",
+      "canonical_scope": "refined",
+      "canonical_id": 33,
+      "cover_status": "real artwork",
+      "learning_total": 5,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 3,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 5,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 34,
+      "category_name": "Figure & Gesture Drawing",
+      "canonical_scope": "refined",
+      "canonical_id": 34,
+      "cover_status": "real artwork",
+      "learning_total": 2,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 3,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 2,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 36,
+      "category_name": "Realism",
+      "canonical_scope": "refined",
+      "canonical_id": 36,
+      "cover_status": "real artwork gap",
+      "learning_total": 1,
+      "knowledge_total": 4,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 4,
+      "techniques_evidence_records": 4,
+      "description_evidence_records": 4,
+      "palette_evidence_records": 0,
+      "external_links": 1,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 1,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 37,
+      "category_name": "Hyperrealism",
+      "canonical_scope": "refined",
+      "canonical_id": 37,
+      "cover_status": "real artwork gap",
+      "learning_total": 0,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 38,
+      "category_name": "Impressionism",
+      "canonical_scope": "refined",
+      "canonical_id": 38,
+      "cover_status": "real artwork",
+      "learning_total": 1,
+      "knowledge_total": 3,
+      "guided_total": 0,
+      "artwork_total": 4,
+      "materials_evidence_records": 3,
+      "techniques_evidence_records": 3,
+      "description_evidence_records": 3,
+      "palette_evidence_records": 0,
+      "external_links": 1,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 1,
+      "artwork_image_records": 4
+    },
+    {
+      "scope": "refined",
+      "category_id": 39,
+      "category_name": "Post-Impressionism",
+      "canonical_scope": "refined",
+      "canonical_id": 39,
+      "cover_status": "real artwork",
+      "learning_total": 1,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 2,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 1,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 1,
+      "artwork_image_records": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 40,
+      "category_name": "Expressionism",
+      "canonical_scope": "refined",
+      "canonical_id": 40,
+      "cover_status": "real artwork gap",
+      "learning_total": 2,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 1,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 2,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 2,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 41,
+      "category_name": "Abstract Expressionism",
+      "canonical_scope": "refined",
+      "canonical_id": 41,
+      "cover_status": "real artwork gap",
+      "learning_total": 2,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 2,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 2,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 42,
+      "category_name": "Surrealism",
+      "canonical_scope": "refined",
+      "canonical_id": 42,
+      "cover_status": "real artwork gap",
+      "learning_total": 0,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 43,
+      "category_name": "Cubism",
+      "canonical_scope": "refined",
+      "canonical_id": 43,
+      "cover_status": "real artwork gap",
+      "learning_total": 0,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 1,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 44,
+      "category_name": "Pop Art",
+      "canonical_scope": "refined",
+      "canonical_id": 44,
+      "cover_status": "real artwork",
+      "learning_total": 0,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 1,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 45,
+      "category_name": "Minimalist Art",
+      "canonical_scope": "refined",
+      "canonical_id": 45,
+      "cover_status": "real artwork",
+      "learning_total": 0,
+      "knowledge_total": 2,
+      "guided_total": 0,
+      "artwork_total": 1,
+      "materials_evidence_records": 2,
+      "techniques_evidence_records": 2,
+      "description_evidence_records": 2,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 48,
+      "category_name": "Fantasy Art",
+      "canonical_scope": "refined",
+      "canonical_id": 48,
+      "cover_status": "real artwork",
+      "learning_total": 0,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 1,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 49,
+      "category_name": "Landscape Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 49,
+      "cover_status": "real artwork",
+      "learning_total": 42,
+      "knowledge_total": 3,
+      "guided_total": 2,
+      "artwork_total": 7,
+      "materials_evidence_records": 15,
+      "techniques_evidence_records": 5,
+      "description_evidence_records": 5,
+      "palette_evidence_records": 2,
+      "external_links": 42,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 21,
+      "artwork_image_records": 7
+    },
+    {
+      "scope": "refined",
+      "category_id": 50,
+      "category_name": "Mountain Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 50,
+      "cover_status": "real artwork",
+      "learning_total": 15,
+      "knowledge_total": 1,
+      "guided_total": 1,
+      "artwork_total": 2,
+      "materials_evidence_records": 7,
+      "techniques_evidence_records": 2,
+      "description_evidence_records": 2,
+      "palette_evidence_records": 1,
+      "external_links": 15,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 5,
+      "artwork_image_records": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 51,
+      "category_name": "Forest & Tree Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 51,
+      "cover_status": "real artwork",
+      "learning_total": 70,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 2,
+      "materials_evidence_records": 24,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 70,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 27,
+      "artwork_image_records": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 52,
+      "category_name": "Ocean & Seascape Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 52,
+      "cover_status": "real artwork",
+      "learning_total": 13,
+      "knowledge_total": 0,
+      "guided_total": 1,
+      "artwork_total": 3,
+      "materials_evidence_records": 4,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 1,
+      "external_links": 13,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 4,
+      "artwork_image_records": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 53,
+      "category_name": "Beach Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 53,
+      "cover_status": "illustration",
+      "learning_total": 26,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 1,
+      "materials_evidence_records": 8,
+      "techniques_evidence_records": 0,
+      "description_evidence_records": 0,
+      "palette_evidence_records": 0,
+      "external_links": 26,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 9,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 54,
+      "category_name": "Sunset & Sunrise Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 54,
+      "cover_status": "real artwork",
+      "learning_total": 45,
+      "knowledge_total": 3,
+      "guided_total": 1,
+      "artwork_total": 3,
+      "materials_evidence_records": 19,
+      "techniques_evidence_records": 4,
+      "description_evidence_records": 4,
+      "palette_evidence_records": 1,
+      "external_links": 45,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 17,
+      "artwork_image_records": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 55,
+      "category_name": "Galaxy & Space Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 55,
+      "cover_status": "illustration",
+      "learning_total": 10,
+      "knowledge_total": 2,
+      "guided_total": 1,
+      "artwork_total": 1,
+      "materials_evidence_records": 7,
+      "techniques_evidence_records": 3,
+      "description_evidence_records": 3,
+      "palette_evidence_records": 1,
+      "external_links": 10,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 4,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 56,
+      "category_name": "Moon & Night Sky Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 56,
+      "cover_status": "real artwork gap",
+      "learning_total": 18,
+      "knowledge_total": 0,
+      "guided_total": 2,
+      "artwork_total": 1,
+      "materials_evidence_records": 8,
+      "techniques_evidence_records": 2,
+      "description_evidence_records": 2,
+      "palette_evidence_records": 2,
+      "external_links": 18,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 7,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 57,
+      "category_name": "Northern Lights Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 57,
+      "cover_status": "illustration",
+      "learning_total": 7,
+      "knowledge_total": 2,
+      "guided_total": 1,
+      "artwork_total": 1,
+      "materials_evidence_records": 5,
+      "techniques_evidence_records": 3,
+      "description_evidence_records": 3,
+      "palette_evidence_records": 1,
+      "external_links": 7,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 3,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 58,
+      "category_name": "Floral Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 58,
+      "cover_status": "real artwork gap",
+      "learning_total": 50,
+      "knowledge_total": 3,
+      "guided_total": 1,
+      "artwork_total": 4,
+      "materials_evidence_records": 18,
+      "techniques_evidence_records": 4,
+      "description_evidence_records": 4,
+      "palette_evidence_records": 1,
+      "external_links": 50,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 24,
+      "artwork_image_records": 4
+    },
+    {
+      "scope": "refined",
+      "category_id": 59,
+      "category_name": "Botanical Art",
+      "canonical_scope": "refined",
+      "canonical_id": 59,
+      "cover_status": "real artwork",
+      "learning_total": 1,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 4,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 1,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 4
+    },
+    {
+      "scope": "refined",
+      "category_id": 60,
+      "category_name": "Animal Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 60,
+      "cover_status": "real artwork",
+      "learning_total": 37,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 2,
+      "materials_evidence_records": 8,
+      "techniques_evidence_records": 0,
+      "description_evidence_records": 0,
+      "palette_evidence_records": 0,
+      "external_links": 37,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 21,
+      "artwork_image_records": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 61,
+      "category_name": "Bird Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 61,
+      "cover_status": "real artwork gap",
+      "learning_total": 41,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 1,
+      "materials_evidence_records": 10,
+      "techniques_evidence_records": 0,
+      "description_evidence_records": 0,
+      "palette_evidence_records": 0,
+      "external_links": 41,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 22,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 62,
+      "category_name": "Butterfly Art",
+      "canonical_scope": "refined",
+      "canonical_id": 62,
+      "cover_status": "real artwork",
+      "learning_total": 9,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 1,
+      "materials_evidence_records": 3,
+      "techniques_evidence_records": 0,
+      "description_evidence_records": 0,
+      "palette_evidence_records": 0,
+      "external_links": 9,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 3,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 63,
+      "category_name": "Portrait Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 63,
+      "cover_status": "real artwork",
+      "learning_total": 4,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 3,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 4,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 3,
+      "artwork_image_records": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 64,
+      "category_name": "Still Life Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 64,
+      "cover_status": "real artwork",
+      "learning_total": 0,
+      "knowledge_total": 3,
+      "guided_total": 0,
+      "artwork_total": 1,
+      "materials_evidence_records": 3,
+      "techniques_evidence_records": 3,
+      "description_evidence_records": 3,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 65,
+      "category_name": "Cityscape & Architectural Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 65,
+      "cover_status": "real artwork gap",
+      "learning_total": 3,
+      "knowledge_total": 2,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 3,
+      "techniques_evidence_records": 2,
+      "description_evidence_records": 2,
+      "palette_evidence_records": 0,
+      "external_links": 3,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 2,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 66,
+      "category_name": "Seasonal Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 66,
+      "cover_status": "real artwork",
+      "learning_total": 163,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 1,
+      "materials_evidence_records": 55,
+      "techniques_evidence_records": 0,
+      "description_evidence_records": 0,
+      "palette_evidence_records": 0,
+      "external_links": 163,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 59,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 67,
+      "category_name": "Silhouette Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 67,
+      "cover_status": "real artwork gap",
+      "learning_total": 7,
+      "knowledge_total": 0,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 2,
+      "techniques_evidence_records": 0,
+      "description_evidence_records": 0,
+      "palette_evidence_records": 0,
+      "external_links": 7,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 4,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 68,
+      "category_name": "Mandala Art",
+      "canonical_scope": "refined",
+      "canonical_id": 68,
+      "cover_status": "real artwork gap",
+      "learning_total": 0,
+      "knowledge_total": 1,
+      "guided_total": 1,
+      "artwork_total": 3,
+      "materials_evidence_records": 2,
+      "techniques_evidence_records": 2,
+      "description_evidence_records": 2,
+      "palette_evidence_records": 1,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 69,
+      "category_name": "Madhubani Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 69,
+      "cover_status": "real artwork gap",
+      "learning_total": 0,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 70,
+      "category_name": "Warli Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 70,
+      "cover_status": "real artwork",
+      "learning_total": 0,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 1,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 71,
+      "category_name": "Gond Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 71,
+      "cover_status": "real artwork gap",
+      "learning_total": 0,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 72,
+      "category_name": "Pichwai Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 72,
+      "cover_status": "real artwork gap",
+      "learning_total": 0,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 73,
+      "category_name": "Kerala Mural-Style Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 73,
+      "cover_status": "real artwork gap",
+      "learning_total": 0,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 74,
+      "category_name": "Decorative Pattern Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 74,
+      "cover_status": "real artwork gap",
+      "learning_total": 0,
+      "knowledge_total": 3,
+      "guided_total": 1,
+      "artwork_total": 2,
+      "materials_evidence_records": 4,
+      "techniques_evidence_records": 4,
+      "description_evidence_records": 4,
+      "palette_evidence_records": 1,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 76,
+      "category_name": "Ink Wash & Sumi-e Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 76,
+      "cover_status": "real artwork",
+      "learning_total": 0,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 3,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 0,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 0,
+      "artwork_image_records": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 77,
+      "category_name": "Digital Painting",
+      "canonical_scope": "refined",
+      "canonical_id": 77,
+      "cover_status": "real artwork gap",
+      "learning_total": 3,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 0,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 3,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 2,
+      "artwork_image_records": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 78,
+      "category_name": "Digital Illustration",
+      "canonical_scope": "refined",
+      "canonical_id": 78,
+      "cover_status": "real artwork",
+      "learning_total": 19,
+      "knowledge_total": 1,
+      "guided_total": 0,
+      "artwork_total": 2,
+      "materials_evidence_records": 1,
+      "techniques_evidence_records": 1,
+      "description_evidence_records": 1,
+      "palette_evidence_records": 0,
+      "external_links": 19,
+      "local_guide_links": 0,
+      "missing_local_links": 0,
+      "video_link_evidence": 18,
+      "artwork_image_records": 2
+    }
+  ],
+  "api_errors": [],
+  "missing_local_links": [],
+  "starter_guides": [
+    {
+      "category_name": "Calligraphy & Lettering Art",
+      "scope": "collection",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Collage Art",
+      "scope": "original",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Marker Art",
+      "scope": "original",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Print & Stamp Art",
+      "scope": "original",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Paper Art",
+      "scope": "original",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Iris Folding Art",
+      "scope": "original",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Marbling Art",
+      "scope": "original",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Fabric Visual Art",
+      "scope": "original",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Kinetic Art",
+      "scope": "original",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Shadow & Light Art",
+      "scope": "original",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Calligraphy & Lettering Art",
+      "scope": "original",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Spray & Airbrush Art",
+      "scope": "original",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Mosaic Art",
+      "scope": "original",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Pixel Art",
+      "scope": "original",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Glitch Art",
+      "scope": "original",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "3D & Experimental Art",
+      "scope": "original",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Tempera Painting",
+      "scope": "refined",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Spray & Airbrush Painting",
+      "scope": "refined",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Finger Painting",
+      "scope": "refined",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Canvas Collage Art",
+      "scope": "refined",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Alcohol Ink Art",
+      "scope": "refined",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Marker Illustration",
+      "scope": "refined",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Doodle & Zentangle Art",
+      "scope": "refined",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Botanical Art",
+      "scope": "refined",
+      "api_found": true,
+      "local_file_exists": true
+    },
+    {
+      "category_name": "Calligraphy & Lettering Art",
+      "scope": "refined",
+      "api_found": true,
+      "local_file_exists": true
+    }
+  ],
+  "truncated_sections": [],
+  "api_timings": [
+    {
+      "scope": "collection",
+      "category_id": 1,
+      "section": "learning",
+      "seconds": 32.300024,
+      "pages_rows": 1115
+    },
+    {
+      "scope": "collection",
+      "category_id": 1,
+      "section": "knowledge",
+      "seconds": 0.004161,
+      "pages_rows": 11
+    },
+    {
+      "scope": "collection",
+      "category_id": 1,
+      "section": "guided",
+      "seconds": 0.003104,
+      "pages_rows": 5
+    },
+    {
+      "scope": "collection",
+      "category_id": 1,
+      "section": "artwork",
+      "seconds": 0.87952,
+      "pages_rows": 37
+    },
+    {
+      "scope": "original",
+      "category_id": 1,
+      "section": "learning",
+      "seconds": 0.583328,
+      "pages_rows": 1083
+    },
+    {
+      "scope": "original",
+      "category_id": 1,
+      "section": "knowledge",
+      "seconds": 0.000182,
+      "pages_rows": 7
+    },
+    {
+      "scope": "original",
+      "category_id": 1,
+      "section": "guided",
+      "seconds": 6.9e-05,
+      "pages_rows": 5
+    },
+    {
+      "scope": "original",
+      "category_id": 1,
+      "section": "artwork",
+      "seconds": 0.044311,
+      "pages_rows": 32
+    },
+    {
+      "scope": "collection",
+      "category_id": 2,
+      "section": "learning",
+      "seconds": 0.018336,
+      "pages_rows": 54
+    },
+    {
+      "scope": "collection",
+      "category_id": 2,
+      "section": "knowledge",
+      "seconds": 0.000417,
+      "pages_rows": 3
+    },
+    {
+      "scope": "collection",
+      "category_id": 2,
+      "section": "guided",
+      "seconds": 0.000145,
+      "pages_rows": 0
+    },
+    {
+      "scope": "collection",
+      "category_id": 2,
+      "section": "artwork",
+      "seconds": 0.100309,
+      "pages_rows": 21
+    },
+    {
+      "scope": "original",
+      "category_id": 8,
+      "section": "learning",
+      "seconds": 0.004517,
+      "pages_rows": 46
+    },
+    {
+      "scope": "original",
+      "category_id": 8,
+      "section": "knowledge",
+      "seconds": 0.000198,
+      "pages_rows": 3
+    },
+    {
+      "scope": "original",
+      "category_id": 8,
+      "section": "guided",
+      "seconds": 7.1e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 8,
+      "section": "artwork",
+      "seconds": 0.04381,
+      "pages_rows": 20
+    },
+    {
+      "scope": "collection",
+      "category_id": 3,
+      "section": "learning",
+      "seconds": 0.023214,
+      "pages_rows": 2
+    },
+    {
+      "scope": "collection",
+      "category_id": 3,
+      "section": "knowledge",
+      "seconds": 0.000353,
+      "pages_rows": 5
+    },
+    {
+      "scope": "collection",
+      "category_id": 3,
+      "section": "guided",
+      "seconds": 0.000141,
+      "pages_rows": 2
+    },
+    {
+      "scope": "collection",
+      "category_id": 3,
+      "section": "artwork",
+      "seconds": 0.132019,
+      "pages_rows": 3
+    },
+    {
+      "scope": "original",
+      "category_id": 2,
+      "section": "learning",
+      "seconds": 0.003705,
+      "pages_rows": 2
+    },
+    {
+      "scope": "original",
+      "category_id": 2,
+      "section": "knowledge",
+      "seconds": 0.000117,
+      "pages_rows": 4
+    },
+    {
+      "scope": "original",
+      "category_id": 2,
+      "section": "guided",
+      "seconds": 4.7e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 2,
+      "section": "artwork",
+      "seconds": 0.043895,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 35,
+      "section": "learning",
+      "seconds": 0.003201,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 35,
+      "section": "knowledge",
+      "seconds": 8.9e-05,
+      "pages_rows": 4
+    },
+    {
+      "scope": "refined",
+      "category_id": 35,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 35,
+      "section": "artwork",
+      "seconds": 0.043459,
+      "pages_rows": 3
+    },
+    {
+      "scope": "collection",
+      "category_id": 4,
+      "section": "learning",
+      "seconds": 0.015203,
+      "pages_rows": 3
+    },
+    {
+      "scope": "collection",
+      "category_id": 4,
+      "section": "knowledge",
+      "seconds": 0.000206,
+      "pages_rows": 1
+    },
+    {
+      "scope": "collection",
+      "category_id": 4,
+      "section": "guided",
+      "seconds": 9.6e-05,
+      "pages_rows": 2
+    },
+    {
+      "scope": "collection",
+      "category_id": 4,
+      "section": "artwork",
+      "seconds": 0.088223,
+      "pages_rows": 2
+    },
+    {
+      "scope": "original",
+      "category_id": 3,
+      "section": "learning",
+      "seconds": 0.003232,
+      "pages_rows": 3
+    },
+    {
+      "scope": "original",
+      "category_id": 3,
+      "section": "knowledge",
+      "seconds": 9.7e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 3,
+      "section": "guided",
+      "seconds": 4e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 3,
+      "section": "artwork",
+      "seconds": 0.043704,
+      "pages_rows": 2
+    },
+    {
+      "scope": "collection",
+      "category_id": 5,
+      "section": "learning",
+      "seconds": 0.015581,
+      "pages_rows": 1
+    },
+    {
+      "scope": "collection",
+      "category_id": 5,
+      "section": "knowledge",
+      "seconds": 0.000243,
+      "pages_rows": 2
+    },
+    {
+      "scope": "collection",
+      "category_id": 5,
+      "section": "guided",
+      "seconds": 0.000107,
+      "pages_rows": 2
+    },
+    {
+      "scope": "collection",
+      "category_id": 5,
+      "section": "artwork",
+      "seconds": 0.08877,
+      "pages_rows": 3
+    },
+    {
+      "scope": "original",
+      "category_id": 4,
+      "section": "learning",
+      "seconds": 0.003369,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 4,
+      "section": "knowledge",
+      "seconds": 0.000112,
+      "pages_rows": 2
+    },
+    {
+      "scope": "original",
+      "category_id": 4,
+      "section": "guided",
+      "seconds": 4.6e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 4,
+      "section": "artwork",
+      "seconds": 0.0436,
+      "pages_rows": 2
+    },
+    {
+      "scope": "collection",
+      "category_id": 6,
+      "section": "learning",
+      "seconds": 0.032326,
+      "pages_rows": 96
+    },
+    {
+      "scope": "collection",
+      "category_id": 6,
+      "section": "knowledge",
+      "seconds": 0.00025,
+      "pages_rows": 5
+    },
+    {
+      "scope": "collection",
+      "category_id": 6,
+      "section": "guided",
+      "seconds": 0.000111,
+      "pages_rows": 3
+    },
+    {
+      "scope": "collection",
+      "category_id": 6,
+      "section": "artwork",
+      "seconds": 0.088575,
+      "pages_rows": 12
+    },
+    {
+      "scope": "original",
+      "category_id": 5,
+      "section": "learning",
+      "seconds": 0.003246,
+      "pages_rows": 5
+    },
+    {
+      "scope": "original",
+      "category_id": 5,
+      "section": "knowledge",
+      "seconds": 9.8e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 5,
+      "section": "guided",
+      "seconds": 4.1e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 5,
+      "section": "artwork",
+      "seconds": 0.043698,
+      "pages_rows": 2
+    },
+    {
+      "scope": "collection",
+      "category_id": 7,
+      "section": "learning",
+      "seconds": 0.015744,
+      "pages_rows": 4
+    },
+    {
+      "scope": "collection",
+      "category_id": 7,
+      "section": "knowledge",
+      "seconds": 0.000226,
+      "pages_rows": 2
+    },
+    {
+      "scope": "collection",
+      "category_id": 7,
+      "section": "guided",
+      "seconds": 8.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "collection",
+      "category_id": 7,
+      "section": "artwork",
+      "seconds": 0.08816,
+      "pages_rows": 3
+    },
+    {
+      "scope": "original",
+      "category_id": 6,
+      "section": "learning",
+      "seconds": 0.00322,
+      "pages_rows": 4
+    },
+    {
+      "scope": "original",
+      "category_id": 6,
+      "section": "knowledge",
+      "seconds": 9.7e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 6,
+      "section": "guided",
+      "seconds": 4.1e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 6,
+      "section": "artwork",
+      "seconds": 0.043649,
+      "pages_rows": 3
+    },
+    {
+      "scope": "collection",
+      "category_id": 8,
+      "section": "learning",
+      "seconds": 0.016302,
+      "pages_rows": 10
+    },
+    {
+      "scope": "collection",
+      "category_id": 8,
+      "section": "knowledge",
+      "seconds": 0.000293,
+      "pages_rows": 4
+    },
+    {
+      "scope": "collection",
+      "category_id": 8,
+      "section": "guided",
+      "seconds": 0.0001,
+      "pages_rows": 0
+    },
+    {
+      "scope": "collection",
+      "category_id": 8,
+      "section": "artwork",
+      "seconds": 0.088621,
+      "pages_rows": 10
+    },
+    {
+      "scope": "original",
+      "category_id": 9,
+      "section": "learning",
+      "seconds": 0.003639,
+      "pages_rows": 8
+    },
+    {
+      "scope": "original",
+      "category_id": 9,
+      "section": "knowledge",
+      "seconds": 0.000125,
+      "pages_rows": 3
+    },
+    {
+      "scope": "original",
+      "category_id": 9,
+      "section": "guided",
+      "seconds": 4.9e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 9,
+      "section": "artwork",
+      "seconds": 0.043772,
+      "pages_rows": 8
+    },
+    {
+      "scope": "collection",
+      "category_id": 9,
+      "section": "learning",
+      "seconds": 0.015633,
+      "pages_rows": 13
+    },
+    {
+      "scope": "collection",
+      "category_id": 9,
+      "section": "knowledge",
+      "seconds": 0.000234,
+      "pages_rows": 1
+    },
+    {
+      "scope": "collection",
+      "category_id": 9,
+      "section": "guided",
+      "seconds": 8.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "collection",
+      "category_id": 9,
+      "section": "artwork",
+      "seconds": 0.088696,
+      "pages_rows": 4
+    },
+    {
+      "scope": "original",
+      "category_id": 11,
+      "section": "learning",
+      "seconds": 0.003464,
+      "pages_rows": 13
+    },
+    {
+      "scope": "original",
+      "category_id": 11,
+      "section": "knowledge",
+      "seconds": 0.000113,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 11,
+      "section": "guided",
+      "seconds": 4.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 11,
+      "section": "artwork",
+      "seconds": 0.045056,
+      "pages_rows": 4
+    },
+    {
+      "scope": "collection",
+      "category_id": 10,
+      "section": "learning",
+      "seconds": 0.016193,
+      "pages_rows": 1
+    },
+    {
+      "scope": "collection",
+      "category_id": 10,
+      "section": "knowledge",
+      "seconds": 0.000279,
+      "pages_rows": 4
+    },
+    {
+      "scope": "collection",
+      "category_id": 10,
+      "section": "guided",
+      "seconds": 0.000109,
+      "pages_rows": 1
+    },
+    {
+      "scope": "collection",
+      "category_id": 10,
+      "section": "artwork",
+      "seconds": 0.091171,
+      "pages_rows": 12
+    },
+    {
+      "scope": "original",
+      "category_id": 22,
+      "section": "learning",
+      "seconds": 0.003537,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 22,
+      "section": "knowledge",
+      "seconds": 0.000115,
+      "pages_rows": 3
+    },
+    {
+      "scope": "original",
+      "category_id": 22,
+      "section": "guided",
+      "seconds": 4.7e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 22,
+      "section": "artwork",
+      "seconds": 0.043674,
+      "pages_rows": 7
+    },
+    {
+      "scope": "collection",
+      "category_id": 11,
+      "section": "learning",
+      "seconds": 0.022306,
+      "pages_rows": 4
+    },
+    {
+      "scope": "collection",
+      "category_id": 11,
+      "section": "knowledge",
+      "seconds": 0.000244,
+      "pages_rows": 0
+    },
+    {
+      "scope": "collection",
+      "category_id": 11,
+      "section": "guided",
+      "seconds": 9.9e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "collection",
+      "category_id": 11,
+      "section": "artwork",
+      "seconds": 0.137675,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 23,
+      "section": "learning",
+      "seconds": 0.003261,
+      "pages_rows": 2
+    },
+    {
+      "scope": "original",
+      "category_id": 23,
+      "section": "knowledge",
+      "seconds": 0.000103,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 23,
+      "section": "guided",
+      "seconds": 4.2e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 23,
+      "section": "artwork",
+      "seconds": 0.04592,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 75,
+      "section": "learning",
+      "seconds": 0.003199,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 75,
+      "section": "knowledge",
+      "seconds": 8.9e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 75,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 75,
+      "section": "artwork",
+      "seconds": 0.043674,
+      "pages_rows": 0
+    },
+    {
+      "scope": "collection",
+      "category_id": 12,
+      "section": "learning",
+      "seconds": 0.015875,
+      "pages_rows": 21
+    },
+    {
+      "scope": "collection",
+      "category_id": 12,
+      "section": "knowledge",
+      "seconds": 0.000225,
+      "pages_rows": 1
+    },
+    {
+      "scope": "collection",
+      "category_id": 12,
+      "section": "guided",
+      "seconds": 8.7e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "collection",
+      "category_id": 12,
+      "section": "artwork",
+      "seconds": 0.088459,
+      "pages_rows": 3
+    },
+    {
+      "scope": "original",
+      "category_id": 29,
+      "section": "learning",
+      "seconds": 0.003434,
+      "pages_rows": 21
+    },
+    {
+      "scope": "original",
+      "category_id": 29,
+      "section": "knowledge",
+      "seconds": 0.000112,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 29,
+      "section": "guided",
+      "seconds": 4.6e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 29,
+      "section": "artwork",
+      "seconds": 0.043986,
+      "pages_rows": 3
+    },
+    {
+      "scope": "original",
+      "category_id": 7,
+      "section": "learning",
+      "seconds": 0.007566,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 7,
+      "section": "knowledge",
+      "seconds": 0.000102,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 7,
+      "section": "guided",
+      "seconds": 4.2e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 7,
+      "section": "artwork",
+      "seconds": 0.043932,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 10,
+      "section": "learning",
+      "seconds": 0.007656,
+      "pages_rows": 3
+    },
+    {
+      "scope": "original",
+      "category_id": 10,
+      "section": "knowledge",
+      "seconds": 0.0001,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 10,
+      "section": "guided",
+      "seconds": 4.2e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 10,
+      "section": "artwork",
+      "seconds": 0.043851,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 12,
+      "section": "learning",
+      "seconds": 0.007279,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 12,
+      "section": "knowledge",
+      "seconds": 8.1e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 12,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 12,
+      "section": "artwork",
+      "seconds": 0.043941,
+      "pages_rows": 2
+    },
+    {
+      "scope": "original",
+      "category_id": 13,
+      "section": "learning",
+      "seconds": 0.007367,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 13,
+      "section": "knowledge",
+      "seconds": 8.3e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 13,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 13,
+      "section": "artwork",
+      "seconds": 0.043885,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 14,
+      "section": "learning",
+      "seconds": 0.007307,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 14,
+      "section": "knowledge",
+      "seconds": 8.2e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 14,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 14,
+      "section": "artwork",
+      "seconds": 0.04399,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 15,
+      "section": "learning",
+      "seconds": 0.007347,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 15,
+      "section": "knowledge",
+      "seconds": 8e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 15,
+      "section": "guided",
+      "seconds": 3.3e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 15,
+      "section": "artwork",
+      "seconds": 0.043847,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 16,
+      "section": "learning",
+      "seconds": 0.007434,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 16,
+      "section": "knowledge",
+      "seconds": 8.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 16,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 16,
+      "section": "artwork",
+      "seconds": 0.043911,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 17,
+      "section": "learning",
+      "seconds": 0.00744,
+      "pages_rows": 15
+    },
+    {
+      "scope": "original",
+      "category_id": 17,
+      "section": "knowledge",
+      "seconds": 8.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 17,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 17,
+      "section": "artwork",
+      "seconds": 0.043942,
+      "pages_rows": 5
+    },
+    {
+      "scope": "original",
+      "category_id": 18,
+      "section": "learning",
+      "seconds": 0.007315,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 18,
+      "section": "knowledge",
+      "seconds": 8e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 18,
+      "section": "guided",
+      "seconds": 3.3e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 18,
+      "section": "artwork",
+      "seconds": 0.043769,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 19,
+      "section": "learning",
+      "seconds": 0.014999,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 19,
+      "section": "knowledge",
+      "seconds": 0.000189,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 19,
+      "section": "guided",
+      "seconds": 6.6e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 19,
+      "section": "artwork",
+      "seconds": 0.087914,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 47,
+      "section": "learning",
+      "seconds": 0.003251,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 47,
+      "section": "knowledge",
+      "seconds": 9.5e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 47,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 47,
+      "section": "artwork",
+      "seconds": 0.043664,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 20,
+      "section": "learning",
+      "seconds": 0.007283,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 20,
+      "section": "knowledge",
+      "seconds": 8.3e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 20,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 20,
+      "section": "artwork",
+      "seconds": 0.043947,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 21,
+      "section": "learning",
+      "seconds": 0.014978,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 21,
+      "section": "knowledge",
+      "seconds": 0.000199,
+      "pages_rows": 3
+    },
+    {
+      "scope": "original",
+      "category_id": 21,
+      "section": "guided",
+      "seconds": 7.8e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 21,
+      "section": "artwork",
+      "seconds": 0.087522,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 46,
+      "section": "learning",
+      "seconds": 0.003187,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 46,
+      "section": "knowledge",
+      "seconds": 9.1e-05,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 46,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 46,
+      "section": "artwork",
+      "seconds": 0.043615,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 24,
+      "section": "learning",
+      "seconds": 0.007735,
+      "pages_rows": 2
+    },
+    {
+      "scope": "original",
+      "category_id": 24,
+      "section": "knowledge",
+      "seconds": 9.9e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 24,
+      "section": "guided",
+      "seconds": 3.9e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 24,
+      "section": "artwork",
+      "seconds": 0.044126,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 25,
+      "section": "learning",
+      "seconds": 0.008056,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 25,
+      "section": "knowledge",
+      "seconds": 0.000108,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 25,
+      "section": "guided",
+      "seconds": 4.1e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 25,
+      "section": "artwork",
+      "seconds": 0.044038,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 26,
+      "section": "learning",
+      "seconds": 0.007349,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 26,
+      "section": "knowledge",
+      "seconds": 8.2e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 26,
+      "section": "guided",
+      "seconds": 3.3e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 26,
+      "section": "artwork",
+      "seconds": 0.04451,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 27,
+      "section": "learning",
+      "seconds": 0.007366,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 27,
+      "section": "knowledge",
+      "seconds": 8.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 27,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 27,
+      "section": "artwork",
+      "seconds": 0.043568,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 28,
+      "section": "learning",
+      "seconds": 0.007392,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 28,
+      "section": "knowledge",
+      "seconds": 8.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 28,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 28,
+      "section": "artwork",
+      "seconds": 0.044902,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 30,
+      "section": "learning",
+      "seconds": 0.007345,
+      "pages_rows": 1
+    },
+    {
+      "scope": "original",
+      "category_id": 30,
+      "section": "knowledge",
+      "seconds": 8.6e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 30,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "original",
+      "category_id": 30,
+      "section": "artwork",
+      "seconds": 0.043976,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 1,
+      "section": "learning",
+      "seconds": 0.428476,
+      "pages_rows": 1036
+    },
+    {
+      "scope": "refined",
+      "category_id": 1,
+      "section": "knowledge",
+      "seconds": 9.6e-05,
+      "pages_rows": 4
+    },
+    {
+      "scope": "refined",
+      "category_id": 1,
+      "section": "guided",
+      "seconds": 3.7e-05,
+      "pages_rows": 5
+    },
+    {
+      "scope": "refined",
+      "category_id": 1,
+      "section": "artwork",
+      "seconds": 0.045266,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 2,
+      "section": "learning",
+      "seconds": 0.007499,
+      "pages_rows": 11
+    },
+    {
+      "scope": "refined",
+      "category_id": 2,
+      "section": "knowledge",
+      "seconds": 9.3e-05,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 2,
+      "section": "guided",
+      "seconds": 3.6e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 2,
+      "section": "artwork",
+      "seconds": 0.043567,
+      "pages_rows": 17
+    },
+    {
+      "scope": "refined",
+      "category_id": 3,
+      "section": "learning",
+      "seconds": 0.007587,
+      "pages_rows": 34
+    },
+    {
+      "scope": "refined",
+      "category_id": 3,
+      "section": "knowledge",
+      "seconds": 9.4e-05,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 3,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 3,
+      "section": "artwork",
+      "seconds": 0.043552,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 4,
+      "section": "learning",
+      "seconds": 0.00752,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 4,
+      "section": "knowledge",
+      "seconds": 9.3e-05,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 4,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 4,
+      "section": "artwork",
+      "seconds": 0.043548,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 5,
+      "section": "learning",
+      "seconds": 0.00746,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 5,
+      "section": "knowledge",
+      "seconds": 9.1e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 5,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 5,
+      "section": "artwork",
+      "seconds": 0.04388,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 6,
+      "section": "learning",
+      "seconds": 0.007505,
+      "pages_rows": 9
+    },
+    {
+      "scope": "refined",
+      "category_id": 6,
+      "section": "knowledge",
+      "seconds": 8.9e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 6,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 6,
+      "section": "artwork",
+      "seconds": 0.043913,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 7,
+      "section": "learning",
+      "seconds": 0.007447,
+      "pages_rows": 4
+    },
+    {
+      "scope": "refined",
+      "category_id": 7,
+      "section": "knowledge",
+      "seconds": 8.8e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 7,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 7,
+      "section": "artwork",
+      "seconds": 0.043668,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 8,
+      "section": "learning",
+      "seconds": 0.007598,
+      "pages_rows": 4
+    },
+    {
+      "scope": "refined",
+      "category_id": 8,
+      "section": "knowledge",
+      "seconds": 9.3e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 8,
+      "section": "guided",
+      "seconds": 3.6e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 8,
+      "section": "artwork",
+      "seconds": 0.044106,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 9,
+      "section": "learning",
+      "seconds": 0.007473,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 9,
+      "section": "knowledge",
+      "seconds": 8.9e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 9,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 9,
+      "section": "artwork",
+      "seconds": 0.043681,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 10,
+      "section": "learning",
+      "seconds": 0.007619,
+      "pages_rows": 5
+    },
+    {
+      "scope": "refined",
+      "category_id": 10,
+      "section": "knowledge",
+      "seconds": 9.3e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 10,
+      "section": "guided",
+      "seconds": 3.6e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 10,
+      "section": "artwork",
+      "seconds": 0.043689,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 11,
+      "section": "learning",
+      "seconds": 0.007527,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 11,
+      "section": "knowledge",
+      "seconds": 9.3e-05,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 11,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 11,
+      "section": "artwork",
+      "seconds": 0.043839,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 12,
+      "section": "learning",
+      "seconds": 0.007491,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 12,
+      "section": "knowledge",
+      "seconds": 9.2e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 12,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 12,
+      "section": "artwork",
+      "seconds": 0.043594,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 13,
+      "section": "learning",
+      "seconds": 0.007453,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 13,
+      "section": "knowledge",
+      "seconds": 8.9e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 13,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 13,
+      "section": "artwork",
+      "seconds": 0.043664,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 14,
+      "section": "learning",
+      "seconds": 0.007439,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 14,
+      "section": "knowledge",
+      "seconds": 9e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 14,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 14,
+      "section": "artwork",
+      "seconds": 0.044686,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 15,
+      "section": "learning",
+      "seconds": 0.00775,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 15,
+      "section": "knowledge",
+      "seconds": 9.3e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 15,
+      "section": "guided",
+      "seconds": 3.6e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 15,
+      "section": "artwork",
+      "seconds": 0.045004,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 16,
+      "section": "learning",
+      "seconds": 0.007435,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 16,
+      "section": "knowledge",
+      "seconds": 9.3e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 16,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 16,
+      "section": "artwork",
+      "seconds": 0.047836,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 17,
+      "section": "learning",
+      "seconds": 0.00859,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 17,
+      "section": "knowledge",
+      "seconds": 0.000124,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 17,
+      "section": "guided",
+      "seconds": 7.9e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 17,
+      "section": "artwork",
+      "seconds": 0.052137,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 18,
+      "section": "learning",
+      "seconds": 0.008039,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 18,
+      "section": "knowledge",
+      "seconds": 9.6e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 18,
+      "section": "guided",
+      "seconds": 3.6e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 18,
+      "section": "artwork",
+      "seconds": 0.046853,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 19,
+      "section": "learning",
+      "seconds": 0.008643,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 19,
+      "section": "knowledge",
+      "seconds": 9.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 19,
+      "section": "guided",
+      "seconds": 3.7e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 19,
+      "section": "artwork",
+      "seconds": 0.045822,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 20,
+      "section": "learning",
+      "seconds": 0.007462,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 20,
+      "section": "knowledge",
+      "seconds": 9.5e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 20,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 20,
+      "section": "artwork",
+      "seconds": 0.043922,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 21,
+      "section": "learning",
+      "seconds": 0.007517,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 21,
+      "section": "knowledge",
+      "seconds": 0.0001,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 21,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 21,
+      "section": "artwork",
+      "seconds": 0.046112,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 22,
+      "section": "learning",
+      "seconds": 0.007441,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 22,
+      "section": "knowledge",
+      "seconds": 9.1e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 22,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 22,
+      "section": "artwork",
+      "seconds": 0.043817,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 23,
+      "section": "learning",
+      "seconds": 0.007557,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 23,
+      "section": "knowledge",
+      "seconds": 9.1e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 23,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 23,
+      "section": "artwork",
+      "seconds": 0.043694,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 24,
+      "section": "learning",
+      "seconds": 0.007437,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 24,
+      "section": "knowledge",
+      "seconds": 9e-05,
+      "pages_rows": 5
+    },
+    {
+      "scope": "refined",
+      "category_id": 24,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 24,
+      "section": "artwork",
+      "seconds": 0.043587,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 25,
+      "section": "learning",
+      "seconds": 0.007468,
+      "pages_rows": 14
+    },
+    {
+      "scope": "refined",
+      "category_id": 25,
+      "section": "knowledge",
+      "seconds": 8.9e-05,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 25,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 25,
+      "section": "artwork",
+      "seconds": 0.043604,
+      "pages_rows": 6
+    },
+    {
+      "scope": "refined",
+      "category_id": 26,
+      "section": "learning",
+      "seconds": 0.007826,
+      "pages_rows": 14
+    },
+    {
+      "scope": "refined",
+      "category_id": 26,
+      "section": "knowledge",
+      "seconds": 9.5e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 26,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 26,
+      "section": "artwork",
+      "seconds": 0.044257,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 27,
+      "section": "learning",
+      "seconds": 0.007922,
+      "pages_rows": 14
+    },
+    {
+      "scope": "refined",
+      "category_id": 27,
+      "section": "knowledge",
+      "seconds": 9.7e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 27,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 27,
+      "section": "artwork",
+      "seconds": 0.04387,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 28,
+      "section": "learning",
+      "seconds": 0.007528,
+      "pages_rows": 8
+    },
+    {
+      "scope": "refined",
+      "category_id": 28,
+      "section": "knowledge",
+      "seconds": 9.3e-05,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 28,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 28,
+      "section": "artwork",
+      "seconds": 0.043603,
+      "pages_rows": 4
+    },
+    {
+      "scope": "refined",
+      "category_id": 29,
+      "section": "learning",
+      "seconds": 0.007692,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 29,
+      "section": "knowledge",
+      "seconds": 9.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 29,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 29,
+      "section": "artwork",
+      "seconds": 0.043803,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 30,
+      "section": "learning",
+      "seconds": 0.007532,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 30,
+      "section": "knowledge",
+      "seconds": 9.2e-05,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 30,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 30,
+      "section": "artwork",
+      "seconds": 0.043737,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 31,
+      "section": "learning",
+      "seconds": 0.007482,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 31,
+      "section": "knowledge",
+      "seconds": 9.2e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 31,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 31,
+      "section": "artwork",
+      "seconds": 0.044593,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 32,
+      "section": "learning",
+      "seconds": 0.007465,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 32,
+      "section": "knowledge",
+      "seconds": 9.5e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 32,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 32,
+      "section": "artwork",
+      "seconds": 0.044187,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 33,
+      "section": "learning",
+      "seconds": 0.007691,
+      "pages_rows": 5
+    },
+    {
+      "scope": "refined",
+      "category_id": 33,
+      "section": "knowledge",
+      "seconds": 9.5e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 33,
+      "section": "guided",
+      "seconds": 3.6e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 33,
+      "section": "artwork",
+      "seconds": 0.04389,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 34,
+      "section": "learning",
+      "seconds": 0.007811,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 34,
+      "section": "knowledge",
+      "seconds": 9.4e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 34,
+      "section": "guided",
+      "seconds": 3.6e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 34,
+      "section": "artwork",
+      "seconds": 0.044809,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 36,
+      "section": "learning",
+      "seconds": 0.007806,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 36,
+      "section": "knowledge",
+      "seconds": 9.3e-05,
+      "pages_rows": 4
+    },
+    {
+      "scope": "refined",
+      "category_id": 36,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 36,
+      "section": "artwork",
+      "seconds": 0.043854,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 37,
+      "section": "learning",
+      "seconds": 0.007407,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 37,
+      "section": "knowledge",
+      "seconds": 8.9e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 37,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 37,
+      "section": "artwork",
+      "seconds": 0.043663,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 38,
+      "section": "learning",
+      "seconds": 0.007459,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 38,
+      "section": "knowledge",
+      "seconds": 9.1e-05,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 38,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 38,
+      "section": "artwork",
+      "seconds": 0.043742,
+      "pages_rows": 4
+    },
+    {
+      "scope": "refined",
+      "category_id": 39,
+      "section": "learning",
+      "seconds": 0.007907,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 39,
+      "section": "knowledge",
+      "seconds": 0.000108,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 39,
+      "section": "guided",
+      "seconds": 3.6e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 39,
+      "section": "artwork",
+      "seconds": 0.043759,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 40,
+      "section": "learning",
+      "seconds": 0.00758,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 40,
+      "section": "knowledge",
+      "seconds": 9.3e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 40,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 40,
+      "section": "artwork",
+      "seconds": 0.044236,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 41,
+      "section": "learning",
+      "seconds": 0.007533,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 41,
+      "section": "knowledge",
+      "seconds": 9.5e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 41,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 41,
+      "section": "artwork",
+      "seconds": 0.043635,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 42,
+      "section": "learning",
+      "seconds": 0.007443,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 42,
+      "section": "knowledge",
+      "seconds": 9.1e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 42,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 42,
+      "section": "artwork",
+      "seconds": 0.043573,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 43,
+      "section": "learning",
+      "seconds": 0.007434,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 43,
+      "section": "knowledge",
+      "seconds": 8.9e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 43,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 43,
+      "section": "artwork",
+      "seconds": 0.043612,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 44,
+      "section": "learning",
+      "seconds": 0.007429,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 44,
+      "section": "knowledge",
+      "seconds": 8.7e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 44,
+      "section": "guided",
+      "seconds": 3.3e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 44,
+      "section": "artwork",
+      "seconds": 0.043591,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 45,
+      "section": "learning",
+      "seconds": 0.007435,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 45,
+      "section": "knowledge",
+      "seconds": 9e-05,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 45,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 45,
+      "section": "artwork",
+      "seconds": 0.043571,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 48,
+      "section": "learning",
+      "seconds": 0.007514,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 48,
+      "section": "knowledge",
+      "seconds": 9.2e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 48,
+      "section": "guided",
+      "seconds": 3.6e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 48,
+      "section": "artwork",
+      "seconds": 0.043649,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 49,
+      "section": "learning",
+      "seconds": 0.007588,
+      "pages_rows": 42
+    },
+    {
+      "scope": "refined",
+      "category_id": 49,
+      "section": "knowledge",
+      "seconds": 9e-05,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 49,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 49,
+      "section": "artwork",
+      "seconds": 0.043432,
+      "pages_rows": 7
+    },
+    {
+      "scope": "refined",
+      "category_id": 50,
+      "section": "learning",
+      "seconds": 0.007524,
+      "pages_rows": 15
+    },
+    {
+      "scope": "refined",
+      "category_id": 50,
+      "section": "knowledge",
+      "seconds": 9.3e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 50,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 50,
+      "section": "artwork",
+      "seconds": 0.043679,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 51,
+      "section": "learning",
+      "seconds": 0.010739,
+      "pages_rows": 70
+    },
+    {
+      "scope": "refined",
+      "category_id": 51,
+      "section": "knowledge",
+      "seconds": 8.8e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 51,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 51,
+      "section": "artwork",
+      "seconds": 0.043572,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 52,
+      "section": "learning",
+      "seconds": 0.007532,
+      "pages_rows": 13
+    },
+    {
+      "scope": "refined",
+      "category_id": 52,
+      "section": "knowledge",
+      "seconds": 9.3e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 52,
+      "section": "guided",
+      "seconds": 3.9e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 52,
+      "section": "artwork",
+      "seconds": 0.043758,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 53,
+      "section": "learning",
+      "seconds": 0.007563,
+      "pages_rows": 26
+    },
+    {
+      "scope": "refined",
+      "category_id": 53,
+      "section": "knowledge",
+      "seconds": 9.2e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 53,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 53,
+      "section": "artwork",
+      "seconds": 0.043648,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 54,
+      "section": "learning",
+      "seconds": 0.007695,
+      "pages_rows": 45
+    },
+    {
+      "scope": "refined",
+      "category_id": 54,
+      "section": "knowledge",
+      "seconds": 9.4e-05,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 54,
+      "section": "guided",
+      "seconds": 3.6e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 54,
+      "section": "artwork",
+      "seconds": 0.043695,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 55,
+      "section": "learning",
+      "seconds": 0.007847,
+      "pages_rows": 10
+    },
+    {
+      "scope": "refined",
+      "category_id": 55,
+      "section": "knowledge",
+      "seconds": 9.3e-05,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 55,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 55,
+      "section": "artwork",
+      "seconds": 0.043895,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 56,
+      "section": "learning",
+      "seconds": 0.007497,
+      "pages_rows": 18
+    },
+    {
+      "scope": "refined",
+      "category_id": 56,
+      "section": "knowledge",
+      "seconds": 8.9e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 56,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 56,
+      "section": "artwork",
+      "seconds": 0.043858,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 57,
+      "section": "learning",
+      "seconds": 0.007494,
+      "pages_rows": 7
+    },
+    {
+      "scope": "refined",
+      "category_id": 57,
+      "section": "knowledge",
+      "seconds": 9.2e-05,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 57,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 57,
+      "section": "artwork",
+      "seconds": 0.043547,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 58,
+      "section": "learning",
+      "seconds": 0.007766,
+      "pages_rows": 50
+    },
+    {
+      "scope": "refined",
+      "category_id": 58,
+      "section": "knowledge",
+      "seconds": 9.2e-05,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 58,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 58,
+      "section": "artwork",
+      "seconds": 0.043581,
+      "pages_rows": 4
+    },
+    {
+      "scope": "refined",
+      "category_id": 59,
+      "section": "learning",
+      "seconds": 0.007444,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 59,
+      "section": "knowledge",
+      "seconds": 9.2e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 59,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 59,
+      "section": "artwork",
+      "seconds": 0.044,
+      "pages_rows": 4
+    },
+    {
+      "scope": "refined",
+      "category_id": 60,
+      "section": "learning",
+      "seconds": 0.007663,
+      "pages_rows": 37
+    },
+    {
+      "scope": "refined",
+      "category_id": 60,
+      "section": "knowledge",
+      "seconds": 9.2e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 60,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 60,
+      "section": "artwork",
+      "seconds": 0.043875,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 61,
+      "section": "learning",
+      "seconds": 0.007638,
+      "pages_rows": 41
+    },
+    {
+      "scope": "refined",
+      "category_id": 61,
+      "section": "knowledge",
+      "seconds": 9.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 61,
+      "section": "guided",
+      "seconds": 3.6e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 61,
+      "section": "artwork",
+      "seconds": 0.044031,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 62,
+      "section": "learning",
+      "seconds": 0.00758,
+      "pages_rows": 9
+    },
+    {
+      "scope": "refined",
+      "category_id": 62,
+      "section": "knowledge",
+      "seconds": 9.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 62,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 62,
+      "section": "artwork",
+      "seconds": 0.043671,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 63,
+      "section": "learning",
+      "seconds": 0.007412,
+      "pages_rows": 4
+    },
+    {
+      "scope": "refined",
+      "category_id": 63,
+      "section": "knowledge",
+      "seconds": 8.9e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 63,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 63,
+      "section": "artwork",
+      "seconds": 0.044077,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 64,
+      "section": "learning",
+      "seconds": 0.007431,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 64,
+      "section": "knowledge",
+      "seconds": 9.1e-05,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 64,
+      "section": "guided",
+      "seconds": 3.6e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 64,
+      "section": "artwork",
+      "seconds": 0.043632,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 65,
+      "section": "learning",
+      "seconds": 0.007438,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 65,
+      "section": "knowledge",
+      "seconds": 9.2e-05,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 65,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 65,
+      "section": "artwork",
+      "seconds": 0.043751,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 66,
+      "section": "learning",
+      "seconds": 0.014016,
+      "pages_rows": 163
+    },
+    {
+      "scope": "refined",
+      "category_id": 66,
+      "section": "knowledge",
+      "seconds": 9.1e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 66,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 66,
+      "section": "artwork",
+      "seconds": 0.043547,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 67,
+      "section": "learning",
+      "seconds": 0.00737,
+      "pages_rows": 7
+    },
+    {
+      "scope": "refined",
+      "category_id": 67,
+      "section": "knowledge",
+      "seconds": 8.8e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 67,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 67,
+      "section": "artwork",
+      "seconds": 0.043466,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 68,
+      "section": "learning",
+      "seconds": 0.007417,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 68,
+      "section": "knowledge",
+      "seconds": 9.2e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 68,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 68,
+      "section": "artwork",
+      "seconds": 0.044169,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 69,
+      "section": "learning",
+      "seconds": 0.007499,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 69,
+      "section": "knowledge",
+      "seconds": 9.4e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 69,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 69,
+      "section": "artwork",
+      "seconds": 0.043643,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 70,
+      "section": "learning",
+      "seconds": 0.007512,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 70,
+      "section": "knowledge",
+      "seconds": 9.3e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 70,
+      "section": "guided",
+      "seconds": 3.6e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 70,
+      "section": "artwork",
+      "seconds": 0.043669,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 71,
+      "section": "learning",
+      "seconds": 0.007469,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 71,
+      "section": "knowledge",
+      "seconds": 9.1e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 71,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 71,
+      "section": "artwork",
+      "seconds": 0.04359,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 72,
+      "section": "learning",
+      "seconds": 0.007408,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 72,
+      "section": "knowledge",
+      "seconds": 9e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 72,
+      "section": "guided",
+      "seconds": 3.3e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 72,
+      "section": "artwork",
+      "seconds": 0.043623,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 73,
+      "section": "learning",
+      "seconds": 0.007438,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 73,
+      "section": "knowledge",
+      "seconds": 9e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 73,
+      "section": "guided",
+      "seconds": 3.4e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 73,
+      "section": "artwork",
+      "seconds": 0.044473,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 74,
+      "section": "learning",
+      "seconds": 0.007455,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 74,
+      "section": "knowledge",
+      "seconds": 9.4e-05,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 74,
+      "section": "guided",
+      "seconds": 3.6e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 74,
+      "section": "artwork",
+      "seconds": 0.043846,
+      "pages_rows": 2
+    },
+    {
+      "scope": "refined",
+      "category_id": 76,
+      "section": "learning",
+      "seconds": 0.007446,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 76,
+      "section": "knowledge",
+      "seconds": 9.2e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 76,
+      "section": "guided",
+      "seconds": 3.5e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 76,
+      "section": "artwork",
+      "seconds": 0.045266,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 77,
+      "section": "learning",
+      "seconds": 0.008407,
+      "pages_rows": 3
+    },
+    {
+      "scope": "refined",
+      "category_id": 77,
+      "section": "knowledge",
+      "seconds": 9.6e-05,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 77,
+      "section": "guided",
+      "seconds": 3.6e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 77,
+      "section": "artwork",
+      "seconds": 0.050716,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 78,
+      "section": "learning",
+      "seconds": 0.008304,
+      "pages_rows": 19
+    },
+    {
+      "scope": "refined",
+      "category_id": 78,
+      "section": "knowledge",
+      "seconds": 0.000152,
+      "pages_rows": 1
+    },
+    {
+      "scope": "refined",
+      "category_id": 78,
+      "section": "guided",
+      "seconds": 3.8e-05,
+      "pages_rows": 0
+    },
+    {
+      "scope": "refined",
+      "category_id": 78,
+      "section": "artwork",
+      "seconds": 0.045346,
+      "pages_rows": 2
+    }
+  ],
+  "notes": [
+    "Field presence is evidence, not proof of pedagogical quality or browser rendering.",
+    "External URLs were not requested; their reachability and video embedding were not tested.",
+    "API timings are in-process measurements, not browser latency.",
+    "Client-authored palettes or supply lists are not counted as dataset field evidence."
+  ]
+}

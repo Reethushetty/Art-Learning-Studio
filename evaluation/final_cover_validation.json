@@ -1,0 +1,117 @@
+{
+  "previous_coverage": {
+    "real artwork": 107,
+    "illustration": 10,
+    "real artwork gap": 3
+  },
+  "final_coverage": {
+    "real artwork": 110,
+    "illustration": 10
+  },
+  "new_distinct_covers": 3,
+  "new_real_cover_categories": 3,
+  "new_illustration_categories": 0,
+  "new_cover_attribution_records": 3,
+  "selected_gallery_records": 112,
+  "existing_gallery_artwork_preserved": true,
+  "category_taxonomy_preserved": true,
+  "blocked_artwork_exclusions_unchanged": true,
+  "all_32_guides_passed": true,
+  "selected_artwork_api_unchanged": true,
+  "gold_parity": "PASS",
+  "browser_verified": false,
+  "source_failures": [],
+  "remaining_placeholder_names": [],
+  "cover_sources": [
+    {
+      "category": "Texture Paste Painting",
+      "path": "/static/reviewed_covers_v44z/837f1723e66453cd5ce7a5d437f6c918df1c16bc88d1f9ed2ad010183d7851f1.jpg",
+      "status": "real artwork",
+      "provenance": "Mark (Art by MarkAC) — Wikimedia Commons / Flickr — CC BY-SA 2.0; https://commons.wikimedia.org/wiki/File:Misty_Morning_-_Flickr_-_Art_by_MarkAC.jpg",
+      "uid": "cover_only_v44z_837f1723e66453cd5ce7a5d437f6c918df1c16bc88d1f9ed2ad010183d7851f1",
+      "metadata": {
+        "review_id": "Z001",
+        "title": "Misty Morning",
+        "creator": "Mark (Art by MarkAC)",
+        "medium": "Acrylic on box canvas with modelling paste",
+        "source_name": "Wikimedia Commons / Flickr",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Misty_Morning_-_Flickr_-_Art_by_MarkAC.jpg",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "credit": "Artist own work, Flickr license reviewed by Commons on 31 July 2020. Uploaded smaller JPEG copy of the published work, not the full-resolution original.",
+        "source_image_url": "https://www.flickr.com/photos/60580775@N08/23667116213/",
+        "original_image_sha256": "837f1723e66453cd5ce7a5d437f6c918df1c16bc88d1f9ed2ad010183d7851f1",
+        "preview_sha256": "837f1723e66453cd5ce7a5d437f6c918df1c16bc88d1f9ed2ad010183d7851f1",
+        "preview_changes": "Uploaded JPEG bytes preserved without modification.",
+        "target_categories": [
+          "Texture Paste Painting"
+        ],
+        "dimensions": [
+          2009,
+          2048
+        ]
+      },
+      "assignments": 1
+    },
+    {
+      "category": "Sponge Painting",
+      "path": "/static/reviewed_covers_v44z/82d51a695da82a3962916a3c2c16371d8e32fc0b48f467a91eb1bb273c69cd21.jpg",
+      "status": "real artwork",
+      "provenance": "Unidentified artist — Smithsonian American Art Museum — CC0; https://collections.si.edu/search/results.htm?q=1986.65.85",
+      "uid": "cover_only_v44z_82d51a695da82a3962916a3c2c16371d8e32fc0b48f467a91eb1bb273c69cd21",
+      "metadata": {
+        "review_id": "Z002",
+        "title": "Sponge-Painted Box with Domed Lid and Trompe L'Oeil Effects",
+        "creator": "Unidentified artist",
+        "medium": "Sponge-painted wood with brass and iron, ca. 1840 (decorative art, not canvas)",
+        "source_name": "Smithsonian American Art Museum",
+        "source_page": "https://collections.si.edu/search/results.htm?q=1986.65.85",
+        "license": "CC0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "Smithsonian American Art Museum, Gift of Herbert Waide Hemphill, Jr. and museum purchase made possible by Ralph Cross Johnson; accession 1986.65.85. User-supplied image of collection object; no museum original-file checksum asserted.",
+        "source_image_url": "https://www.artheonmuseum.org/artwork/sponge-painted-box-with-domed-lid-and-trompe-smith-059373-0",
+        "original_image_sha256": "4cbb7360b4f8330c417b562e956a69b338765a026a1c1533e44470f3baf1857b",
+        "preview_sha256": "82d51a695da82a3962916a3c2c16371d8e32fc0b48f467a91eb1bb273c69cd21",
+        "preview_changes": "Uploaded PNG converted to JPEG; no crop, enlargement or generative enhancement.",
+        "target_categories": [
+          "Sponge Painting"
+        ],
+        "dimensions": [
+          882,
+          612
+        ]
+      },
+      "assignments": 1
+    },
+    {
+      "category": "One-Stroke Painting",
+      "path": "/static/reviewed_covers_v44z/6b6f76ffeaa967c6180e1b87f3c8d9eccbd2198404ab8fe0d6f5fa99689102f5.jpg",
+      "status": "real artwork",
+      "provenance": "Dan Seitzinger — Flickr / DanMar Creations — Artist-stated reuse with attribution; https://www.flickr.com/photos/95820457@N08/48644370907/",
+      "uid": "cover_only_v44z_6b6f76ffeaa967c6180e1b87f3c8d9eccbd2198404ab8fe0d6f5fa99689102f5",
+      "metadata": {
+        "review_id": "Z003",
+        "title": "Hand Painted Floral Abstract (2019)",
+        "creator": "Dan Seitzinger",
+        "medium": "Mixed-media floral composition made from artist-painted acrylic scans, including one-stroke roses",
+        "source_name": "Flickr / DanMar Creations",
+        "source_page": "https://www.flickr.com/photos/95820457@N08/48644370907/",
+        "license": "Artist-stated reuse with attribution",
+        "license_url": "https://www.flickr.com/photos/95820457@N08/48644370907/",
+        "credit": "Artist offers reuse of his floral images with name credit in source description; not a Creative Commons license. Composition includes other floral techniques. User supplied 150 x 150 square thumbnail; retained without enlargement or generative enhancement.",
+        "source_image_url": "https://api.flickr.com/photos/95820457%40N08/48644370907/",
+        "original_image_sha256": "6b6f76ffeaa967c6180e1b87f3c8d9eccbd2198404ab8fe0d6f5fa99689102f5",
+        "preview_sha256": "6b6f76ffeaa967c6180e1b87f3c8d9eccbd2198404ab8fe0d6f5fa99689102f5",
+        "preview_changes": "Uploaded JPEG bytes preserved without modification.",
+        "target_categories": [
+          "One-Stroke Painting"
+        ],
+        "dimensions": [
+          150,
+          150
+        ]
+      },
+      "assignments": 1
+    }
+  ]
+}
