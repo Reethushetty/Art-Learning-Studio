@@ -1,0 +1,174 @@
+[
+  {
+    "name": "museum_refined_links_parts",
+    "type": "DIRECTORY"
+  },
+  {
+    "name": "visual_assets.json",
+    "type": "FILE"
+  },
+  {
+    "name": "knowledge_topics.json",
+    "type": "FILE"
+  },
+  {
+    "name": "museum_original_links.json",
+    "type": "FILE"
+  },
+  {
+    "name": "educational_category_links.json",
+    "type": "FILE"
+  },
+  {
+    "name": "museum_discovery_parts",
+    "type": "DIRECTORY"
+  },
+  {
+    "name": "approved_gallery.json",
+    "type": "FILE"
+  },
+  {
+    "name": "platform_analytics.json",
+    "type": "FILE"
+  },
+  {
+    "name": "collections.json",
+    "type": "FILE"
+  },
+  {
+    "name": "categories.json",
+    "type": "FILE"
+  },
+  {
+    "name": "learning_modules.json",
+    "type": "FILE"
+  },
+  {
+    "name": "tutorial_directory.json",
+    "type": "FILE"
+  },
+  {
+    "name": "external_video_links.json",
+    "type": "FILE"
+  },
+  {
+    "name": "collection_artwork_links.json",
+    "type": "FILE"
+  },
+  {
+    "name": "artwork_discovery_parts",
+    "type": "DIRECTORY"
+  },
+  {
+    "name": "collection_learning_links.json",
+    "type": "FILE"
+  },
+  {
+    "name": "tutorial_artwork_references.json",
+    "type": "FILE"
+  },
+  {
+    "name": "guided_video_links.json",
+    "type": "FILE"
+  },
+  {
+    "name": "guided_lessons.json",
+    "type": "FILE"
+  },
+  {
+    "name": "guided_steps.json",
+    "type": "FILE"
+  },
+  {
+    "name": "video_catalog.json",
+    "type": "FILE"
+  },
+  {
+    "name": "learning_resources.json",
+    "type": "FILE"
+  },
+  {
+    "name": "final_cover_visual_review.json",
+    "type": "FILE"
+  },
+  {
+    "name": "website_practice_guides_v43.json",
+    "type": "FILE"
+  },
+  {
+    "name": "educational_projects.json",
+    "type": "FILE"
+  },
+  {
+    "name": "guided_category_links.json",
+    "type": "FILE"
+  },
+  {
+    "name": "taxonomy_mapping.json",
+    "type": "FILE"
+  },
+  {
+    "name": "learning_category_links.json",
+    "type": "FILE"
+  },
+  {
+    "name": "original_assets.json",
+    "type": "FILE"
+  },
+  {
+    "name": "collected_cover_candidates.json",
+    "type": "FILE"
+  },
+  {
+    "name": "website_starter_guides.json",
+    "type": "FILE"
+  },
+  {
+    "name": "museum_collection_links.json",
+    "type": "FILE"
+  },
+  {
+    "name": "selected_artwork.json",
+    "type": "FILE"
+  },
+  {
+    "name": "approved_artwork_v26.json",
+    "type": "FILE"
+  },
+  {
+    "name": "final_cover_assignments.json",
+    "type": "FILE"
+  },
+  {
+    "name": "knowledge_category_links.json",
+    "type": "FILE"
+  },
+  {
+    "name": "public_safety_v36.json",
+    "type": "FILE"
+  },
+  {
+    "name": "website_public_cover_audit_v36.json",
+    "type": "FILE"
+  },
+  {
+    "name": "open_access_cover_candidates.json",
+    "type": "FILE"
+  },
+  {
+    "name": "open_access_category_associations.json",
+    "type": "FILE"
+  },
+  {
+    "name": "collection_subcategories.json",
+    "type": "FILE"
+  },
+  {
+    "name": "original_categories.json",
+    "type": "FILE"
+  },
+  {
+    "name": "painting_lessons.json",
+    "type": "FILE"
+  }
+]

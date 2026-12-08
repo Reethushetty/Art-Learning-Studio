@@ -1,0 +1,34 @@
+validation_check,violation_count,validation_status,validated_at_utc
+Missing required Silver tables,0,PASS,2026-12-03 08:05:34.569893
+Duplicate artwork identifiers,0,PASS,2026-12-03 08:05:34.569893
+Duplicate artwork hashes,0,PASS,2026-12-03 08:05:34.569893
+Invalid artwork hashes,0,PASS,2026-12-03 08:05:34.569893
+Duplicate museum identifiers,0,PASS,2026-12-03 08:05:34.569893
+Duplicate video identifiers,0,PASS,2026-12-03 08:05:34.569893
+Duplicate YouTube identifiers,0,PASS,2026-12-03 08:05:34.569893
+Duplicate refined category identifiers,0,PASS,2026-12-03 08:05:34.569893
+Duplicate integrated relationships,0,PASS,2026-12-03 08:05:34.569893
+Duplicate guided lesson identifiers,0,PASS,2026-12-03 08:05:34.569893
+Duplicate lesson step identifiers,0,PASS,2026-12-03 08:05:34.569893
+Invalid integrated category relationships,0,PASS,2026-12-03 08:05:34.569893
+Gallery artwork missing from curated master,0,PASS,2026-12-03 08:05:34.569893
+Museum candidate missing from museum master,0,PASS,2026-12-03 08:05:34.569893
+Guided lesson artwork missing from master,0,PASS,2026-12-03 08:05:34.569893
+Lesson steps without parent lessons,0,PASS,2026-12-03 08:05:34.569893
+Invalid external lesson-video relationships,0,PASS,2026-12-03 08:05:34.569893
+Missing external lesson video records,0,PASS,2026-12-03 08:05:34.569893
+Invalid guided lesson-video relationships,0,PASS,2026-12-03 08:05:34.569893
+Missing guided lesson video records,0,PASS,2026-12-03 08:05:34.569893
+Orphan integrated resources: artwork,0,PASS,2026-12-03 08:05:34.569893
+Orphan integrated resources: external_painting_lesson,0,PASS,2026-12-03 08:05:34.569893
+Orphan integrated resources: guided_lesson,0,PASS,2026-12-03 08:05:34.569893
+Orphan integrated resources: knowledge_topic,0,PASS,2026-12-03 08:05:34.569893
+Orphan integrated resources: tutorial_video,0,PASS,2026-12-03 08:05:34.569893
+Orphan integrated resources: educational_reference,0,PASS,2026-12-03 08:05:34.569893
+Guided lesson duration inconsistencies,0,PASS,2026-12-03 08:05:34.569893
+Invalid lesson step durations,0,PASS,2026-12-03 08:05:34.569893
+Missing category coverage records,0,PASS,2026-12-03 08:05:34.569893
+Invalid category coverage records,0,PASS,2026-12-03 08:05:34.569893
+Unexpected artwork publication approvals,0,PASS,2026-12-03 08:05:34.569893
+Unexpected museum image publication approvals,0,PASS,2026-12-03 08:05:34.569893
+Unexpected downloaded tutorial videos,0,PASS,2026-12-03 08:05:34.569893

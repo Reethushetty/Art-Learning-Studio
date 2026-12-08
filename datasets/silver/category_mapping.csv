@@ -1,0 +1,39 @@
+refined_category_id,original_category_id,relationship_type,mapping_method,mapping_review_status,original_category_name,category_name,family_id,family_name
+3,1,semantic_relationship,project_defined,pending_final_review,Painting,Watercolor Painting,1,Painting Mediums
+4,1,semantic_relationship,project_defined,pending_final_review,Painting,Gouache Painting,1,Painting Mediums
+2,1,semantic_relationship,project_defined,pending_final_review,Painting,Oil Painting,1,Painting Mediums
+1,1,semantic_relationship,project_defined,pending_final_review,Painting,Acrylic Painting,1,Painting Mediums
+35,2,semantic_relationship,project_defined,pending_final_review,Abstract Art,Abstract Art,4,Artistic Styles
+24,1,semantic_relationship,project_defined,pending_final_review,Painting,Wash & Blending Techniques,2,Creative Painting Techniques
+22,1,semantic_relationship,project_defined,pending_final_review,Painting,One-Stroke Painting,2,Creative Painting Techniques
+5,1,semantic_relationship,project_defined,pending_final_review,Painting,Tempera Painting,1,Painting Mediums
+41,2,semantic_relationship,project_defined,pending_final_review,Abstract Art,Abstract Expressionism,4,Artistic Styles
+10,5,semantic_relationship,project_defined,pending_final_review,Palette-Knife Art,Palette-Knife Painting,2,Creative Painting Techniques
+9,3,semantic_relationship,project_defined,pending_final_review,Fluid & Pour Art,Fluid & Pour Painting,2,Creative Painting Techniques
+12,4,semantic_relationship,project_defined,pending_final_review,Texture & Relief Art,Texture Paste Painting,2,Creative Painting Techniques
+11,4,semantic_relationship,project_defined,pending_final_review,Texture & Relief Art,Impasto Painting,2,Creative Painting Techniques
+8,6,semantic_relationship,project_defined,pending_final_review,Mixed-Media Art,Mixed-Media Painting,1,Painting Mediums
+27,8,semantic_relationship,project_defined,pending_final_review,Drawing & Sketching,Colored Pencil Art,3,Drawing and Illustration
+30,8,semantic_relationship,project_defined,pending_final_review,Drawing & Sketching,Line Art,3,Drawing and Illustration
+18,7,semantic_relationship,project_defined,pending_final_review,Collage Art,Canvas Collage Art,2,Creative Painting Techniques
+25,8,semantic_relationship,project_defined,pending_final_review,Drawing & Sketching,Graphite Pencil Drawing,3,Drawing and Illustration
+26,8,semantic_relationship,project_defined,pending_final_review,Drawing & Sketching,Charcoal Drawing,3,Drawing and Illustration
+34,8,semantic_relationship,project_defined,pending_final_review,Drawing & Sketching,Figure & Gesture Drawing,3,Drawing and Illustration
+31,8,semantic_relationship,project_defined,pending_final_review,Drawing & Sketching,Doodle & Zentangle Art,3,Drawing and Illustration
+32,8,semantic_relationship,project_defined,pending_final_review,Drawing & Sketching,Stippling & Cross-Hatching,3,Drawing and Illustration
+33,8,semantic_relationship,project_defined,pending_final_review,Drawing & Sketching,Perspective Drawing,3,Drawing and Illustration
+76,9,semantic_relationship,project_defined,pending_final_review,Ink Art,Ink Wash & Sumi-e Painting,6,Traditional and Decorative Art
+23,9,semantic_relationship,project_defined,pending_final_review,Ink Art,Alcohol Ink Art,2,Creative Painting Techniques
+6,11,semantic_relationship,project_defined,pending_final_review,Pastel & Chalk Art,Soft Pastel Art,1,Painting Mediums
+28,9,semantic_relationship,project_defined,pending_final_review,Ink Art,Pen & Ink Drawing,3,Drawing and Illustration
+29,10,semantic_relationship,project_defined,pending_final_review,Marker Art,Marker Illustration,3,Drawing and Illustration
+7,11,semantic_relationship,project_defined,pending_final_review,Pastel & Chalk Art,Oil Pastel Art,1,Painting Mediums
+68,22,semantic_relationship,project_defined,pending_final_review,Pattern Art,Mandala Art,6,Traditional and Decorative Art
+74,22,semantic_relationship,project_defined,pending_final_review,Pattern Art,Decorative Pattern Painting,6,Traditional and Decorative Art
+46,21,semantic_relationship,project_defined,pending_final_review,Geometric Art,Geometric Art,4,Artistic Styles
+47,19,semantic_relationship,project_defined,pending_final_review,Optical / Illusion Art,Optical Illusion Art,4,Artistic Styles
+75,23,semantic_relationship,project_defined,pending_final_review,Calligraphy & Lettering Art,Calligraphy & Lettering Art,6,Traditional and Decorative Art
+77,29,semantic_relationship,project_defined,pending_final_review,Digital Painting & Illustration,Digital Painting,7,Digital Painting and Illustration
+78,29,semantic_relationship,project_defined,pending_final_review,Digital Painting & Illustration,Digital Illustration,7,Digital Painting and Illustration
+13,25,semantic_relationship,project_defined,pending_final_review,Drip / Gravity / Splatter Art,Drip & Splatter Painting,2,Creative Painting Techniques
+14,24,semantic_relationship,project_defined,pending_final_review,Spray & Airbrush Art,Spray & Airbrush Painting,2,Creative Painting Techniques

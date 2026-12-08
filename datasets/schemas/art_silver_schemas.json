@@ -1,0 +1,7183 @@
+{
+  "workspace.art_silver.art_knowledge_topics": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "topic_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "module_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "topic_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "difficulty_level",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "estimated_minutes",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "overview",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "key_concepts",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "materials",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "learning_steps",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "common_mistakes",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "practice_exercise",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "learning_outcomes",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "related_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "supplementary_reference_sources",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "knowledge_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "content_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "content_type",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "content_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "duration_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "content_version",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "created_at_utc",
+        "type": "timestamp",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.artwork_category_associations": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "category_key",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "association_methods",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "category_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "taxonomy_version",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "family_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "family_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "category_level",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_active",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "category_review_status",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.artwork_classified": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "artwork_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "collection_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_record_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "raw_technique",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "raw_category",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "original_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "related_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "source_taxonomy_version",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_path",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_sha256",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_format",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "width",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "height",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "file_size_bytes",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "valid_image",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "license",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "license_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "credit",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_page",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "rights_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "visual_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_publication_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "publication_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "download_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "validation_error",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "difficulty_level",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "materials",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "learning_instructions",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "bronze_source_location",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "bronze_batch_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_sha256",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_local_image_path",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_dimensions",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "eligible_for_hash_deduplication",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "metadata_completeness_score",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "source_association_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "collection_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "source_collections",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_artwork_origins",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "distinct_recorded_licenses",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "has_multiple_source_associations",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_license_conflict",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_origin_conflict",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "integrated_visual_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "targeted_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "targeted_review_decisions",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "targeted_review_reasons",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "gallery_processing_priority",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "predicted_image_type",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_relevance_score",
+        "type": "double",
+        "nullable": true
+      },
+      {
+        "name": "automated_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "predicted_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "predicted_category_names",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "predicted_category_scores",
+        "type": {
+          "type": "array",
+          "elementType": "double",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "model_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "inference_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "classification_error",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "final_visual_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "suggested_refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "suggested_refined_category_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "suggested_category_score",
+        "type": "double",
+        "nullable": true
+      },
+      {
+        "name": "category_validation_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_model_category_agreement",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_gallery_candidate",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "is_publication_approved",
+        "type": "boolean",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.artwork_clip_predictions": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "artwork_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_sha256",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "collection_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_category",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "predicted_image_type",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_relevance_score",
+        "type": "double",
+        "nullable": true
+      },
+      {
+        "name": "automated_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "predicted_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "predicted_category_names",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "predicted_category_scores",
+        "type": {
+          "type": "array",
+          "elementType": "double",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "model_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "execution_device",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "inference_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "classification_error",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "classified_at_utc",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.artwork_curated": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "artwork_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "collection_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_record_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "raw_technique",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "raw_category",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "original_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "related_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "source_taxonomy_version",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_path",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_sha256",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_format",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "width",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "height",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "file_size_bytes",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "valid_image",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "license",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "license_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "credit",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_page",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "rights_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "visual_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_publication_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "publication_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "download_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "validation_error",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "difficulty_level",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "materials",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "learning_instructions",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "bronze_source_location",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "bronze_batch_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_sha256",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_local_image_path",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_dimensions",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "eligible_for_hash_deduplication",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "metadata_completeness_score",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "source_association_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "collection_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "source_collections",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_artwork_origins",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "distinct_recorded_licenses",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "has_multiple_source_associations",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_license_conflict",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_origin_conflict",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "integrated_visual_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "targeted_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "targeted_review_decisions",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "targeted_review_reasons",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "gallery_processing_priority",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "predicted_image_type",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_relevance_score",
+        "type": "double",
+        "nullable": true
+      },
+      {
+        "name": "automated_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "predicted_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "predicted_category_names",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "predicted_category_scores",
+        "type": {
+          "type": "array",
+          "elementType": "double",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "model_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "inference_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "classification_error",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "final_visual_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "suggested_refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "suggested_refined_category_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "suggested_category_score",
+        "type": "double",
+        "nullable": true
+      },
+      {
+        "name": "category_validation_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_model_category_agreement",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_gallery_candidate",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "is_publication_approved",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "evaluation_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "human_relevance_label",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "human_review_method",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "evaluation_outcome",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "curated_visual_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "visual_evidence_level",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_human_reviewed_suitable",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "gallery_curation_tier",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_curated_gallery_candidate",
+        "type": "boolean",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.artwork_curated_gallery": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "artwork_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "collection_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_record_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "raw_technique",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "raw_category",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "original_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "related_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "source_taxonomy_version",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_path",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_sha256",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_format",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "width",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "height",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "file_size_bytes",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "valid_image",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "license",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "license_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "credit",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_page",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "rights_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "visual_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_publication_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "publication_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "download_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "validation_error",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "difficulty_level",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "materials",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "learning_instructions",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "bronze_source_location",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "bronze_batch_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_sha256",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_local_image_path",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_dimensions",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "eligible_for_hash_deduplication",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "metadata_completeness_score",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "source_association_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "collection_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "source_collections",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_artwork_origins",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "distinct_recorded_licenses",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "has_multiple_source_associations",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_license_conflict",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_origin_conflict",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "integrated_visual_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "targeted_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "targeted_review_decisions",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "targeted_review_reasons",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "gallery_processing_priority",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "predicted_image_type",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_relevance_score",
+        "type": "double",
+        "nullable": true
+      },
+      {
+        "name": "automated_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "predicted_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "predicted_category_names",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "predicted_category_scores",
+        "type": {
+          "type": "array",
+          "elementType": "double",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "model_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "inference_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "classification_error",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "final_visual_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "suggested_refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "suggested_refined_category_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "suggested_category_score",
+        "type": "double",
+        "nullable": true
+      },
+      {
+        "name": "category_validation_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_model_category_agreement",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_gallery_candidate",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "is_publication_approved",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "evaluation_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "human_relevance_label",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "human_review_method",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "evaluation_outcome",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "curated_visual_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "visual_evidence_level",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_human_reviewed_suitable",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "gallery_curation_tier",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_curated_gallery_candidate",
+        "type": "boolean",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.artwork_evaluation_results": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "evaluation_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "artwork_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_sha256",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "collection_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_category",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "predicted_image_type",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_relevance_score",
+        "type": "double",
+        "nullable": true
+      },
+      {
+        "name": "automated_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "predicted_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "predicted_category_names",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "predicted_category_scores",
+        "type": {
+          "type": "array",
+          "elementType": "double",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "model_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "execution_device",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "inference_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "classification_error",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "classified_at_utc",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_path",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "human_category_label",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "human_relevance_label",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "human_review_method",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "reviewed_at_utc",
+        "type": "timestamp",
+        "nullable": true
+      },
+      {
+        "name": "model_relevance_label",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "evaluation_outcome",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.artwork_evaluation_sample": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "artwork_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_sha256",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "collection_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_category",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "predicted_image_type",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_relevance_score",
+        "type": "double",
+        "nullable": true
+      },
+      {
+        "name": "automated_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "predicted_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "predicted_category_names",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "predicted_category_scores",
+        "type": {
+          "type": "array",
+          "elementType": "double",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "model_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "execution_device",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "inference_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "classification_error",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "classified_at_utc",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_path",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "human_relevance_label",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "human_category_label",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "evaluation_id",
+        "type": "integer",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.artwork_gallery_candidates": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "artwork_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "collection_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_record_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "raw_technique",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "raw_category",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "original_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "related_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "source_taxonomy_version",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_path",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_sha256",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_format",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "width",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "height",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "file_size_bytes",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "valid_image",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "license",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "license_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "credit",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_page",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "rights_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "visual_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_publication_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "publication_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "download_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "validation_error",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "difficulty_level",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "materials",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "learning_instructions",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "bronze_source_location",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "bronze_batch_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_sha256",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_local_image_path",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_dimensions",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "eligible_for_hash_deduplication",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "metadata_completeness_score",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "source_association_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "collection_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "source_collections",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_artwork_origins",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "distinct_recorded_licenses",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "has_multiple_source_associations",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_license_conflict",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_origin_conflict",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "integrated_visual_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "targeted_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "targeted_review_decisions",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "targeted_review_reasons",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "gallery_processing_priority",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "predicted_image_type",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_relevance_score",
+        "type": "double",
+        "nullable": true
+      },
+      {
+        "name": "automated_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "predicted_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "predicted_category_names",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "predicted_category_scores",
+        "type": {
+          "type": "array",
+          "elementType": "double",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "model_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "inference_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "classification_error",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "final_visual_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "suggested_refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "suggested_refined_category_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "suggested_category_score",
+        "type": "double",
+        "nullable": true
+      },
+      {
+        "name": "category_validation_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_model_category_agreement",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_gallery_candidate",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "is_publication_approved",
+        "type": "boolean",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.artwork_master": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "artwork_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "collection_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_record_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "raw_technique",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "raw_category",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "original_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "related_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "source_taxonomy_version",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_path",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_sha256",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_format",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "width",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "height",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "file_size_bytes",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "valid_image",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "license",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "license_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "credit",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_page",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "rights_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "visual_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_publication_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "publication_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "download_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "validation_error",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "difficulty_level",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "materials",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "learning_instructions",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "bronze_source_location",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "bronze_batch_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_sha256",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_local_image_path",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_dimensions",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "eligible_for_hash_deduplication",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "metadata_completeness_score",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "source_association_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "collection_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "source_collections",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_artwork_origins",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "distinct_recorded_licenses",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "has_multiple_source_associations",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_license_conflict",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_origin_conflict",
+        "type": "boolean",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.artwork_model_evaluation_metrics": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "metric_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "metric_value",
+        "type": "double",
+        "nullable": true
+      },
+      {
+        "name": "metric_unit",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "model_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "evaluation_scope",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "evaluated_at_utc",
+        "type": "timestamp",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.artwork_quarantine": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "collection_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_record_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "raw_technique",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "raw_category",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "original_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "related_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "source_taxonomy_version",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_path",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_sha256",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_format",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "width",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "height",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "file_size_bytes",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "valid_image",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "license",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "license_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "credit",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_page",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "rights_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "visual_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_publication_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "publication_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "download_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "validation_error",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "difficulty_level",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "materials",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "learning_instructions",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "bronze_source_location",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "bronze_batch_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_sha256",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_local_image_path",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_dimensions",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "eligible_for_hash_deduplication",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "quarantine_reason",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.artwork_source_associations": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "collection_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_record_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "raw_technique",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "raw_category",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "original_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "related_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "source_taxonomy_version",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_path",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_sha256",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_format",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "width",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "height",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "file_size_bytes",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "valid_image",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "license",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "license_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "credit",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_page",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "rights_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "visual_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_publication_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "publication_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "download_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "validation_error",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "difficulty_level",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "materials",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "learning_instructions",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "bronze_source_location",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "bronze_batch_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_sha256",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_local_image_path",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_dimensions",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "eligible_for_hash_deduplication",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "artwork_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "metadata_completeness_score",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "is_canonical_record",
+        "type": "boolean",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.artwork_staging": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "collection_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_record_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "raw_technique",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "raw_category",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "original_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "related_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "source_taxonomy_version",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_path",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_sha256",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_format",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "width",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "height",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "file_size_bytes",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "valid_image",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "license",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "license_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "credit",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_page",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "rights_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "visual_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_publication_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "publication_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "download_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "validation_error",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "difficulty_level",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "materials",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "learning_instructions",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "bronze_source_location",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "bronze_batch_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_sha256",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_local_image_path",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_dimensions",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "eligible_for_hash_deduplication",
+        "type": "boolean",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.artwork_visual_review": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "image_sha256",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "collection_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_record_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "raw_category",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "original_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "artwork_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_path",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "width",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "height",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "license",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "license_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "rights_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "publication_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "clip_predicted_image_type",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "clip_artwork_score",
+        "type": "double",
+        "nullable": true
+      },
+      {
+        "name": "clip_top_label_score",
+        "type": "double",
+        "nullable": true
+      },
+      {
+        "name": "clip_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "clip_model_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "clip_classification_error",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "targeted_review_decisions",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "targeted_review_reasons",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "targeted_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "integrated_visual_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "visual_review_method",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "gallery_processing_priority",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "category_validation_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_publication_approved",
+        "type": "boolean",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.category_directory": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "category_key",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "category_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "taxonomy_version",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "family_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "family_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "category_level",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_active",
+        "type": "boolean",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.category_families": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "family_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "family_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "classification_dimension",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.category_mapping": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "original_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "relationship_type",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "mapping_method",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "mapping_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "original_category_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "category_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "family_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "family_name",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.category_resource_associations": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "resource_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "resource_type",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "relationship_methods",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "relationship_review_statuses",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "category_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "family_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "family_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "relationship_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "taxonomy_version",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "relationship_semantically_verified",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "integrated_at_utc",
+        "type": "timestamp",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.category_resource_associations_v2": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "resource_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "resource_type",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "relationship_methods",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "relationship_review_statuses",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "category_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "family_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "family_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "relationship_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "taxonomy_version",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "relationship_semantically_verified",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "integrated_at_utc",
+        "type": "timestamp",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.category_resource_coverage": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "category_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "family_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "family_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "external_painting_lesson_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "guided_lesson_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "knowledge_topic_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "educational_reference_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "has_learning_resources",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_artwork_associations",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_artwork_and_learning",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "coverage_scope",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.category_resource_coverage_v2": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "category_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "family_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "family_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "external_painting_lesson_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "guided_lesson_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "knowledge_topic_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "educational_reference_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "tutorial_video_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "has_learning_resources",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_artwork_associations",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_artwork_and_learning",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "coverage_scope",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.educational_reference_library": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "canonical_resource_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "educational_resource_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "collection_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_record_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "resource_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "resource_type",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "medium",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "refined_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "original_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "http_status",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "access_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "resolved_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "checked_at_utc",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_resource_url",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "validated_refined_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "validated_original_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "invalid_category_id_count",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "usage_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "content_validation_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "current_availability_verified",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "metadata_completeness_score",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "source_association_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "source_collections",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_source_names",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_resource_types",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_access_statuses",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "associated_refined_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "associated_original_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "lesson_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "lesson_content_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "educational_resource_role",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "reference_access_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_educational_library_candidate",
+        "type": "boolean",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.educational_resource_associations": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "collection_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_record_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "resource_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "resource_type",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "medium",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "refined_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "original_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "http_status",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "access_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "resolved_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "checked_at_utc",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "canonical_resource_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_resource_url",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "educational_resource_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "validated_refined_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "validated_original_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "invalid_category_id_count",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "usage_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "content_validation_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "current_availability_verified",
+        "type": "boolean",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.educational_resource_master": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "canonical_resource_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "educational_resource_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "collection_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_record_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "resource_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "resource_type",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "medium",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "refined_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "original_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "http_status",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "access_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "resolved_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "checked_at_utc",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_resource_url",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "validated_refined_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "validated_original_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "invalid_category_id_count",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "usage_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "content_validation_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "current_availability_verified",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "metadata_completeness_score",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "source_association_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "source_collections",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_source_names",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_resource_types",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_access_statuses",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "associated_refined_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "associated_original_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "lesson_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "lesson_content_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "educational_resource_role",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "reference_access_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_educational_library_candidate",
+        "type": "boolean",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.guided_art_lessons": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "lesson_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "expected_artwork_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "lesson_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "primary_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "related_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "difficulty_level",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "estimated_minutes",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "lesson_description",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "materials",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "color_palette",
+        "type": {
+          "type": "array",
+          "elementType": {
+            "type": "struct",
+            "fields": [
+              {
+                "name": "color_name",
+                "type": "string",
+                "nullable": true
+              },
+              {
+                "name": "hex_code",
+                "type": "string",
+                "nullable": true
+              }
+            ]
+          },
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "learning_objectives",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "learning_steps",
+        "type": {
+          "type": "array",
+          "elementType": {
+            "type": "struct",
+            "fields": [
+              {
+                "name": "step_title",
+                "type": "string",
+                "nullable": true
+              },
+              {
+                "name": "instructions",
+                "type": "string",
+                "nullable": true
+              },
+              {
+                "name": "estimated_minutes",
+                "type": "integer",
+                "nullable": true
+              }
+            ]
+          },
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "common_mistakes",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "practical_tips",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "practice_exercise",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "prerequisite_topic_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "guided_lesson_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "content_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "content_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "duration_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "includes_drying_time",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "physical_execution_verified",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "stage_images_available",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "content_version",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "created_at_utc",
+        "type": "timestamp",
+        "nullable": true
+      },
+      {
+        "name": "artwork_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_sha256",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_path",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "matched_artwork_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_publication_approved",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "artwork_usage_note",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "palette_usage_note",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "total_step_minutes",
+        "type": "integer",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.guided_lesson_category_associations": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "guided_lesson_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "primary_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "category_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "family_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "relationship_type",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "association_method",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.guided_lesson_knowledge_associations": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "topic_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "guided_lesson_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "knowledge_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "topic_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "relationship_type",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.guided_lesson_steps": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "guided_lesson_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "step_number",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "step_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "instructions",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "estimated_minutes",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "lesson_step_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "stage_image_path",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "stage_image_status",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.guided_lesson_video_associations": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "guided_lesson_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "lesson_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "video_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "canonical_video_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "normalized_difficulty",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "relevance_score",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "display_rank",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "relationship_type",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "link_review_status",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.knowledge_category_associations": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "knowledge_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "topic_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "category_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "family_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "family_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "association_method",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "association_review_status",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.knowledge_reference_associations": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "reference_source",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "knowledge_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "educational_resource_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "reference_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "canonical_resource_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "reference_access_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "educational_resource_role",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "relationship_type",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "citation_validation_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "usage_status",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.learning_modules": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "module_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "module_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "module_description",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_order",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "topic_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "estimated_total_minutes",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "module_status",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.museum_artworks_cleaned": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "source_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_record_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artist_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "raw_classification",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "category_hint",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "medium",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "technique",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_locator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_kind",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "metadata_rights",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_rights",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "record_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "media_json",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "_bronze_dataset_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "_bronze_source_location",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "_bronze_source_format",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "_bronze_ingested_at",
+        "type": "timestamp",
+        "nullable": true
+      },
+      {
+        "name": "_bronze_batch_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_source_identity",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "museum_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "metadata_completeness_score",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "recorded_category_candidates",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_mapping_evidence",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_mapping_statuses",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_review_flags",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "technique_evidence_tags",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "mapping_record_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "candidate_category",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "museum_mapping_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "original_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "category_key",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "taxonomy_mapping_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_artist",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_medium",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_description",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "metadata_rights_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_rights_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "has_image_reference",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_source_record_url",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "image_publication_approved",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "rights_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_museum_discovery_candidate",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "discovery_review_status",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.museum_discovery_candidates": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "source_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_record_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artist_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "raw_classification",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "category_hint",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "medium",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "technique",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_locator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_kind",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "metadata_rights",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_rights",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "record_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "media_json",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "_bronze_dataset_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "_bronze_source_location",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "_bronze_source_format",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "_bronze_ingested_at",
+        "type": "timestamp",
+        "nullable": true
+      },
+      {
+        "name": "_bronze_batch_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_source_identity",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "museum_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "metadata_completeness_score",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "recorded_category_candidates",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_mapping_evidence",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_mapping_statuses",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_review_flags",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "technique_evidence_tags",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "mapping_record_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "candidate_category",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "museum_mapping_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "original_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "category_key",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "taxonomy_mapping_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_artist",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_medium",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_description",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "metadata_rights_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_rights_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "has_image_reference",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "has_source_record_url",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "image_publication_approved",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "rights_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_museum_discovery_candidate",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "discovery_review_status",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.original_categories": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "original_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "original_category_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "taxonomy_version",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "category_key",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.painting_lesson_candidates": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "resource_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "instructor",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "tutorial_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "medium",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "artwork_image_reference",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "video_links",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "materials",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "difficulty_level",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_usage_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "collection_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "collected_at_utc",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "_bronze_dataset_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "_bronze_source_location",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "_bronze_source_format",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "_bronze_ingested_at",
+        "type": "timestamp",
+        "nullable": true
+      },
+      {
+        "name": "_bronze_batch_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "canonical_tutorial_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_tutorial_url",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "lesson_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "normalized_difficulty",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "raw_materials",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "normalized_materials",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "cleaned_materials",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "raw_material_count",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "cleaned_material_count",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "material_entries_removed",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "materials_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "associated_video_uids",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "associated_video_count",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "has_associated_video",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "validated_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "invalid_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "category_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "lesson_content_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_instructor",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "content_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "tutorial_usage_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_publication_approved",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "link_validation_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "content_validation_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "learning_metadata_score",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "is_practical_lesson_candidate",
+        "type": "boolean",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.painting_lesson_video_associations": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "video_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "resource_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "canonical_video_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "learning_integration_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "relationship_type",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "link_review_status",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.painting_lessons_cleaned": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "resource_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "instructor",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "tutorial_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "medium",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "artwork_image_reference",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "video_links",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "materials",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "difficulty_level",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "artwork_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_usage_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "collection_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "collected_at_utc",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "_bronze_dataset_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "_bronze_source_location",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "_bronze_source_format",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "_bronze_ingested_at",
+        "type": "timestamp",
+        "nullable": true
+      },
+      {
+        "name": "_bronze_batch_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "canonical_tutorial_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_tutorial_url",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "lesson_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "normalized_difficulty",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "raw_materials",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "normalized_materials",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "cleaned_materials",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "raw_material_count",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "cleaned_material_count",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "material_entries_removed",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "materials_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "associated_video_uids",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "associated_video_count",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "has_associated_video",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "validated_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "invalid_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "category_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "lesson_content_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_instructor",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "content_origin",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "tutorial_usage_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "image_publication_approved",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "link_validation_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "content_validation_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "learning_metadata_score",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "is_practical_lesson_candidate",
+        "type": "boolean",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.refined_categories": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "family_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "category_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "collection_query",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "target_min_image_associations",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "target_preferred_image_associations",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "target_tutorial_candidates",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "is_active",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "is_optional_digital",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "taxonomy_version",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "family_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "classification_dimension",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "category_key",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.silver_final_summary": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "metric_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "metric_value",
+        "type": "double",
+        "nullable": true
+      },
+      {
+        "name": "metric_unit",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "metric_scope",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "recorded_at_utc",
+        "type": "timestamp",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.silver_quality_validation": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "validation_check",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "violation_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "validation_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "validated_at_utc",
+        "type": "timestamp",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.tutorial_video_associations": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "collection_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_record_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "recorded_video_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_video_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "lesson_page_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "original_category",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "refined_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_technique",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_tutorial_role",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "duration_seconds",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "transcript_word_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "recorded_license",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "difficulty_level",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "video_identity_conflict",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "youtube_video_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_video_id",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "canonical_video_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "video_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "normalized_difficulty",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "tutorial_content_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "usage_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "link_validation_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "content_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_video_downloaded",
+        "type": "boolean",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.tutorial_video_candidates": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "video_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "collection_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_record_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "recorded_video_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_video_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "lesson_page_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "original_category",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "refined_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_technique",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_tutorial_role",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "duration_seconds",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "transcript_word_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "recorded_license",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "difficulty_level",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "video_identity_conflict",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "youtube_video_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_video_id",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "canonical_video_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "normalized_difficulty",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "tutorial_content_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "usage_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "link_validation_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "content_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_video_downloaded",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "metadata_completeness_score",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "source_association_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "source_collections",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_source_names",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_original_categories",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "associated_refined_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "associated_lesson_urls",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_licenses",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_content_statuses",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "consolidated_content_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_learning_video_candidate",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "display_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "category_validation_status",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.tutorial_video_category_associations": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "video_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "refined_category_id",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "category_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "family_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "mapping_methods",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "mapping_review_status",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.tutorial_video_master": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "video_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "collection_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_record_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "recorded_video_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_video_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "lesson_page_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "original_category",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "refined_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_technique",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_tutorial_role",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "duration_seconds",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "transcript_word_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "recorded_license",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "difficulty_level",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "video_identity_conflict",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "youtube_video_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_video_id",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "canonical_video_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "normalized_difficulty",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "tutorial_content_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "usage_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "link_validation_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "content_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_video_downloaded",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "metadata_completeness_score",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "source_association_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "source_collections",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_source_names",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_original_categories",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "associated_refined_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "associated_lesson_urls",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_licenses",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_content_statuses",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "consolidated_content_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_learning_video_candidate",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "display_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "category_validation_status",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  },
+  "workspace.art_silver.tutorial_videos_screened": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "video_uid",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "collection_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_name",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_record_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "recorded_video_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "description",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_video_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "lesson_page_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "original_category",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "refined_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_technique",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "source_tutorial_role",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "duration_seconds",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "transcript_word_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "recorded_license",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "difficulty_level",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "video_identity_conflict",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "youtube_video_id",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "has_valid_video_id",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "canonical_video_url",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "normalized_difficulty",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "tutorial_content_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "usage_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "link_validation_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "content_review_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_video_downloaded",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "metadata_completeness_score",
+        "type": "integer",
+        "nullable": true
+      },
+      {
+        "name": "source_association_count",
+        "type": "long",
+        "nullable": true
+      },
+      {
+        "name": "source_collections",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_source_names",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_original_categories",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "associated_refined_category_ids",
+        "type": {
+          "type": "array",
+          "elementType": "integer",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "associated_lesson_urls",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_licenses",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "recorded_content_statuses",
+        "type": {
+          "type": "array",
+          "elementType": "string",
+          "containsNull": true
+        },
+        "nullable": true
+      },
+      {
+        "name": "consolidated_content_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "is_learning_video_candidate",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "display_title",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "display_creator",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "category_validation_status",
+        "type": "string",
+        "nullable": true
+      },
+      {
+        "name": "additional_scope_exclusion",
+        "type": "boolean",
+        "nullable": true
+      },
+      {
+        "name": "learning_integration_status",
+        "type": "string",
+        "nullable": true
+      }
+    ]
+  }
+}

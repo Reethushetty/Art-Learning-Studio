@@ -1,0 +1,79 @@
+refined_category_id,category_name,family_name,artwork_count,learning_resource_count,tutorial_video_count,guided_lesson_count,knowledge_topic_count
+1,Acrylic Painting,Painting Mediums,23,678,314,5,4
+2,Oil Painting,Painting Mediums,15,8,4,0,3
+3,Watercolor Painting,Painting Mediums,20,24,19,0,3
+4,Gouache Painting,Painting Mediums,15,2,0,0,2
+5,Tempera Painting,Painting Mediums,0,0,0,0,0
+6,Soft Pastel Art,Painting Mediums,4,4,2,0,1
+7,Oil Pastel Art,Painting Mediums,15,1,0,0,1
+8,Mixed-Media Painting,Painting Mediums,0,2,0,0,1
+9,Fluid & Pour Painting,Creative Painting Techniques,5,5,2,1,1
+10,Palette-Knife Painting,Creative Painting Techniques,5,3,1,1,1
+11,Impasto Painting,Creative Painting Techniques,2,4,0,1,2
+12,Texture Paste Painting,Creative Painting Techniques,5,3,0,1,1
+13,Drip & Splatter Painting,Creative Painting Techniques,0,2,0,1,1
+14,Spray & Airbrush Painting,Creative Painting Techniques,15,1,1,0,0
+15,Sponge Painting,Creative Painting Techniques,0,1,0,0,1
+16,Finger Painting,Creative Painting Techniques,0,0,0,0,0
+17,Stencil Painting,Creative Painting Techniques,0,1,0,0,1
+18,Canvas Collage Art,Creative Painting Techniques,0,0,0,0,0
+19,Gold Leaf & Metallic Painting,Creative Painting Techniques,5,1,0,1,0
+20,Dot Painting,Creative Painting Techniques,5,2,0,1,1
+21,Pointillism,Creative Painting Techniques,0,2,1,0,1
+22,One-Stroke Painting,Creative Painting Techniques,0,1,0,0,1
+23,Alcohol Ink Art,Creative Painting Techniques,0,0,0,0,0
+24,Wash & Blending Techniques,Creative Painting Techniques,0,11,1,3,5
+25,Graphite Pencil Drawing,Drawing and Illustration,15,8,3,0,3
+26,Charcoal Drawing,Drawing and Illustration,15,2,0,0,1
+27,Colored Pencil Art,Drawing and Illustration,15,3,1,0,1
+28,Pen & Ink Drawing,Drawing and Illustration,15,4,0,0,2
+29,Marker Illustration,Drawing and Illustration,0,2,2,0,0
+30,Line Art,Drawing and Illustration,0,5,2,0,2
+31,Doodle & Zentangle Art,Drawing and Illustration,0,1,1,0,0
+32,Stippling & Cross-Hatching,Drawing and Illustration,0,1,0,0,1
+33,Perspective Drawing,Drawing and Illustration,0,4,0,0,1
+34,Figure & Gesture Drawing,Drawing and Illustration,0,3,0,0,1
+35,Abstract Art,Artistic Styles,6,5,0,1,4
+36,Realism,Artistic Styles,0,5,1,0,4
+37,Hyperrealism,Artistic Styles,0,1,0,0,1
+38,Impressionism,Artistic Styles,0,4,1,0,3
+39,Post-Impressionism,Artistic Styles,0,2,1,0,1
+40,Expressionism,Artistic Styles,0,3,2,0,1
+41,Abstract Expressionism,Artistic Styles,0,3,2,0,1
+42,Surrealism,Artistic Styles,0,1,0,0,1
+43,Cubism,Artistic Styles,0,1,0,0,1
+44,Pop Art,Artistic Styles,0,1,0,0,1
+45,Minimalist Art,Artistic Styles,0,2,0,0,2
+46,Geometric Art,Artistic Styles,0,4,0,1,3
+47,Optical Illusion Art,Artistic Styles,0,1,0,0,1
+48,Fantasy Art,Artistic Styles,0,1,0,0,1
+49,Landscape Painting,Painting Subjects,0,28,13,2,3
+50,Mountain Painting,Painting Subjects,1,12,5,1,1
+51,Forest & Tree Painting,Painting Subjects,0,48,24,0,1
+52,Ocean & Seascape Painting,Painting Subjects,6,9,4,1,0
+53,Beach Painting,Painting Subjects,1,17,8,0,0
+54,Sunset & Sunrise Painting,Painting Subjects,6,32,12,1,3
+55,Galaxy & Space Painting,Painting Subjects,6,9,2,1,2
+56,Moon & Night Sky Painting,Painting Subjects,2,14,6,2,0
+57,Northern Lights Painting,Painting Subjects,6,7,2,1,2
+58,Floral Painting,Painting Subjects,6,39,21,1,3
+59,Botanical Art,Painting Subjects,0,0,0,0,0
+60,Animal Painting,Painting Subjects,0,29,21,0,0
+61,Bird Painting,Painting Subjects,0,30,20,0,0
+62,Butterfly Art,Painting Subjects,0,6,3,0,0
+63,Portrait Painting,Painting Subjects,0,3,2,0,1
+64,Still Life Painting,Painting Subjects,0,3,0,0,3
+65,Cityscape & Architectural Painting,Painting Subjects,0,4,1,0,2
+66,Seasonal Painting,Painting Subjects,0,108,53,0,0
+67,Silhouette Painting,Painting Subjects,0,5,3,0,0
+68,Mandala Art,Traditional and Decorative Art,6,2,0,1,1
+69,Madhubani Painting,Traditional and Decorative Art,0,1,0,0,1
+70,Warli Painting,Traditional and Decorative Art,15,1,0,0,1
+71,Gond Painting,Traditional and Decorative Art,0,1,0,0,1
+72,Pichwai Painting,Traditional and Decorative Art,0,1,0,0,1
+73,Kerala Mural-Style Painting,Traditional and Decorative Art,0,1,0,0,1
+74,Decorative Pattern Painting,Traditional and Decorative Art,0,4,0,1,3
+75,Calligraphy & Lettering Art,Traditional and Decorative Art,0,1,0,0,0
+76,Ink Wash & Sumi-e Painting,Traditional and Decorative Art,15,1,0,0,1
+77,Digital Painting,Digital Painting and Illustration,0,4,2,0,1
+78,Digital Illustration,Digital Painting and Illustration,0,20,18,0,1

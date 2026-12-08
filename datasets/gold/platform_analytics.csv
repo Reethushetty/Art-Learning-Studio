@@ -1,0 +1,37 @@
+metric_name,metric_value,metric_unit,metric_scope,recorded_at_utc
+Gold implementation tables,41.0,tables,Excludes final analytics and validation tables,2026-12-04 01:00:13.086410
+Gold structural validation checks,93.0,checks,Structural checks performed,2026-12-04 01:00:13.086410
+Passed Gold validation checks,93.0,checks,Structural validation only,2026-12-04 01:00:13.086410
+Failed Gold validation checks,0.0,checks,Structural validation only,2026-12-04 01:00:13.086410
+Original art categories,30.0,categories,Original taxonomy,2026-12-04 01:00:13.086410
+Refined art categories,78.0,categories,Refined taxonomy,2026-12-04 01:00:13.086410
+Featured art collections,12.0,collections,Homepage navigation,2026-12-04 01:00:13.086410
+Artistic families,7.0,families,Refined taxonomy,2026-12-04 01:00:13.086410
+Unique artwork catalog,19570.0,records,Hash-deduplicated artwork records,2026-12-04 01:00:13.086410
+Provisional gallery candidates,161.0,records,Publication review pending,2026-12-04 01:00:13.086410
+Museum metadata records,184297.0,records,Museum metadata inventory,2026-12-04 01:00:13.086410
+Museum discovery candidates,91341.0,records,Provisional discovery records,2026-12-04 01:00:13.086410
+Unique video records,1360.0,records,External video records,2026-12-04 01:00:13.086410
+Learning video candidates,610.0,records,Screened but not independently reviewed,2026-12-04 01:00:13.086410
+External painting lessons,352.0,lessons,External source candidates,2026-12-04 01:00:13.086410
+Educational modules,7.0,modules,Project educational content,2026-12-04 01:00:13.086410
+Foundational knowledge topics,16.0,topics,AI-assisted project-authored content,2026-12-04 01:00:13.086410
+Original guided practical lessons,6.0,lessons,AI-assisted project-authored content,2026-12-04 01:00:13.086410
+Guided practical lesson steps,36.0,steps,Structured learning instructions,2026-12-04 01:00:13.086410
+Educational references,25.0,records,External references,2026-12-04 01:00:13.086410
+Unified learning resources,1009.0,records,Combined resource directory,2026-12-04 01:00:13.086410
+Category-learning relationships,1263.0,relationships,Provisional learning associations,2026-12-04 01:00:13.086410
+Collection-learning relationships,884.0,relationships,Collections may overlap,2026-12-04 01:00:13.086410
+Museum navigation candidate relationships,259025.0,relationships,Broad taxonomy mappings,2026-12-04 01:00:13.086410
+Refined categories with learning,73.0,categories,Provisional associations,2026-12-04 01:00:13.086410
+Learning category coverage,93.59,percent,Association coverage,2026-12-04 01:00:13.086410
+Featured collection learning coverage,100.0,percent,Association coverage,2026-12-04 01:00:13.086410
+Technically verified priority images,19.0,images,File readability and hash verification,2026-12-04 01:00:13.086410
+Publication-approved gallery artwork,0.0,images,Approved artwork only,2026-12-04 01:00:13.086410
+Featured collections with approved covers,0.0,collections,Approved artwork cover references,2026-12-04 01:00:13.086410
+Guided lessons with approved artwork,0.0,lessons,Approved image display,2026-12-04 01:00:13.086410
+Guided lessons with stage images,0.0,lessons,Intermediate-stage image availability,2026-12-04 01:00:13.086410
+Estimated original educational duration,900.0,minutes,Project-estimated learning time,2026-12-04 01:00:13.086410
+Estimated original educational hours,15.0,hours,Project-estimated learning time,2026-12-04 01:00:13.086410
+Original practice exercises,22.0,exercises,Project-authored educational exercises,2026-12-04 01:00:13.086410
+Distinct featured collection learning resources,778.0,records,Deduplicated across featured collections,2026-12-04 01:00:13.086410

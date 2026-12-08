@@ -1,0 +1,23 @@
+metric_name,metric_value,metric_unit,metric_scope,recorded_at_utc
+Required Silver datasets,44.0,tables,Implementation datasets before final validation outputs,2026-12-03 08:05:43.863832
+Unique curated artwork records,19570.0,records,Hash-deduplicated artwork master,2026-12-03 08:05:43.863832
+Provisional gallery candidates,161.0,records,Not publication approved,2026-12-03 08:05:43.863832
+Museum metadata records,184297.0,records,External museum metadata,2026-12-03 08:05:43.863832
+Museum discovery candidates,91341.0,records,Provisional discovery mappings,2026-12-03 08:05:43.863832
+Unique tutorial videos,1360.0,records,External video links,2026-12-03 08:05:43.863832
+Provisional learning videos,610.0,records,Rule-based screening,2026-12-03 08:05:43.863832
+External painting lesson candidates,352.0,records,External link-based learning,2026-12-03 08:05:43.863832
+External painting lessons with video links,334.0,records,Recorded source associations,2026-12-03 08:05:43.863832
+Educational reference library candidates,25.0,records,External references,2026-12-03 08:05:43.863832
+Foundational knowledge topics,16.0,topics,AI-assisted project-authored content,2026-12-03 08:05:43.863832
+Original guided practical lessons,6.0,lessons,AI-assisted project-authored content,2026-12-03 08:05:43.863832
+Original guided lesson steps,36.0,steps,Structured practical instructions,2026-12-03 08:05:43.863832
+Integrated resource-category relationships,1533.0,relationships,Recorded and inferred associations,2026-12-03 08:05:43.863832
+Refined artistic categories,78.0,categories,Refined taxonomy,2026-12-03 08:05:43.863832
+Categories with learning resources,73.0,categories,Provisional resource associations,2026-12-03 08:05:43.863832
+Categories with artwork associations,29.0,categories,Recorded artwork associations,2026-12-03 08:05:43.863832
+Categories with artwork and learning,29.0,categories,Association coverage,2026-12-03 08:05:43.863832
+Learning category coverage,93.59,percent,"Association coverage, not verified content quality",2026-12-03 08:05:43.863832
+Artwork category coverage,37.18,percent,"Recorded associations, not approved gallery coverage",2026-12-03 08:05:43.863832
+Estimated original educational duration,900.0,minutes,"Estimated learning time, not measured completion time",2026-12-03 08:05:43.863832
+Publication-approved artwork records,0.0,records,Publication approval status,2026-12-03 08:05:43.863832

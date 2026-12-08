@@ -1,0 +1,121 @@
+scope,category_id,category_name,cover_status,canonical_scope,canonical_id,file_available
+collection,1,Painting,real artwork,collection,1,True
+original,1,Painting,real artwork,collection,1,True
+collection,2,Drawing & Sketching,real artwork,collection,2,True
+original,8,Drawing & Sketching,real artwork,collection,2,True
+collection,3,Abstract Art,real artwork,collection,3,True
+original,2,Abstract Art,real artwork,collection,3,True
+refined,35,Abstract Art,real artwork,collection,3,True
+collection,4,Fluid & Pour Art,illustration,collection,4,True
+original,3,Fluid & Pour Art,illustration,collection,4,True
+collection,5,Texture & Relief Art,illustration,collection,5,True
+original,4,Texture & Relief Art,illustration,collection,5,True
+collection,6,Palette-Knife Art,real artwork,collection,6,True
+original,5,Palette-Knife Art,real artwork,collection,6,True
+collection,7,Mixed-Media Art,real artwork,collection,7,True
+original,6,Mixed-Media Art,real artwork,collection,7,True
+collection,8,Ink Art,real artwork,collection,8,True
+original,9,Ink Art,real artwork,collection,8,True
+collection,9,Pastel & Chalk Art,real artwork,collection,9,True
+original,11,Pastel & Chalk Art,real artwork,collection,9,True
+collection,10,Pattern Art,real artwork,collection,10,True
+original,22,Pattern Art,real artwork,collection,10,True
+collection,11,Calligraphy & Lettering Art,real artwork,collection,11,True
+original,23,Calligraphy & Lettering Art,real artwork,collection,11,True
+refined,75,Calligraphy & Lettering Art,real artwork,collection,11,True
+collection,12,Digital Painting & Illustration,real artwork,collection,12,True
+original,29,Digital Painting & Illustration,real artwork,collection,12,True
+original,7,Collage Art,real artwork,original,7,True
+original,10,Marker Art,illustration,original,10,True
+original,12,Print & Stamp Art,real artwork,original,12,True
+original,13,Paper Art,real artwork,original,13,True
+original,14,Iris Folding Art,illustration,original,14,True
+original,15,Marbling Art,real artwork,original,15,True
+original,16,Fabric Visual Art,real artwork,original,16,True
+original,17,String & Thread Art,real artwork,original,17,True
+original,18,Kinetic Art,real artwork,original,18,True
+original,19,Optical / Illusion Art,real artwork,original,19,True
+refined,47,Optical Illusion Art,real artwork,original,19,True
+original,20,Shadow & Light Art,real artwork,original,20,True
+original,21,Geometric Art,real artwork,original,21,True
+refined,46,Geometric Art,real artwork,original,21,True
+original,24,Spray & Airbrush Art,real artwork,original,24,True
+original,25,Drip / Gravity / Splatter Art,real artwork,original,25,True
+original,26,Mosaic Art,real artwork,original,26,True
+original,27,Pixel Art,real artwork,original,27,True
+original,28,Glitch Art,real artwork,original,28,True
+original,30,3D & Experimental Art,real artwork,original,30,True
+refined,1,Acrylic Painting,real artwork,refined,1,True
+refined,2,Oil Painting,real artwork,refined,2,True
+refined,3,Watercolor Painting,real artwork,refined,3,True
+refined,4,Gouache Painting,real artwork,refined,4,True
+refined,5,Tempera Painting,real artwork,refined,5,True
+refined,6,Soft Pastel Art,real artwork,refined,6,True
+refined,7,Oil Pastel Art,real artwork,refined,7,True
+refined,8,Mixed-Media Painting,real artwork,refined,8,True
+refined,9,Fluid & Pour Painting,real artwork,refined,9,True
+refined,10,Palette-Knife Painting,real artwork,refined,10,True
+refined,11,Impasto Painting,real artwork,refined,11,True
+refined,13,Drip & Splatter Painting,real artwork,refined,13,True
+refined,14,Spray & Airbrush Painting,real artwork,refined,14,True
+refined,16,Finger Painting,real artwork,refined,16,True
+refined,17,Stencil Painting,real artwork,refined,17,True
+refined,18,Canvas Collage Art,real artwork,refined,18,True
+refined,19,Gold Leaf & Metallic Painting,real artwork,refined,19,True
+refined,20,Dot Painting,illustration,refined,20,True
+refined,21,Pointillism,real artwork,refined,21,True
+refined,23,Alcohol Ink Art,real artwork,refined,23,True
+refined,24,Wash & Blending Techniques,real artwork,refined,24,True
+refined,25,Graphite Pencil Drawing,real artwork,refined,25,True
+refined,26,Charcoal Drawing,real artwork,refined,26,True
+refined,27,Colored Pencil Art,real artwork,refined,27,True
+refined,28,Pen & Ink Drawing,real artwork,refined,28,True
+refined,29,Marker Illustration,real artwork,refined,29,True
+refined,30,Line Art,real artwork,refined,30,True
+refined,31,Doodle & Zentangle Art,real artwork,refined,31,True
+refined,32,Stippling & Cross-Hatching,real artwork,refined,32,True
+refined,33,Perspective Drawing,real artwork,refined,33,True
+refined,34,Figure & Gesture Drawing,real artwork,refined,34,True
+refined,36,Realism,real artwork,refined,36,True
+refined,37,Hyperrealism,real artwork,refined,37,True
+refined,38,Impressionism,real artwork,refined,38,True
+refined,39,Post-Impressionism,real artwork,refined,39,True
+refined,40,Expressionism,real artwork,refined,40,True
+refined,41,Abstract Expressionism,real artwork,refined,41,True
+refined,42,Surrealism,real artwork,refined,42,True
+refined,43,Cubism,real artwork,refined,43,True
+refined,44,Pop Art,real artwork,refined,44,True
+refined,45,Minimalist Art,real artwork,refined,45,True
+refined,48,Fantasy Art,real artwork,refined,48,True
+refined,49,Landscape Painting,real artwork,refined,49,True
+refined,50,Mountain Painting,real artwork,refined,50,True
+refined,51,Forest & Tree Painting,real artwork,refined,51,True
+refined,52,Ocean & Seascape Painting,real artwork,refined,52,True
+refined,53,Beach Painting,illustration,refined,53,True
+refined,54,Sunset & Sunrise Painting,real artwork,refined,54,True
+refined,55,Galaxy & Space Painting,illustration,refined,55,True
+refined,56,Moon & Night Sky Painting,real artwork,refined,56,True
+refined,57,Northern Lights Painting,illustration,refined,57,True
+refined,58,Floral Painting,real artwork,refined,58,True
+refined,59,Botanical Art,real artwork,refined,59,True
+refined,60,Animal Painting,real artwork,refined,60,True
+refined,61,Bird Painting,real artwork,refined,61,True
+refined,62,Butterfly Art,real artwork,refined,62,True
+refined,63,Portrait Painting,real artwork,refined,63,True
+refined,64,Still Life Painting,real artwork,refined,64,True
+refined,65,Cityscape & Architectural Painting,real artwork,refined,65,True
+refined,66,Seasonal Painting,real artwork,refined,66,True
+refined,67,Silhouette Painting,real artwork,refined,67,True
+refined,68,Mandala Art,real artwork,refined,68,True
+refined,69,Madhubani Painting,real artwork,refined,69,True
+refined,70,Warli Painting,real artwork,refined,70,True
+refined,71,Gond Painting,real artwork,refined,71,True
+refined,72,Pichwai Painting,real artwork,refined,72,True
+refined,73,Kerala Mural-Style Painting,real artwork,refined,73,True
+refined,74,Decorative Pattern Painting,real artwork,refined,74,True
+refined,76,Ink Wash & Sumi-e Painting,real artwork,refined,76,True
+refined,77,Digital Painting,real artwork,refined,77,True
+refined,78,Digital Illustration,real artwork,refined,78,True
+refined,12,Texture Paste Painting,real artwork,refined,12,True
+refined,22,One-Stroke Painting,real artwork,refined,22,True
+refined,15,Sponge Painting,real artwork,refined,15,True

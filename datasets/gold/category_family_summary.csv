@@ -1,0 +1,8 @@
+family_id,family_name,family_description,category_count,categories_with_learning,categories_with_artwork,categories_with_approved_gallery,learning_association_count,learning_category_coverage_percent,counting_scope
+1,Painting Mediums,"Explore painting materials, color application and the characteristics of different artistic mediums.",8,7,6,0,719,87.5,Category associations; resources may occur in multiple categories
+2,Creative Painting Techniques,"Experiment with creative paint application, surface textures, patterns and expressive techniques.",16,13,7,0,37,81.25,Category associations; resources may occur in multiple categories
+3,Drawing and Illustration,"Develop drawing skills through line, shading, proportion, perspective and illustration.",10,10,4,0,33,100.0,Category associations; resources may occur in multiple categories
+5,Painting Subjects,"Explore painting subjects inspired by nature, people, objects, landscapes and imagination.",19,18,8,0,403,94.74,Category associations; resources may occur in multiple categories
+4,Artistic Styles,"Discover different artistic approaches, visual languages and expressive styles.",14,14,1,0,34,100.0,Category associations; resources may occur in multiple categories
+7,Digital Painting and Illustration,Develop digital painting and illustration skills using digital artistic tools.,2,2,0,0,24,100.0,Category associations; resources may occur in multiple categories
+6,Traditional and Decorative Art,Discover traditional visual art practices and decorative design techniques.,9,9,3,0,13,100.0,Category associations; resources may occur in multiple categories

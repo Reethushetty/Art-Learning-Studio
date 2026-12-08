@@ -9,3 +9,6 @@
 __pycache__/
 .ipynb_checkpoints/
 application/data/
+
+# Approved dataset exports
+!/datasets/**/*.parquet

@@ -1,0 +1,19 @@
+metric_name,metric_value,metric_unit,model_name,evaluation_scope,evaluated_at_utc
+sample_size,30.0,count,openai/clip-vit-base-patch32,30_image_stratified_relevance_sample,2026-12-03 07:42:14.178845
+human_suitable,7.0,count,openai/clip-vit-base-patch32,30_image_stratified_relevance_sample,2026-12-03 07:42:14.178845
+human_unsuitable,23.0,count,openai/clip-vit-base-patch32,30_image_stratified_relevance_sample,2026-12-03 07:42:14.178845
+true_positive,2.0,count,openai/clip-vit-base-patch32,30_image_stratified_relevance_sample,2026-12-03 07:42:14.178845
+true_negative,8.0,count,openai/clip-vit-base-patch32,30_image_stratified_relevance_sample,2026-12-03 07:42:14.178845
+false_positive,8.0,count,openai/clip-vit-base-patch32,30_image_stratified_relevance_sample,2026-12-03 07:42:14.178845
+false_negative,2.0,count,openai/clip-vit-base-patch32,30_image_stratified_relevance_sample,2026-12-03 07:42:14.178845
+model_abstentions,10.0,count,openai/clip-vit-base-patch32,30_image_stratified_relevance_sample,2026-12-03 07:42:14.178845
+decisive_predictions,20.0,count,openai/clip-vit-base-patch32,30_image_stratified_relevance_sample,2026-12-03 07:42:14.178845
+selective_accuracy,0.5,ratio,openai/clip-vit-base-patch32,30_image_stratified_relevance_sample,2026-12-03 07:42:14.178845
+precision,0.2,ratio,openai/clip-vit-base-patch32,30_image_stratified_relevance_sample,2026-12-03 07:42:14.178845
+selective_recall,0.5,ratio,openai/clip-vit-base-patch32,30_image_stratified_relevance_sample,2026-12-03 07:42:14.178845
+specificity,0.5,ratio,openai/clip-vit-base-patch32,30_image_stratified_relevance_sample,2026-12-03 07:42:14.178845
+selective_f1_score,0.2857142857142857,ratio,openai/clip-vit-base-patch32,30_image_stratified_relevance_sample,2026-12-03 07:42:14.178845
+decision_coverage,0.6666666666666666,ratio,openai/clip-vit-base-patch32,30_image_stratified_relevance_sample,2026-12-03 07:42:14.178845
+abstention_rate,0.3333333333333333,ratio,openai/clip-vit-base-patch32,30_image_stratified_relevance_sample,2026-12-03 07:42:14.178845
+overall_correct_decision_rate,0.3333333333333333,ratio,openai/clip-vit-base-patch32,30_image_stratified_relevance_sample,2026-12-03 07:42:14.178845
+gallery_selection_recall,0.2857142857142857,ratio,openai/clip-vit-base-patch32,30_image_stratified_relevance_sample,2026-12-03 07:42:14.178845

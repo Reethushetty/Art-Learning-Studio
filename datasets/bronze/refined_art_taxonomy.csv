@@ -1,0 +1,79 @@
+category_id,family_id,category_name,family_name,classification_dimension
+1,1,Acrylic Painting,Painting Mediums,medium
+2,1,Oil Painting,Painting Mediums,medium
+3,1,Watercolor Painting,Painting Mediums,medium
+4,1,Gouache Painting,Painting Mediums,medium
+5,1,Tempera Painting,Painting Mediums,medium
+6,1,Soft Pastel Art,Painting Mediums,medium
+7,1,Oil Pastel Art,Painting Mediums,medium
+8,1,Mixed-Media Painting,Painting Mediums,medium
+9,2,Fluid & Pour Painting,Creative Painting Techniques,technique
+10,2,Palette-Knife Painting,Creative Painting Techniques,technique
+11,2,Impasto Painting,Creative Painting Techniques,technique
+12,2,Texture Paste Painting,Creative Painting Techniques,technique
+13,2,Drip & Splatter Painting,Creative Painting Techniques,technique
+14,2,Spray & Airbrush Painting,Creative Painting Techniques,technique
+15,2,Sponge Painting,Creative Painting Techniques,technique
+16,2,Finger Painting,Creative Painting Techniques,technique
+17,2,Stencil Painting,Creative Painting Techniques,technique
+18,2,Canvas Collage Art,Creative Painting Techniques,technique
+19,2,Gold Leaf & Metallic Painting,Creative Painting Techniques,technique
+20,2,Dot Painting,Creative Painting Techniques,technique
+21,2,Pointillism,Creative Painting Techniques,technique
+22,2,One-Stroke Painting,Creative Painting Techniques,technique
+23,2,Alcohol Ink Art,Creative Painting Techniques,technique
+24,2,Wash & Blending Techniques,Creative Painting Techniques,technique
+25,3,Graphite Pencil Drawing,Drawing and Illustration,drawing
+26,3,Charcoal Drawing,Drawing and Illustration,drawing
+27,3,Colored Pencil Art,Drawing and Illustration,drawing
+28,3,Pen & Ink Drawing,Drawing and Illustration,drawing
+29,3,Marker Illustration,Drawing and Illustration,drawing
+30,3,Line Art,Drawing and Illustration,drawing
+31,3,Doodle & Zentangle Art,Drawing and Illustration,drawing
+32,3,Stippling & Cross-Hatching,Drawing and Illustration,drawing
+33,3,Perspective Drawing,Drawing and Illustration,drawing
+34,3,Figure & Gesture Drawing,Drawing and Illustration,drawing
+35,4,Abstract Art,Artistic Styles,style
+36,4,Realism,Artistic Styles,style
+37,4,Hyperrealism,Artistic Styles,style
+38,4,Impressionism,Artistic Styles,style
+39,4,Post-Impressionism,Artistic Styles,style
+40,4,Expressionism,Artistic Styles,style
+41,4,Abstract Expressionism,Artistic Styles,style
+42,4,Surrealism,Artistic Styles,style
+43,4,Cubism,Artistic Styles,style
+44,4,Pop Art,Artistic Styles,style
+45,4,Minimalist Art,Artistic Styles,style
+46,4,Geometric Art,Artistic Styles,style
+47,4,Optical Illusion Art,Artistic Styles,style
+48,4,Fantasy Art,Artistic Styles,style
+49,5,Landscape Painting,Painting Subjects,subject
+50,5,Mountain Painting,Painting Subjects,subject
+51,5,Forest & Tree Painting,Painting Subjects,subject
+52,5,Ocean & Seascape Painting,Painting Subjects,subject
+53,5,Beach Painting,Painting Subjects,subject
+54,5,Sunset & Sunrise Painting,Painting Subjects,subject
+55,5,Galaxy & Space Painting,Painting Subjects,subject
+56,5,Moon & Night Sky Painting,Painting Subjects,subject
+57,5,Northern Lights Painting,Painting Subjects,subject
+58,5,Floral Painting,Painting Subjects,subject
+59,5,Botanical Art,Painting Subjects,subject
+60,5,Animal Painting,Painting Subjects,subject
+61,5,Bird Painting,Painting Subjects,subject
+62,5,Butterfly Art,Painting Subjects,subject
+63,5,Portrait Painting,Painting Subjects,subject
+64,5,Still Life Painting,Painting Subjects,subject
+65,5,Cityscape & Architectural Painting,Painting Subjects,subject
+66,5,Seasonal Painting,Painting Subjects,subject
+67,5,Silhouette Painting,Painting Subjects,subject
+68,6,Mandala Art,Traditional and Decorative Art,tradition
+69,6,Madhubani Painting,Traditional and Decorative Art,tradition
+70,6,Warli Painting,Traditional and Decorative Art,tradition
+71,6,Gond Painting,Traditional and Decorative Art,tradition
+72,6,Pichwai Painting,Traditional and Decorative Art,tradition
+73,6,Kerala Mural-Style Painting,Traditional and Decorative Art,tradition
+74,6,Decorative Pattern Painting,Traditional and Decorative Art,tradition
+75,6,Calligraphy & Lettering Art,Traditional and Decorative Art,tradition
+76,6,Ink Wash & Sumi-e Painting,Traditional and Decorative Art,tradition
+77,7,Digital Painting,Digital Painting and Illustration,digital
+78,7,Digital Illustration,Digital Painting and Illustration,digital

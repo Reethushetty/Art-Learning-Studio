@@ -1,0 +1,302 @@
+{
+  "original_delta_tables": 134,
+  "successful_dataset_exports": 14,
+  "raw_sample_records": 200,
+  "validated_delta_copies": 0,
+  "exports": [
+    {
+      "layer": "bronze",
+      "dataset": "refined_art_taxonomy",
+      "original_rows": 78,
+      "exported_rows": 78,
+      "all_source_rows_represented": true,
+      "columns": [
+        "category_id",
+        "family_id",
+        "category_name",
+        "family_name",
+        "classification_dimension"
+      ],
+      "csv_sha256": "1fb6effbbae6e4ab2eb883d1ac70bea32e2cb8c579db1cc30dfda21b3b54090a",
+      "parquet_sha256": "1b04d501c3febeec08b1a98be12afb10fb57bfe759666b11156b443af4e03547",
+      "delta_sample_validated": false,
+      "delta_files": 0
+    },
+    {
+      "layer": "bronze",
+      "dataset": "art_category_families",
+      "original_rows": 7,
+      "exported_rows": 7,
+      "all_source_rows_represented": true,
+      "columns": [
+        "family_id",
+        "family_name",
+        "classification_dimension"
+      ],
+      "csv_sha256": "0dbe88049f9c54275a4759eeed22055bdebb592ab058a7245b6c2aa080dd3840",
+      "parquet_sha256": "d593fa45fd2a374dc29c2c1e5d654033a031bf7682c5df668abbdc7aaf9ad5e7",
+      "delta_sample_validated": false,
+      "delta_files": 0
+    },
+    {
+      "layer": "bronze",
+      "dataset": "ingestion_audit",
+      "original_rows": 26,
+      "exported_rows": 26,
+      "all_source_rows_represented": true,
+      "columns": [
+        "dataset_name",
+        "source_format",
+        "source_record_count",
+        "bronze_record_count",
+        "ingestion_status",
+        "processing_seconds"
+      ],
+      "csv_sha256": "7f77dbc8c883d148c793d533e9e3d6f9a00c88d2e9f0dcb9172ba890cd5ca2d3",
+      "parquet_sha256": "15f584215fffc72c4619661a7c8e0220691e56e7a2b728485a742843150cfcbc",
+      "delta_sample_validated": false,
+      "delta_files": 0
+    },
+    {
+      "layer": "silver",
+      "dataset": "original_categories",
+      "original_rows": 30,
+      "exported_rows": 30,
+      "all_source_rows_represented": true,
+      "columns": [
+        "original_category_id",
+        "original_category_name",
+        "taxonomy_version",
+        "category_key"
+      ],
+      "csv_sha256": "5e35eda5cf8855253d372d7a06ef15d36910e8d4a2cc2ee869bee96131ed7172",
+      "parquet_sha256": "552a75c0cd1a925600a670c47669a751a06990aeb3585d421782124b3614aa2c",
+      "delta_sample_validated": false,
+      "delta_files": 0
+    },
+    {
+      "layer": "silver",
+      "dataset": "category_families",
+      "original_rows": 7,
+      "exported_rows": 7,
+      "all_source_rows_represented": true,
+      "columns": [
+        "family_id",
+        "family_name",
+        "classification_dimension"
+      ],
+      "csv_sha256": "0dbe88049f9c54275a4759eeed22055bdebb592ab058a7245b6c2aa080dd3840",
+      "parquet_sha256": "d593fa45fd2a374dc29c2c1e5d654033a031bf7682c5df668abbdc7aaf9ad5e7",
+      "delta_sample_validated": false,
+      "delta_files": 0
+    },
+    {
+      "layer": "silver",
+      "dataset": "category_mapping",
+      "original_rows": 38,
+      "exported_rows": 38,
+      "all_source_rows_represented": true,
+      "columns": [
+        "refined_category_id",
+        "original_category_id",
+        "relationship_type",
+        "mapping_method",
+        "mapping_review_status",
+        "original_category_name",
+        "category_name",
+        "family_id",
+        "family_name"
+      ],
+      "csv_sha256": "5c9faa29ca45c8877e47902c82330b0bee6cb4176976c0b15299dcae2c660a57",
+      "parquet_sha256": "555aebf3fb5e5cfeebf4596ffe4b541d0a42332e00850566197e72b61169027e",
+      "delta_sample_validated": false,
+      "delta_files": 0
+    },
+    {
+      "layer": "silver",
+      "dataset": "silver_quality_validation",
+      "original_rows": 33,
+      "exported_rows": 33,
+      "all_source_rows_represented": true,
+      "columns": [
+        "validation_check",
+        "violation_count",
+        "validation_status",
+        "validated_at_utc"
+      ],
+      "csv_sha256": "feb7b602f8ec781fbbc90e88689c1296503c3535a3b3c43384bf82f7272d1de1",
+      "parquet_sha256": "8769e62d93590744683672ea693c991aedc7f227f2ff2e70ef28cd7e0304e326",
+      "delta_sample_validated": false,
+      "delta_files": 0
+    },
+    {
+      "layer": "silver",
+      "dataset": "silver_final_summary",
+      "original_rows": 22,
+      "exported_rows": 22,
+      "all_source_rows_represented": true,
+      "columns": [
+        "metric_name",
+        "metric_value",
+        "metric_unit",
+        "metric_scope",
+        "recorded_at_utc"
+      ],
+      "csv_sha256": "e1a0199d265d118e2d036fdedb23110cc7a5be5fcd9d2ab4545269e0ccfcd3ca",
+      "parquet_sha256": "017cb3f7d4ffdc423ce2a8740c6c340dcfa647a8ac95eb5549509a704e4d5df1",
+      "delta_sample_validated": false,
+      "delta_files": 0
+    },
+    {
+      "layer": "silver",
+      "dataset": "artwork_model_evaluation_metrics",
+      "original_rows": 18,
+      "exported_rows": 18,
+      "all_source_rows_represented": true,
+      "columns": [
+        "metric_name",
+        "metric_value",
+        "metric_unit",
+        "model_name",
+        "evaluation_scope",
+        "evaluated_at_utc"
+      ],
+      "csv_sha256": "fe03d9f8f0f763606f260ad121e9c2d3fcbbbc4abea991f566fb498b707f63b4",
+      "parquet_sha256": "8283fcfa8f44fc0550e806e97dbe5599d4c2119b6badc273925c2aaee96ee6ea",
+      "delta_sample_validated": false,
+      "delta_files": 0
+    },
+    {
+      "layer": "gold",
+      "dataset": "taxonomy_mapping",
+      "original_rows": 38,
+      "exported_rows": 38,
+      "all_source_rows_represented": true,
+      "columns": [
+        "refined_category_id",
+        "original_category_id",
+        "relationship_type",
+        "mapping_method",
+        "mapping_review_status",
+        "original_category_name",
+        "category_name",
+        "family_id",
+        "family_name"
+      ],
+      "csv_sha256": "5c9faa29ca45c8877e47902c82330b0bee6cb4176976c0b15299dcae2c660a57",
+      "parquet_sha256": "555aebf3fb5e5cfeebf4596ffe4b541d0a42332e00850566197e72b61169027e",
+      "delta_sample_validated": false,
+      "delta_files": 0
+    },
+    {
+      "layer": "gold",
+      "dataset": "gold_quality_validation",
+      "original_rows": 93,
+      "exported_rows": 93,
+      "all_source_rows_represented": true,
+      "columns": [
+        "validation_check",
+        "violation_count",
+        "validation_status",
+        "validated_at_utc"
+      ],
+      "csv_sha256": "3c3978afaec38c62ace8378e66a33d1a2cb6df512b227cb3f9787f2c7f55e015",
+      "parquet_sha256": "4e0a717ecce44120c3df0f85133bef8fe8362adb07d5a2862de7baf4157a073b",
+      "delta_sample_validated": false,
+      "delta_files": 0
+    },
+    {
+      "layer": "gold",
+      "dataset": "platform_analytics",
+      "original_rows": 36,
+      "exported_rows": 36,
+      "all_source_rows_represented": true,
+      "columns": [
+        "metric_name",
+        "metric_value",
+        "metric_unit",
+        "metric_scope",
+        "recorded_at_utc"
+      ],
+      "csv_sha256": "7e9cabb8ce42c9e3efa46c088d572ff350b2b47a0f4a0605664b548107d48dff",
+      "parquet_sha256": "2e5ad55e18b07cf02dd95a1ce084907e52bed6ae4df39e668b16703fd210154a",
+      "delta_sample_validated": false,
+      "delta_files": 0
+    },
+    {
+      "layer": "gold",
+      "dataset": "category_directory",
+      "original_rows": 78,
+      "exported_rows": 78,
+      "all_source_rows_represented": true,
+      "columns": [
+        "refined_category_id",
+        "category_name",
+        "family_name",
+        "artwork_count",
+        "learning_resource_count",
+        "tutorial_video_count",
+        "guided_lesson_count",
+        "knowledge_topic_count"
+      ],
+      "csv_sha256": "dfd81d3fac58c1e9f1ebf7b30eb45d3ba33b68c0ebcf811d21f2a45bf7237507",
+      "parquet_sha256": "ebe22724ef71aea0d57660e4e6b81db16acbbef9da058d88a32c6425b4f3f373",
+      "delta_sample_validated": false,
+      "delta_files": 0
+    },
+    {
+      "layer": "gold",
+      "dataset": "website_public_category_covers_v36",
+      "original_rows": 120,
+      "exported_rows": 120,
+      "all_source_rows_represented": true,
+      "columns": [
+        "scope",
+        "category_id",
+        "category_name",
+        "cover_status",
+        "canonical_scope",
+        "canonical_id",
+        "file_available"
+      ],
+      "csv_sha256": "773bb64748b799518989a7d352269781a188a29716c0c48ccad3dcef3c755b06",
+      "parquet_sha256": "a753d991e8e34ee53b552658a9926adf093f6b87fba9c8f4df1b49c603b1ca9f",
+      "delta_sample_validated": false,
+      "delta_files": 0
+    }
+  ],
+  "errors": [
+    {
+      "dataset": "bronze.original_art_taxonomy",
+      "error": "Private username detected"
+    },
+    {
+      "dataset": "silver.refined_categories",
+      "error": "Private username detected"
+    },
+    {
+      "dataset": "gold.category_family_summary",
+      "error": "Private username detected"
+    },
+    {
+      "dataset": "bronze.museum_artwork_metadata",
+      "error": "Private username detected"
+    },
+    {
+      "dataset": "silver.museum_artworks_cleaned",
+      "error": "Private username detected"
+    },
+    {
+      "dataset": "gold.museum_catalog",
+      "error": "Private username detected"
+    }
+  ],
+  "notes": [
+    "PlanMetrics serialization error corrected.",
+    "Original managed tables were read only.",
+    "Selected columns and bounded samples are exported.",
+    "Delta copies have independent transaction histories.",
+    "Historical metrics may contain earlier results.",
+    "Public redistribution review remains required."
+  ]
+}

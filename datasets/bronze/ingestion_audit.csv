@@ -1,0 +1,27 @@
+dataset_name,source_format,source_record_count,bronze_record_count,ingestion_status,processing_seconds
+Art Category Families,delta_table,7,7,success,4.49
+Art Educational References,delta_table,12,12,success,3.69
+Art Learning Website Resources,delta_table,382,382,success,3.8
+CalliBench Image Manifest,parquet,3330,3330,success,4.27
+CalliBench Metadata,parquet,3330,3330,success,4.23
+FineVideo Art Tutorials,parquet,957,957,success,4.2
+HowTo100M Art Tutorials,parquet,69,69,success,4.11
+Museum Artwork Metadata,parquet,184297,184297,success,5.21
+Museum Category Candidates,parquet,184297,184297,success,5.65
+OpenBrush Image Manifest,parquet,800,800,success,4.03
+OpenBrush Metadata,parquet,800,800,success,4.07
+Openverse Artwork Candidates,delta_table,247,247,success,4.14
+Openverse Artwork Shortlist,delta_table,26,26,success,4.75
+Openverse Downloaded Images,delta_table,69,69,success,3.76
+Openverse Visual Classification,delta_table,61,61,success,3.62
+Original Art Taxonomy,delta_table,30,30,success,3.79
+Original Image Asset Inventory,parquet,19286,19286,success,4.78
+Painting Learning Resources,delta_table,375,375,success,3.92
+Pixel Art Image Manifest,parquet,15062,15062,success,4.19
+Pixel Art Metadata,parquet,15062,15062,success,4.28
+Refined Art Taxonomy,delta_table,78,78,success,3.79
+Supplementary Generated Artwork,delta_table,6,6,success,3.9
+Targeted Artwork Candidates,delta_table,214,214,success,3.75
+Targeted Artwork Visual Review,delta_table,212,212,success,3.91
+Targeted Downloaded Artwork,delta_table,214,214,success,4.31
+Wikimedia Artwork Images,delta_table,100,100,success,3.9

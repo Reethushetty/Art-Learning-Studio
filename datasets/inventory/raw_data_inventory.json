@@ -1,0 +1,182 @@
+[
+  {
+    "name": "artic-api-data.tar.bz2",
+    "type": "file",
+    "extension": ".bz2",
+    "size_mib": 124.402
+  },
+  {
+    "name": "artist_focused_v2",
+    "type": "directory",
+    "extension": null,
+    "size_mib": null
+  },
+  {
+    "name": "chicago_artworks_raw.jsonl",
+    "type": "file",
+    "extension": ".jsonl",
+    "size_mib": 536.87
+  },
+  {
+    "name": "cleveland-openaccess.zip",
+    "type": "file",
+    "extension": ".zip",
+    "size_mib": 0.007
+  },
+  {
+    "name": "cleveland_artworks_raw.jsonl",
+    "type": "file",
+    "extension": ".jsonl",
+    "size_mib": 199.244
+  },
+  {
+    "name": "cleveland_data.csv",
+    "type": "file",
+    "extension": ".csv",
+    "size_mib": 0.0
+  },
+  {
+    "name": "cleveland_data.json",
+    "type": "file",
+    "extension": ".json",
+    "size_mib": 0.0
+  },
+  {
+    "name": "finevideo",
+    "type": "directory",
+    "extension": null,
+    "size_mib": null
+  },
+  {
+    "name": "generated_art_batch_01.zip",
+    "type": "file",
+    "extension": ".zip",
+    "size_mib": 21.363
+  },
+  {
+    "name": "generated_art_v2",
+    "type": "directory",
+    "extension": null,
+    "size_mib": null
+  },
+  {
+    "name": "howto100m",
+    "type": "directory",
+    "extension": null,
+    "size_mib": null
+  },
+  {
+    "name": "huggingface_art",
+    "type": "directory",
+    "extension": null,
+    "size_mib": null
+  },
+  {
+    "name": "images",
+    "type": "directory",
+    "extension": null,
+    "size_mib": null
+  },
+  {
+    "name": "met",
+    "type": "directory",
+    "extension": null,
+    "size_mib": null
+  },
+  {
+    "name": "met_objects_raw.csv",
+    "type": "file",
+    "extension": ".csv",
+    "size_mib": 324.976
+  },
+  {
+    "name": "openverse",
+    "type": "directory",
+    "extension": null,
+    "size_mib": null
+  },
+  {
+    "name": "processed",
+    "type": "directory",
+    "extension": null,
+    "size_mib": null
+  },
+  {
+    "name": "smithsonian_chndm_raw.jsonl",
+    "type": "file",
+    "extension": ".jsonl",
+    "size_mib": 228.492
+  },
+  {
+    "name": "smithsonian_chndm_sample.jsonl",
+    "type": "file",
+    "extension": ".jsonl",
+    "size_mib": 8.785
+  },
+  {
+    "name": "smithsonian_npg_raw.jsonl",
+    "type": "file",
+    "extension": ".jsonl",
+    "size_mib": 72.306
+  },
+  {
+    "name": "smithsonian_npg_sample.jsonl",
+    "type": "file",
+    "extension": ".jsonl",
+    "size_mib": 2.701
+  },
+  {
+    "name": "smithsonian_saam_raw.jsonl",
+    "type": "file",
+    "extension": ".jsonl",
+    "size_mib": 49.354
+  },
+  {
+    "name": "targeted_artwork_v2",
+    "type": "directory",
+    "extension": null,
+    "size_mib": null
+  },
+  {
+    "name": "website_category_recovery_v38",
+    "type": "directory",
+    "extension": null,
+    "size_mib": null
+  },
+  {
+    "name": "website_category_recovery_v39",
+    "type": "directory",
+    "extension": null,
+    "size_mib": null
+  },
+  {
+    "name": "website_cover_review_v37",
+    "type": "directory",
+    "extension": null,
+    "size_mib": null
+  },
+  {
+    "name": "wikihow_vgsi",
+    "type": "directory",
+    "extension": null,
+    "size_mib": null
+  },
+  {
+    "name": "wikimedia",
+    "type": "directory",
+    "extension": null,
+    "size_mib": null
+  },
+  {
+    "name": "wikimedia_batch_v1",
+    "type": "directory",
+    "extension": null,
+    "size_mib": null
+  },
+  {
+    "name": "wikimedia_review_pilot_v1",
+    "type": "directory",
+    "extension": null,
+    "size_mib": null
+  }
+]

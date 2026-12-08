@@ -1,0 +1,94 @@
+validation_check,violation_count,validation_status,validated_at_utc
+Missing required Gold tables,0,PASS,2026-12-04 00:59:58.985489
+Duplicate column names across Gold tables,0,PASS,2026-12-04 00:59:58.985489
+Failed Silver structural validation checks,0,PASS,2026-12-04 00:59:58.985489
+Duplicate identifiers: category_directory,0,PASS,2026-12-04 00:59:58.985489
+Missing identifiers: category_directory,0,PASS,2026-12-04 00:59:58.985489
+Duplicate identifiers: original_category_directory,0,PASS,2026-12-04 00:59:58.985489
+Missing identifiers: original_category_directory,0,PASS,2026-12-04 00:59:58.985489
+Duplicate identifiers: category_family_summary,0,PASS,2026-12-04 00:59:58.985489
+Missing identifiers: category_family_summary,0,PASS,2026-12-04 00:59:58.985489
+Duplicate identifiers: artwork_catalog,0,PASS,2026-12-04 00:59:58.985489
+Missing identifiers: artwork_catalog,0,PASS,2026-12-04 00:59:58.985489
+Duplicate identifiers: gallery_catalog,0,PASS,2026-12-04 00:59:58.985489
+Missing identifiers: gallery_catalog,0,PASS,2026-12-04 00:59:58.985489
+Duplicate identifiers: gallery_approved,0,PASS,2026-12-04 00:59:58.985489
+Missing identifiers: gallery_approved,0,PASS,2026-12-04 00:59:58.985489
+Duplicate identifiers: featured_art_collections,0,PASS,2026-12-04 00:59:58.985489
+Missing identifiers: featured_art_collections,0,PASS,2026-12-04 00:59:58.985489
+Duplicate identifiers: museum_catalog,0,PASS,2026-12-04 00:59:58.985489
+Missing identifiers: museum_catalog,0,PASS,2026-12-04 00:59:58.985489
+Duplicate identifiers: museum_discovery_directory,0,PASS,2026-12-04 00:59:58.985489
+Missing identifiers: museum_discovery_directory,0,PASS,2026-12-04 00:59:58.985489
+Duplicate identifiers: video_catalog,0,PASS,2026-12-04 00:59:58.985489
+Missing identifiers: video_catalog,0,PASS,2026-12-04 00:59:58.985489
+Duplicate identifiers: tutorial_directory,0,PASS,2026-12-04 00:59:58.985489
+Missing identifiers: tutorial_directory,0,PASS,2026-12-04 00:59:58.985489
+Duplicate identifiers: external_lesson_directory,0,PASS,2026-12-04 00:59:58.985489
+Missing identifiers: external_lesson_directory,0,PASS,2026-12-04 00:59:58.985489
+Duplicate identifiers: educational_reference_directory,0,PASS,2026-12-04 00:59:58.985489
+Missing identifiers: educational_reference_directory,0,PASS,2026-12-04 00:59:58.985489
+Duplicate identifiers: learning_module_directory,0,PASS,2026-12-04 00:59:58.985489
+Missing identifiers: learning_module_directory,0,PASS,2026-12-04 00:59:58.985489
+Duplicate identifiers: knowledge_topic_directory,0,PASS,2026-12-04 00:59:58.985489
+Missing identifiers: knowledge_topic_directory,0,PASS,2026-12-04 00:59:58.985489
+Duplicate identifiers: guided_lesson_directory,0,PASS,2026-12-04 00:59:58.985489
+Missing identifiers: guided_lesson_directory,0,PASS,2026-12-04 00:59:58.985489
+Duplicate identifiers: guided_lesson_step_directory,0,PASS,2026-12-04 00:59:58.985489
+Missing identifiers: guided_lesson_step_directory,0,PASS,2026-12-04 00:59:58.985489
+Duplicate identifiers: learning_resource_directory,0,PASS,2026-12-04 00:59:58.985489
+Missing identifiers: learning_resource_directory,0,PASS,2026-12-04 00:59:58.985489
+Duplicate identifiers: learning_discovery_summary,0,PASS,2026-12-04 00:59:58.985489
+Missing identifiers: learning_discovery_summary,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: category_directory,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: original_category_directory,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: category_family_summary,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: artwork_catalog,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: gallery_catalog,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: gallery_review_queue,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: gallery_priority_verification,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: featured_art_collections,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: featured_collection_subcategories,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: museum_catalog,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: museum_discovery_directory,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: video_catalog,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: tutorial_directory,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: external_lesson_directory,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: educational_reference_directory,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: learning_module_directory,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: knowledge_topic_directory,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: guided_lesson_directory,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: guided_lesson_step_directory,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: learning_resource_directory,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: learning_category_index,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: featured_collection_learning_index,0,PASS,2026-12-04 00:59:58.985489
+Snapshot count mismatch: learning_discovery_summary,0,PASS,2026-12-04 00:59:58.985489
+Gallery artwork missing from catalog,0,PASS,2026-12-04 00:59:58.985489
+Approved artwork missing from gallery,0,PASS,2026-12-04 00:59:58.985489
+Museum discovery records without parent,0,PASS,2026-12-04 00:59:58.985489
+Tutorials missing from video catalog,0,PASS,2026-12-04 00:59:58.985489
+Guided steps without parent lesson,0,PASS,2026-12-04 00:59:58.985489
+Guided lessons without artwork records,0,PASS,2026-12-04 00:59:58.985489
+Invalid category-index categories,0,PASS,2026-12-04 00:59:58.985489
+Category-index resources without parent,0,PASS,2026-12-04 00:59:58.985489
+Collection-index resources without parent,0,PASS,2026-12-04 00:59:58.985489
+Invalid collection-index identifiers,0,PASS,2026-12-04 00:59:58.985489
+Invalid featured subcategories,0,PASS,2026-12-04 00:59:58.985489
+Featured artwork missing from catalog,0,PASS,2026-12-04 00:59:58.985489
+Invalid external lesson-video parent,0,PASS,2026-12-04 00:59:58.985489
+Invalid external lesson-video identifier,0,PASS,2026-12-04 00:59:58.985489
+Invalid guided lesson-video parent,0,PASS,2026-12-04 00:59:58.985489
+Invalid guided lesson-video identifier,0,PASS,2026-12-04 00:59:58.985489
+Duplicate category-resource relationships,0,PASS,2026-12-04 00:59:58.985489
+Duplicate collection-resource relationships,0,PASS,2026-12-04 00:59:58.985489
+Duplicate featured collection slugs,0,PASS,2026-12-04 00:59:58.985489
+Duplicate guided lesson step numbers,0,PASS,2026-12-04 00:59:58.985489
+Guided lesson duration or step-count mismatch,0,PASS,2026-12-04 00:59:58.985489
+Guided lessons without material checklists,0,PASS,2026-12-04 00:59:58.985489
+Guided lessons without color palettes,0,PASS,2026-12-04 00:59:58.985489
+Unapproved records in approved gallery,0,PASS,2026-12-04 00:59:58.985489
+Unapproved featured collection covers,0,PASS,2026-12-04 00:59:58.985489
+Unapproved artwork in learning discovery,0,PASS,2026-12-04 00:59:58.985489
+Unapproved artwork in guided lesson display,0,PASS,2026-12-04 00:59:58.985489
+Unexpected museum image approvals,0,PASS,2026-12-04 00:59:58.985489
+Unexpected downloaded video records,0,PASS,2026-12-04 00:59:58.985489
